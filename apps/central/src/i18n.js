@@ -47,6 +47,8 @@ addLocale('fr', { name: 'Français' });
 addLocale('id', { name: 'Bahasa Indonesia' });
 addLocale('it', { name: 'Italiano' });
 addLocale('ja', { name: '日本語', sentenceSeparator: '' });
+// NIGRiR: lokalna polska wersja językowa (niezależna od upstream ODK)
+addLocale('pl', { name: 'Polski' });
 addLocale('pt', { name: 'Português' });
 addLocale('sw', { name: 'Kiswahili' });
 // Simplified Chinese
@@ -99,6 +101,18 @@ const pluralizationRules = {
   // As we do for other Romance languages like es, we never use the "many"
   // plural form for pt. However, unlike those languages, we use the "one" form
   // for 0.
+  // NIGRiR: Polish has four plural categories on Transifex: one, few, many,
+  // and other. As for cs, we never use "other" (non-integers).
+  //   one:  1
+  //   few:  2-4, 22-24, 32-34, ... (but not 12-14)
+  //   many: 0, 5-21, 25-31, ...
+  pl: (count) => {
+    if (count === 1) return 0;
+    const mod10 = count % 10;
+    const mod100 = count % 100;
+    if (mod10 >= 2 && mod10 <= 4 && !(mod100 >= 12 && mod100 <= 14)) return 1;
+    return 2;
+  },
   pt: (count) => (count === 0 || count === 1 ? 0 : 2),
   zh: noPlural,
   'zh-Hant': noPlural
