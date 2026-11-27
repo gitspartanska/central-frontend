@@ -93,6 +93,9 @@ watch(() => props.state, (state) => {
 {
   "fr": {
     "title": "Modifier le lien d'accès public «{displayName}»"
+  },
+  "pl": {
+    "title": "Edycja linku dostępu publicznego „{displayName}”"
   }
 }
 </i18n>

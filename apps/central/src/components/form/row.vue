@@ -283,6 +283,12 @@ export default {
       "fill": "フォームに記入"
     }
   },
+  "pl": {
+    "action": {
+      "fill": "Wypełnij formularz"
+    },
+    "formClosingTip": "Ten formularz jest w stanie Zamykany i przyjmuje ostatnie zgłoszenia. Nie można go pobrać, ale nadal przyjmuje zgłoszenia."
+  },
   "pt": {
     "action": {
       "fill": "Preencher formulário"

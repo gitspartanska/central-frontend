@@ -131,6 +131,13 @@ const del = () => {
       "noConfirm": "Elimina immediatamente senza conferma finché non lascio la pagina"
     }
   },
+  "pl": {
+    "title": "Usuń zgłoszenie",
+    "introduction": [
+      "Czy na pewno chcesz usunąć to zgłoszenie?",
+      "Zgłoszenie zostanie przeniesione do kosza. Po 30 dniach zostanie trwale usunięte, ale do tego czasu można je przywrócić."
+    ]
+  },
   "pt": {
     "title": "Deletar Resposta",
     "introduction": [

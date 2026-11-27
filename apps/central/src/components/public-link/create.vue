@@ -212,6 +212,16 @@ watch(() => props.state, (state) => {
     },
     "onceHelp": "各プラウザから一回しかフォームの提出を受け付けない。"
   },
+  "pl": {
+    "title": "Utwórz link dostępu publicznego",
+    "introduction": [
+      "Każdy, kto ma ten link, może wypełnić formularz w przeglądarce. Nazwa wyświetlana pomoże Ci zapamiętać, gdzie link został opublikowany, komu go udostępniono, do kiedy ma być aktywny itp."
+    ],
+    "field": {
+      "once": "Jedno zgłoszenie"
+    },
+    "onceHelp": "Zezwalaj tylko na jedno zgłoszenie z każdej przeglądarki."
+  },
   "pt": {
     "title": "Criar link de acesso público",
     "introduction": [

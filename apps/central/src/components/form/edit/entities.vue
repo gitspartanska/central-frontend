@@ -148,6 +148,19 @@ const diffCounts = computed(() => {
     "notEntityRelated": "Questa definizione non aggiorna alcuna entità.",
     "whatAreEntities": "Cosa sono le entità?"
   },
+  "pl": {
+    "datasetCount": "Zgłoszenia do tej definicji formularza zaktualizują {count} listę encji. | Zgłoszenia do tej definicji formularza zaktualizują {count} listy encji. | Zgłoszenia do tej definicji formularza zaktualizują {count} list encji. | Zgłoszenia do tej definicji formularza zaktualizują {count} listy encji.",
+    "diffCounts": {
+      "datasetsOnly": "Opublikowanie tej wersji roboczej zaktualizuje {count} listę encji. | Opublikowanie tej wersji roboczej zaktualizuje {count} listy encji. | Opublikowanie tej wersji roboczej zaktualizuje {count} list encji. | Opublikowanie tej wersji roboczej zaktualizuje {count} listy encji.",
+      "newProperties": {
+        "full": "Opublikowanie tej wersji roboczej zaktualizuje {entityLists} i utworzy {properties}.",
+        "entityLists": "{count} listę encji | {count} listy encji | {count} list encji | {count} listy encji",
+        "properties": "{count} właściwość | {count} właściwości | {count} właściwości | {count} właściwości"
+      }
+    },
+    "notEntityRelated": "Ta definicja nie aktualizuje żadnych encji.",
+    "whatAreEntities": "Czym są encje?"
+  },
   "pt": {
     "notEntityRelated": "Essa definição não atualiza nenhuma Entidade.",
     "whatAreEntities": "O que são Entidades?"

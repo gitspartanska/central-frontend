@@ -109,6 +109,11 @@ const afterUpload = () => {
     "subtitle": "Caricati",
     "changed": "Modificato rispetto alla versione pubblicata"
   },
+  "pl": {
+    "title": "Wersja robocza: {version}",
+    "subtitle": "Przesłano",
+    "changed": "Zmieniona względem opublikowanej wersji"
+  },
   "pt": {
     "subtitle": "Carregado",
     "changed": "Mudanças em relação à versão publicada"

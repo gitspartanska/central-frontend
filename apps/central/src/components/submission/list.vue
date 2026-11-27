@@ -597,6 +597,24 @@ export default {
   "ja": {
     "noMatching": "照合できる提出済フォームはありません。"
   },
+  "pl": {
+    "action": {
+      "testOnDevice": "Testuj na urządzeniu",
+      "testInBrowser": "Testuj w przeglądarce"
+    },
+    "noMatching": "Brak pasujących zgłoszeń.",
+    "emptyMap": "Na mapie widoczne są tylko zgłoszenia z danymi w pierwszym polu geograficznym.",
+    "learnMoreMap": "Więcej o wyświetlaniu zgłoszeń na mapie",
+    "allDeletedOnPage": "Wszystkie zgłoszenia na tej stronie zostały usunięte.",
+    "downloadDisabled": "Pobieranie jest niedostępne dla usuniętych zgłoszeń",
+    "filterDisabledMessage": "Filtrowanie jest niedostępne dla usuniętych zgłoszeń",
+    "noMapEncryption": "Mapa jest niedostępna z powodu szyfrowania formularza",
+    "deletedSubmission": {
+      "emptyTable": "Brak usuniętych zgłoszeń.",
+      "allRestoredOnPage": "Wszystkie zgłoszenia na tej stronie zostały przywrócone."
+    },
+    "noMapDeleted": "Mapa jest niedostępna dla usuniętych zgłoszeń"
+  },
   "pt": {
     "action": {
       "testOnDevice": "Testar no dispositivo'",

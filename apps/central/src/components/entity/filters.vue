@@ -101,6 +101,9 @@ defineEmits(['update:conflict', 'update:creationDate', 'update:creatorId', 'upda
   "it": {
     "allCreationDateSelected": "Per tutto il tempo"
   },
+  "pl": {
+    "allCreationDateSelected": "Cały okres"
+  },
   "pt": {
     "allCreationDateSelected": "Todas as datas"
   },

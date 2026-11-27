@@ -323,6 +323,27 @@ export default {
       "revoke": "一般公開リンク\"{displayName}\"の無効化に成功しました。以後、このリンクでのサフォームの提出は受付られません。"
     }
   },
+  "pl": {
+    "action": {
+      "create": "Utwórz link dostępu publicznego"
+    },
+    "heading": [
+      {
+        "full": "Każdy, kto ma link dostępu publicznego, może wypełnić ten formularz w przeglądarce. Możesz utworzyć kilka linków, aby śledzić różne kanały dystrybucji formularza, ograniczyć czas dostępu danej grupy osób i nie tylko. Linki działają tylko wtedy, gdy formularz jest w {state} Otwarty.",
+        "state": "stanie"
+      },
+      {
+        "full": "Linki publiczne są przeznaczone do samodzielnego wypełniania. Jeśli pracujesz z osobami zbierającymi dane, które muszą wielokrotnie przesyłać ten sam formularz, {clickHere}, aby poznać inne możliwości.",
+        "clickHere": "kliknij tutaj"
+      }
+    ],
+    "emptyTable": "Ten formularz nie ma żadnych linków dostępu publicznego.",
+    "alert": {
+      "create": "Link dostępu publicznego został utworzony i jest już aktywny. Skopiuj go poniżej, aby go udostępnić.",
+      "edit": "Link dostępu publicznego „{displayName}” został zaktualizowany.",
+      "revoke": "Link dostępu publicznego „{displayName}” został unieważniony. Kolejne zgłoszenia przez ten link nie będą przyjmowane."
+    }
+  },
   "pt": {
     "action": {
       "create": "Criar link de acesso público"

@@ -146,6 +146,9 @@ export default {
   "ja": {
     "editWithoutComment": "データが編集されました。あなたが実施した変更について説明して下さい。"
   },
+  "pl": {
+    "editWithoutComment": "Wprowadzono zmiany w tych danych. Opisz, co zostało zmienione."
+  },
   "pt": {
     "editWithoutComment": "Você fez alterações nesse registro. Por favor, descreva as mudanças efetuadas."
   },

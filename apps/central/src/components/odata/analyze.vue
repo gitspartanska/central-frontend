@@ -339,6 +339,30 @@ export default {
       }
     }
   },
+  "pl": {
+    "title": "Korzystanie z OData",
+    "introduction": [
+      "OData to standard przesyłania danych między narzędziami i usługami. Zaawansowane narzędzia analityczne, takie jak {powerBi}, {excel}, {python} i {r}, mogą pobierać dane do analizy przez OData.",
+      "Aby połączyć się z tym źródłem OData, wybierz narzędzie i skopiuj do niego link."
+    ],
+    "tab": {
+      "microsoft": "Power BI lub Excel",
+      "other": "Inne (API)"
+    },
+    "help": {
+      "microsoft": {
+        "full": "Pomoc dotyczącą OData w Power BI znajdziesz na {pageForPowerBi}. Pomoc dotyczącą Excela znajdziesz na {pageForExcel}.",
+        "pageForExcel": "tej stronie",
+        "pageForPowerBi": "tej stronie"
+      },
+      "python": "Do łączenia się z Central z poziomu Pythona zalecamy {pyODK}. pyODK to oficjalny klient Central dla Pythona, który ułatwia analizę danych i automatyzację pracy.",
+      "r": "Do łączenia się z Central z poziomu R zalecamy {ruODK}. ruODK jest rozwijany i wspierany przez członków społeczności ODK.",
+      "other": {
+        "full": "Pełny opis obsługi OData znajdziesz w {article}.",
+        "article": "tym artykule"
+      }
+    }
+  },
   "pt": {
     "title": "Utilizando OData",
     "introduction": [

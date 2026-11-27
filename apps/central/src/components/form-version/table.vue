@@ -111,6 +111,12 @@ const { formVersions } = useRequestData();
       "definition": "定義フォーム"
     }
   },
+  "pl": {
+    "header": {
+      "published": "Opublikowano",
+      "definition": "Definicja"
+    }
+  },
   "pt": {
     "header": {
       "published": "Publicado",

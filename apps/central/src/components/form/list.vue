@@ -158,6 +158,16 @@ export default {
     },
     "emptyTable": "表示できるフォームはありません。"
   },
+  "pl": {
+    "title": "Formularze",
+    "action": {
+      "create": "Nowy"
+    },
+    "emptyTable": "Brak formularzy do wyświetlenia.",
+    "alert": {
+      "create": "Formularz „{name}” został utworzony jako wersja robocza."
+    }
+  },
   "pt": {
     "title": "Formulários",
     "action": {

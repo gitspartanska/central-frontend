@@ -121,6 +121,14 @@ export default {
       "Se il Formulario viene nuovamente eliminato, ci vorranno altri 30 giorni prima che venga rimosso."
     ]
   },
+  "pl": {
+    "title": "Przywróć formularz",
+    "introduction": [
+      "Czy na pewno chcesz przywrócić formularz {name}?",
+      "Formularz zostanie przywrócony do poprzedniego stanu, ze wszystkimi danymi, ustawieniami i uprawnieniami.",
+      "Jeśli formularz zostanie ponownie usunięty, zostanie trwale usunięty dopiero po kolejnych 30 dniach."
+    ]
+  },
   "pt": {
     "title": "Recuperar Formulário"
   },

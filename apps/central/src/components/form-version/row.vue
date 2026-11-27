@@ -112,6 +112,10 @@ defineEmits(['view-xml']);
     "current": "Versione corrente pubblicata",
     "notes": "Note: {notes}"
   },
+  "pl": {
+    "current": "Bieżąca opublikowana wersja",
+    "notes": "Uwagi: {notes}"
+  },
   "pt": {
     "current": "Versão publicada atualmente"
   },

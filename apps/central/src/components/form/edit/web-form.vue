@@ -120,6 +120,16 @@ const update = (newVal) => {
     "alert": {
       "settingSaved": "Paramètres de l'ébauche enregistrés."
     }
+  },
+  "pl": {
+    "title": "Nowy domyślny formularz WWW",
+    "description": {
+      "full": "Nowo utworzone formularze domyślnie używają ODK Web Forms do podglądu, zgłoszeń przez przeglądarkę i edycji zgłoszeń. Niektóre zaawansowane funkcje formularzy mogą nie być jeszcze w pełni obsługiwane, {learnMore}.",
+      "learnMore": "dowiedz się więcej"
+    },
+    "alert": {
+      "settingSaved": "Ustawienie wersji roboczej zostało zapisane."
+    }
   }
 }
 </i18n>

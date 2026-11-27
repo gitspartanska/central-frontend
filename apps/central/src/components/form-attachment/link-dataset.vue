@@ -147,6 +147,16 @@ export default {
       "link": "Collegamento"
     }
   },
+  "pl": {
+    "title": "Połącz listę encji",
+    "introduction": [
+      "Czy na pewno chcesz połączyć listę encji?",
+      "Przesłany plik zostanie usunięty. Zawsze możesz przesłać go ponownie później."
+    ],
+    "action": {
+      "link": "Połącz"
+    }
+  },
   "pt": {
     "title": "Vincular Lista de Entidades",
     "introduction": [

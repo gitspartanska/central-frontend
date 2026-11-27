@@ -177,6 +177,19 @@ export default {
       }
     ]
   },
+  "pl": {
+    "title": "Prześlij pliki",
+    "introduction": [
+      {
+        "full": "Aby przesłać pliki, możesz {dragAndDrop} jeden lub więcej plików na tabelę na tej stronie.",
+        "dragAndDrop": "przeciągnąć i upuścić"
+      },
+      {
+        "full": "Jeśli wolisz wybrać pliki z okna dialogowego, upewnij się, że ich nazwy zgadzają się z nazwami w tabeli, a następnie {clickHere}.",
+        "clickHere": "kliknij tutaj, aby wybrać"
+      }
+    ]
+  },
   "pt": {
     "title": "Carregar arquivos",
     "introduction": [

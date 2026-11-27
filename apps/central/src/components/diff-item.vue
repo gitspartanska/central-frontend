@@ -298,6 +298,13 @@ export default {
     },
     "empty": "空"
   },
+  "pl": {
+    "editCaption": {
+      "added": "(dodano)",
+      "deleted": "(usunięto)"
+    },
+    "empty": "puste"
+  },
   "pt": {
     "editCaption": {
       "added": "(incluído)",

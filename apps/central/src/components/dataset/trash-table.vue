@@ -170,6 +170,9 @@ const onToggleTrashExpansion = (evt) => {
   "ja": {
     "trashCount": "({count})"
   },
+  "pl": {
+    "trashCount": "({count})"
+  },
   "pt": {
     "deletedAt": "Excluída em",
     "trashCount": "({count})"

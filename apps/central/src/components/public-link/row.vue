@@ -216,6 +216,17 @@ export default {
       "title": "一般公開リンクはまだ利用できません。処理が終了していません。後ほどページを更新し、もう一度試して下さい。"
     }
   },
+  "pl": {
+    "action": {
+      "edit": "Edytuj link dostępu publicznego",
+      "revoke": "Unieważnij"
+    },
+    "revoked": "Unieważniony",
+    "unavailable": {
+      "text": "Jeszcze niedostępny",
+      "title": "Link dostępu publicznego nie jest jeszcze dostępny, bo jego przetwarzanie się nie zakończyło. Odśwież stronę później i spróbuj ponownie."
+    }
+  },
   "pt": {
     "action": {
       "revoke": "Revogar"

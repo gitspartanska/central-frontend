@@ -75,6 +75,9 @@ const { fields, submission } = useRequestData();
   "it": {
     "mappedField": "La mappa fa riferimento a questo campo."
   },
+  "pl": {
+    "mappedField": "Mapa korzysta z tego pola"
+  },
   "zh": {
     "mappedField": "地图引用此字段"
   },

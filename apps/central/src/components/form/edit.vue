@@ -228,6 +228,14 @@ body:has(#form-edit) { background-color: #fff; }
       "abandon": "このフォームの下書きは正常に削除されました。"
     }
   },
+  "pl": {
+    "alert": {
+      "upload": "Nowa definicja formularza została zapisana jako wersja robocza.",
+      "publish": "Wersja robocza została opublikowana. Urządzenia korzystające z tego formularza pobiorą teraz zaktualizowaną definicję i załączniki.",
+      "abandon": "Wersja robocza tego formularza została usunięta.",
+      "delete": "Formularz „{name}” został usunięty."
+    }
+  },
   "pt": {
     "alert": {
       "upload": "A nova definição de Formulário foi armazenada como o seu rascunho.",

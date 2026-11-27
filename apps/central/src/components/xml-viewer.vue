@@ -117,6 +117,9 @@ const formattedXml = computed(() =>
   "ja": {
     "title": "XMLの閲覧"
   },
+  "pl": {
+    "title": "Podgląd XML"
+  },
   "pt": {
     "title": "Exibir XML"
   },

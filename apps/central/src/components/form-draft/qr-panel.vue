@@ -173,6 +173,20 @@ const { projectPath } = useRoutes();
   "ja": {
     "collectProjectName": "[下書き] {name}"
   },
+  "pl": {
+    "title": "Kod testowy",
+    "introduction": {
+      "full": "To jest {temporaryCode}.",
+      "temporaryCode": "tymczasowy kod testowy"
+    },
+    "stopsWorking": "Przestanie działać po opublikowaniu tej wersji roboczej.",
+    "instructions": "Zeskanuj ten kod QR, aby skonfigurować Collect na urządzeniu do testowania i przesyłania danych do tej tabeli testowej.",
+    "codesForUsers": {
+      "full": "Kody do rozdania użytkownikom utworzysz na stronie {appUsers}.",
+      "appUsers": "Użytkownicy aplikacji"
+    },
+    "collectProjectName": "[Wersja robocza] {name}"
+  },
   "pt": {
     "title": "Código para teste",
     "introduction": {

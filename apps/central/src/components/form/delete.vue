@@ -152,6 +152,14 @@ export default {
       "フォーム{name}および、その提出済フォームが削除されます。 本当に削除してもよろしいですか？"
     ]
   },
+  "pl": {
+    "title": "Usuń formularz",
+    "introduction": [
+      "Czy na pewno chcesz usunąć formularz {name} wraz ze wszystkimi zgłoszeniami?",
+      "Formularz zostanie przeniesiony do kosza. Po 30 dniach zostanie trwale usunięty, ale do tego czasu można go przywrócić."
+    ],
+    "noDeleteEntities": "Encje utworzone przez zgłoszenia tego formularza nie zostaną usunięte. Usuwanie encji będzie możliwe w przyszłej wersji Central."
+  },
   "pt": {
     "title": "Excluir formulário",
     "introduction": [

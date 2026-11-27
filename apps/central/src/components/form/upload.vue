@@ -612,6 +612,50 @@ export default {
       "409_3": "このプロジェクトには、フォームID\"{xmlFormId}\"のフォームがすでに存在しています。"
     }
   },
+  "pl": {
+    "introduction": [
+      {
+        "create": "Aby utworzyć formularz, prześlij plik XForms XML albo plik XLSForm Excel.",
+        "update": "Aby zaktualizować wersję roboczą, prześlij plik XForms XML albo plik XLSForm Excel."
+      },
+      {
+        "full": "Jeśli nie masz jeszcze takiego pliku, są {tools} do projektowania formularzy.",
+        "tools": "dostępne narzędzia"
+      },
+      "Jeśli formularz ma załączniki, dodasz je na następnej stronie, po utworzeniu formularza."
+    ],
+    "dropZone": {
+      "full": "Upuść plik tutaj albo {chooseOne}, aby go przesłać.",
+      "chooseOne": "wybierz plik"
+    },
+    "action": {
+      "uploadAnyway": "Prześlij mimo to"
+    },
+    "alert": {
+      "fileNotReadable": "Nie udało się odczytać pliku. Mógł zostać zmieniony lub usunięty. Wybierz plik ponownie."
+    },
+    "problem": {
+      "400_8": "Przesłana definicja nie wygląda na definicję tego formularza. Ma nieprawidłowy formId (oczekiwano „{expected}”, otrzymano „{actual}”).",
+      "400_15": "Nie udało się przekonwertować pliku XLSForm: {error}",
+      "409_3": "W tym projekcie istnieje już formularz o identyfikatorze „{xmlFormId}”."
+    },
+    "fields": "Pola:",
+    "warningsText": [
+      "Tego pliku można użyć, ale może mieć następujące problemy:",
+      "Ostrzeżenia dotyczące projektu formularza:",
+      "Ostrzeżenia dotyczące przepływu pracy:",
+      {
+        "deletedFormExists": "W koszu jest formularz o identyfikatorze „{value}”. Jeśli prześlesz ten formularz, nie będzie można przywrócić tamtego formularza o tym samym identyfikatorze.",
+        "structureChanged": "Poniższe pola zostały usunięte, przemianowane albo przeniesione do innych grup lub grup powtarzalnych. Domyślnie nie będą widoczne w tabeli zgłoszeń ani uwzględniane w eksportach.",
+        "oldEntityVersion": "Wersja specyfikacji encji „{version}” nie jest zgodna z encjami offline. Zalecamy wersję 2024.1.0 lub nowszą."
+      },
+      "Popraw błędy i spróbuj ponownie.",
+      {
+        "create": "Jeśli masz pewność, że te problemy można zignorować, kliknij przycisk, aby mimo to utworzyć formularz:",
+        "update": "Jeśli masz pewność, że te problemy można zignorować, kliknij przycisk, aby mimo to zaktualizować wersję roboczą:"
+      }
+    ]
+  },
   "pt": {
     "introduction": [
       {

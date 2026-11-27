@@ -216,6 +216,12 @@ export default {
   "ja": {
     "deletedDate": "削除 {dateTime}"
   },
+  "pl": {
+    "deletedDate": "Usunięto {dateTime}",
+    "disabled": {
+      "conflict": "Nie można przywrócić tego formularza, bo istnieje aktywny formularz o tym samym identyfikatorze."
+    }
+  },
   "pt": {
     "deletedDate": "Excluído {dateTime}"
   },

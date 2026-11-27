@@ -158,6 +158,14 @@ export default {
       "downloadXlsForm": "XLSFormとしてダウンロード（{extension}形式）"
     }
   },
+  "pl": {
+    "action": {
+      "def": "Definicja",
+      "viewXml": "Pokaż XML w przeglądarce",
+      "downloadXForm": "Pobierz jako XForm (.xml)",
+      "downloadXlsForm": "Pobierz jako XLSForm ({extension})"
+    }
+  },
   "pt": {
     "action": {
       "def": "Definição",

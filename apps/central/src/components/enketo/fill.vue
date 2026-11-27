@@ -115,6 +115,12 @@ export default {
       "notOpen": "このフォームは現在、新規のフォーム提出を受け付けていません。"
     }
   },
+  "pl": {
+    "disabled": {
+      "processing": "Formularz WWW nie jest jeszcze dostępny, bo jego przetwarzanie się nie zakończyło. Odśwież stronę później i spróbuj ponownie.",
+      "notOpen": "Ten formularz nie przyjmuje obecnie nowych zgłoszeń."
+    }
+  },
   "pt": {
     "disabled": {
       "processing": "O formulário da web não está disponível ainda. O processamento dele ainda não terminou. Por favor, atualize a página mais tarde e tente novamente.",

@@ -130,6 +130,14 @@ const abandonText = computed(() => (!form.dataExists
       "publish": "下書きの公開"
     }
   },
+  "pl": {
+    "action": {
+      "delete": "Usuń formularz",
+      "abandon": "Porzuć wersję roboczą",
+      "publish": "Opublikuj wersję roboczą"
+    },
+    "title": "Gotowe do publikacji?"
+  },
   "pt": {
     "action": {
       "delete": "Excluir Formulário",

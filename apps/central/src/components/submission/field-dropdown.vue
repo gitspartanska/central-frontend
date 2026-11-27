@@ -161,6 +161,17 @@ const placeholder = (counts) => counts.selected;
       "search": "列を検索"
     }
   },
+  "pl": {
+    "field": {
+      "columns": "Wyświetlane kolumny",
+      "search": "Szukaj kolumn…"
+    },
+    "action": {
+      "all": "Wszystkie",
+      "none": "Żadne"
+    },
+    "warning": "Wybranie zbyt wielu kolumn może spowolnić komputer."
+  },
   "pt": {
     "field": {
       "columns": "Colunas exibidas",

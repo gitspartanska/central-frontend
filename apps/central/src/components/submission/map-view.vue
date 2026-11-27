@@ -121,6 +121,10 @@ defineExpose({
     "loading": "Preparazione della mappa: caricamento degli invii noti e ricerca di quelli nuovi. L'operazione potrebbe richiedere alcuni minuti.",
     "overlapTitle": "{count} Invio in quest'area | {count} Invii in quest'area | {count} Invii in quest'area"
   },
+  "pl": {
+    "loading": "Przygotowywanie mapy – wczytywanie znanych zgłoszeń i wyszukiwanie nowych. Może to chwilę potrwać.",
+    "overlapTitle": "{count} zgłoszenie w tym obszarze | {count} zgłoszenia w tym obszarze | {count} zgłoszeń w tym obszarze | {count} zgłoszenia w tym obszarze"
+  },
   "pt": {
     "overlapTitle": "{count} Resposta nessa área | {count} Respostas nessa área | {count} Respostas nessa área"
   },

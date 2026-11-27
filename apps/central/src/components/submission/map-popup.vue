@@ -195,6 +195,10 @@ const handleActions = (event) => {
     "missingField": "Questo invio è stato mappato utilizzando {field}, che non è presente nella versione pubblicata del formulario.",
     "submissionDetails": "Dettagli invio"
   },
+  "pl": {
+    "missingField": "To zgłoszenie umieszczono na mapie na podstawie pola {field}, którego nie ma w opublikowanej wersji formularza.",
+    "submissionDetails": "Szczegóły zgłoszenia"
+  },
   "pt": {
     "submissionDetails": "Detalhes da resposta"
   },

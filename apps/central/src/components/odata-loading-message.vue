@@ -196,6 +196,22 @@ const message = computed(() => {
       }
     }
   },
+  "pl": {
+    "entity": {
+      "withoutCount": "Wczytywanie encji…",
+      "all": "Wczytywanie {count} encji… | Wczytywanie {count} encji… | Wczytywanie {count} encji… | Wczytywanie {count} encji…",
+      "filtered": {
+        "withoutCount": "Wczytywanie pasujących encji…"
+      }
+    },
+    "submission": {
+      "withoutCount": "Wczytywanie zgłoszeń…",
+      "all": "Wczytywanie {count} zgłoszenia… | Wczytywanie {count} zgłoszeń… | Wczytywanie {count} zgłoszeń… | Wczytywanie {count} zgłoszenia…",
+      "filtered": {
+        "withoutCount": "Wczytywanie pasujących zgłoszeń…"
+      }
+    }
+  },
   "pt": {
     "entity": {
       "withoutCount": "Carregando Entidades…",

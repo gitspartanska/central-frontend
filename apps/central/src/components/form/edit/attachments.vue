@@ -131,6 +131,15 @@ const tag = computed(() => {
       "summary": "{changes} rispetto alla versione pubblicata"
     }
   },
+  "pl": {
+    "noAttachments": "Ta definicja nie wymaga załączników, więc nie ma nic do przesłania.",
+    "missingCount": "{count} brakujący załącznik | {count} brakujące załączniki | {count} brakujących załączników | {count} brakującego załącznika",
+    "diff": {
+      "newCount": "{count} nowy załącznik | {count} nowe załączniki | {count} nowych załączników | {count} nowego załącznika",
+      "changedCount": "{count} zmieniony załącznik | {count} zmienione załączniki | {count} zmienionych załączników | {count} zmienionego załącznika",
+      "summary": "{changes} od opublikowanej wersji"
+    }
+  },
   "pt": {
     "noAttachments": "Essa definição de formulário não requer anexos, portanto não há nada a ser carregado.",
     "missingCount": "{count} anexo faltando | {count} anexos faltando | {count} anexos faltando",

@@ -100,6 +100,12 @@ defineEmits(['update:modelValue']);
       "newest": "Il più nuovo"
     }
   },
+  "pl": {
+    "sortOptions": {
+      "alphabetical": "Alfabetycznie",
+      "newest": "Najnowsze"
+    }
+  },
   "pt": {
     "sortOptions": {
       "alphabetical": "Em ordem alfabética",

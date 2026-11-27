@@ -87,6 +87,12 @@ const { form } = useRequestData();
       "published": "Pubblicato {dateTime}"
     }
   },
+  "pl": {
+    "title": "Bieżąca wersja: {version}",
+    "subtitle": {
+      "published": "Opublikowano {dateTime}"
+    }
+  },
   "pt": {
     "subtitle": {
       "published": "Publicado em {dateTime}"

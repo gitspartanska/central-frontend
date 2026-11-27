@@ -595,6 +595,36 @@ $actions-padding-left: $label-icon-max-width + $margin-right-icon;
       "unavailable": "データのダウンロードはまだ利用できません。しばらく待って、再試行してください。"
     }
   },
+  "pl": {
+    "title": "Pobierz zgłoszenia",
+    "exportOptions": "Opcje eksportu",
+    "field": {
+      "splitSelectMultiples": "Rozdziel odpowiedzi pytań wielokrotnego wyboru na kolumny",
+      "removeGroupNames": "Usuń nazwy grup",
+      "deletedFields": "Uwzględnij pola spoza opublikowanego formularza"
+    },
+    "deletedFieldsHelp": "Użyj tej opcji, jeśli potrzebujesz pól z poprzednich wersji formularza.",
+    "noSelectMultiple": "Ten formularz nie ma pytań wielokrotnego wyboru.",
+    "encryptedForm": "Zaszyfrowanych formularzy nie można przetworzyć w ten sposób.",
+    "deletedFieldsDisabledForDraft": "Wersji roboczych formularzy nie można przetworzyć w ten sposób.",
+    "introduction": [
+      "Do pobrania tych danych potrzebne jest hasło szyfrowania."
+    ],
+    "hint": "Podpowiedź: {hint}",
+    "noRepeat": "Ten formularz nie ma grup powtarzalnych.",
+    "action": {
+      "download": {
+        "mainTable": "Główna tabela danych (bez grup powtarzalnych)",
+        "allTables": "Wszystkie tabele danych",
+        "withAttachments": "Wszystkie dane i załączniki"
+      }
+    },
+    "alert": {
+      "unavailable": "Pobieranie danych nie jest jeszcze dostępne. Spróbuj ponownie za chwilę.",
+      "submit": "Pobieranie danych wkrótce się rozpocznie. Gdy się zacznie, możesz zamknąć ten komunikat. Jeśli nie rozpocznie się w ciągu 20 sekund, spróbuj ponownie.",
+      "parseError": "Podczas pobierania danych wystąpił błąd."
+    }
+  },
   "pt": {
     "title": "Baixar Respostas",
     "exportOptions": "Opções de exportação",

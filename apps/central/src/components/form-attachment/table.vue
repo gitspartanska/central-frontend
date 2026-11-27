@@ -133,6 +133,12 @@ const dsHashset = computed(() =>
       "uploaded": "アップロード済"
     }
   },
+  "pl": {
+    "header": {
+      "uploaded": "Przesłano",
+      "size": "Rozmiar"
+    }
+  },
   "pt": {
     "header": {
       "uploaded": "Carregado"

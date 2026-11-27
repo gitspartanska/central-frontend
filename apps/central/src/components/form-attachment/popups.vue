@@ -390,6 +390,28 @@ $popup-width: 300px;
       }
     }
   },
+  "pl": {
+    "title": "Prześlij pliki",
+    "duringDragover": {
+      "dropToUpload": "Upuść teraz, aby przesłać ten plik jako {attachmentName}.",
+      "dragover": "Przeciągnij plik nad załącznik formularza, który chcesz zastąpić, i upuść, aby go przesłać.",
+      "dropToPrepare": {
+        "full": "Upuść teraz, aby przygotować {countOfFiles} do przesłania do tego formularza.",
+        "countOfFiles": "{count} plik | {count} pliki | {count} plików | {count} pliku"
+      }
+    },
+    "afterSelection": {
+      "noneMatched": "Nie rozpoznajemy przesyłanego pliku. Zmień jego nazwę na jedną z nazw wymienionych powyżej albo przeciągnij go bezpośrednio na właściwy załącznik. | Nie rozpoznajemy żadnego z przesyłanych plików. Zmień ich nazwy na nazwy wymienione powyżej albo przeciągnij je pojedynczo na właściwe załączniki. | Nie rozpoznajemy żadnego z przesyłanych plików. Zmień ich nazwy na nazwy wymienione powyżej albo przeciągnij je pojedynczo na właściwe załączniki. | Nie rozpoznajemy żadnego z przesyłanych plików. Zmień ich nazwy na nazwy wymienione powyżej albo przeciągnij je pojedynczo na właściwe załączniki."
+    },
+    "duringUpload": {
+      "total": "Czekaj, trwa przesyłanie {count} pliku: | Czekaj, trwa przesyłanie {count} plików: | Czekaj, trwa przesyłanie {count} plików: | Czekaj, trwa przesyłanie {count} pliku:",
+      "current": "Wysyłanie {filename} ({percentUploaded})",
+      "remaining": {
+        "beforeLast": "Pozostał {count} plik. | Pozostały {count} pliki. | Pozostało {count} plików. | Pozostało {count} pliku.",
+        "last": "To ostatni plik."
+      }
+    }
+  },
   "pt": {
     "title": "Subir arquivos",
     "duringDragover": {

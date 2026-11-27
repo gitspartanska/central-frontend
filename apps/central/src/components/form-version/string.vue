@@ -68,6 +68,9 @@ export default {
   "ja": {
     "blank": "(未設定)"
   },
+  "pl": {
+    "blank": "(pusta)"
+  },
   "pt": {
     "blank": "(em branco)"
   },

@@ -93,6 +93,12 @@ const afterCreate = async (form) => {
   "ja": {
     "title": "フォームの作成"
   },
+  "pl": {
+    "title": "Utwórz formularz",
+    "alert": {
+      "create": "Formularz „{name}” został utworzony jako wersja robocza."
+    }
+  },
   "pt": {
     "title": "Criar formulário"
   },

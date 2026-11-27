@@ -196,6 +196,12 @@ export default {
       "notes": "メモとコメント（任意）"
     }
   },
+  "pl": {
+    "title": "Zmień status oceny",
+    "field": {
+      "notes": "Uwagi i komentarze (opcjonalnie)"
+    }
+  },
   "pt": {
     "title": "Atualizar status de revisão",
     "field": {

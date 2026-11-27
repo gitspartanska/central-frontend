@@ -159,6 +159,17 @@ export default {
       }
     }
   },
+  "pl": {
+    "action": {
+      "download": {
+        "unfiltered": "Pobierz {count} zgłoszenie | Pobierz wszystkie {count} zgłoszenia | Pobierz wszystkie {count} zgłoszeń | Pobierz wszystkie {count} zgłoszenia",
+        "filtered": {
+          "withoutCount": "Pobierz wszystkie zgłoszenia pasujące do filtra",
+          "withCount": "Pobierz {count} zgłoszenie pasujące do filtra | Pobierz {count} zgłoszenia pasujące do filtra | Pobierz {count} zgłoszeń pasujących do filtra | Pobierz {count} zgłoszenia pasującego do filtra"
+        }
+      }
+    }
+  },
   "pt": {
     "action": {
       "download": {

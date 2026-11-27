@@ -214,6 +214,14 @@ export default {
     "trashCount": "({count})",
     "message": "フォームとフォームに関連したデータは30日後に削除されます。"
   },
+  "pl": {
+    "title": "Kosz",
+    "trashCount": "({count})",
+    "alert": {
+      "restore": "Formularz „{name}” został przywrócony."
+    },
+    "message": "Formularze i powiązane z nimi dane są usuwane po 30 dniach w koszu"
+  },
   "pt": {
     "title": "Lixeira",
     "trashCount": "({count})",

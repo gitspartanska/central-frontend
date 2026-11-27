@@ -280,6 +280,22 @@ export default {
       }
     }
   },
+  "pl": {
+    "projectNav": {
+      "action": {
+        "back": "Powrót do przeglądu projektu"
+      }
+    },
+    "formNav": {
+      "tabTitle": "Opublikuj tę wersję roboczą, aby włączyć te funkcje"
+    },
+    "infoNav": {
+      "entityLists": "{count} połączona lista encji | {count} połączone listy encji | {count} połączonych list encji | {count} połączonej listy encji",
+      "updatedDatasets": "Aktualizuje",
+      "attachedDatasets": "Używa",
+      "appUsers": "{count} przypisany użytkownik aplikacji | {count} przypisanych użytkowników aplikacji | {count} przypisanych użytkowników aplikacji | {count} przypisanego użytkownika aplikacji"
+    }
+  },
   "pt": {
     "projectNav": {
       "action": {

@@ -144,6 +144,16 @@ const setWebformsEnabled = () => {
       "useEnketo": "Usa Enketo"
     }
   },
+  "pl": {
+    "webformsConfirmation": {
+      "description": "Czy na pewno chcesz przełączyć się z Enketo na ODK Web Forms?",
+      "useOdkWebForms": "Użyj ODK Web Forms"
+    },
+    "enketoConfirmation": {
+      "description": "Czy na pewno chcesz przełączyć się z ODK Web Forms na Enketo?",
+      "useEnketo": "Użyj Enketo"
+    }
+  },
   "pt": {
     "webformsConfirmation": {
       "useOdkWebForms": "Utilizar ODK Web Forms"

@@ -95,7 +95,9 @@
     "collapse": "Zwiń",
     "selectRow": "Zaznacz wiersz",
     "reset": "Resetuj",
-    "change": "Zmień"
+    "change": "Zmień",
+    "upload": "Prześlij",
+    "restore": "Przywróć"
   },
   "field": {
     "comment": "Dodaj komentarz…",
@@ -140,6 +142,13 @@
     "user": "Użytkownik | Użytkownicy | Użytkowników | Użytkownika",
     "webUser": "Użytkownik WWW | Użytkownicy WWW | Użytkowników WWW | Użytkownika WWW"
   },
+  "count": {
+    "appUser": "{count} użytkownik aplikacji | {count} użytkowników aplikacji | {count} użytkowników aplikacji | {count} użytkownika aplikacji",
+    "attachments": "{count} załącznik | {count} załączniki | {count} załączników | {count} załącznika",
+    "form": "{count} formularz | {count} formularze | {count} formularzy | {count} formularza",
+    "submission": "{count} zgłoszenie | {count} zgłoszenia | {count} zgłoszeń | {count} zgłoszenia",
+    "warning": "{count} ostrzeżenie | {count} ostrzeżenia | {count} ostrzeżeń | {count} ostrzeżenia"
+  },
   "resource": {
     "appUser": "Użytkownik aplikacji",
     "appUsers": "Użytkownicy aplikacji",
@@ -166,13 +175,26 @@
     "submission": "Zgłoszenie",
     "submissions": "Zgłoszenia",
     "projectRoles": "Role w projekcie",
-    "formPreview": "Podgląd formularza"
+    "formPreview": "Podgląd formularza",
+    "draft": "Wersja robocza"
   },
   "login": {
     "odkLogo": "Logo ODK",
     "defaultTitle": "Witamy w ODK Central",
     "defaultDescription": "Zaloguj się na swoje konto, aby rozpocząć",
     "heroImage": "Obraz strony logowania"
+  },
+  "submission": {
+    "missingAttachment": "Brak załącznika",
+    "action": {
+      "edit": "Edytuj ({count})"
+    },
+    "editDisabled": "Nie można edytować zaszyfrowanych zgłoszeń.",
+    "binaryLinkTitle": "Plik został przesłany. Kliknij, aby pobrać.",
+    "encryptionMessage": "Podgląd danych jest niedostępny z powodu szyfrowania.",
+    "noSubmission": "(brak)",
+    "emptyTable": "Nie ma jeszcze żadnych zgłoszeń.",
+    "fileDownloadUnavailable": "Pobieranie plików jest niedostępne dla usuniętych zgłoszeń."
   },
   "common": {
     "activity": "Aktywność",
@@ -217,6 +239,12 @@
     "updateInProgress": "Trwa aktualizacja",
     "reviewState": "Status oceny",
     "status": "Status",
-    "version": "Wersja"
+    "version": "Wersja",
+    "trash": "Kosz"
+  },
+  "formStateDescription": {
+    "open": "Ten formularz można pobrać i przyjmuje zgłoszenia.",
+    "closing": "Tego formularza nie można pobrać, ale nadal przyjmuje zgłoszenia.",
+    "closed": "Tego formularza nie można pobrać i nie przyjmuje zgłoszeń."
   }
 }

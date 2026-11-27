@@ -308,6 +308,12 @@ export default {
       "back": "提出フォームの一覧に戻る"
     }
   },
+  "pl": {
+    "back": {
+      "title": "Szczegóły zgłoszenia",
+      "back": "Powrót do tabeli zgłoszeń"
+    }
+  },
   "pt": {
     "back": {
       "title": "Detalhes da resposta",

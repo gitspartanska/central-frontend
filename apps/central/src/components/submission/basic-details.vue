@@ -220,6 +220,16 @@ export default {
     "expected": "{count}件の期待されるメディアファイル数",
     "attachmentSummary": "{present} / {expected}"
   },
+  "pl": {
+    "submissionDetails": "Szczegóły zgłoszenia",
+    "formVersion": "Wersja formularza",
+    "deviceId": "Identyfikator urządzenia",
+    "userAgent": "Przeglądarka / klient",
+    "attachments": "Załączniki",
+    "present": "{count} plik | {count} pliki | {count} plików | {count} pliku",
+    "expected": "{count} oczekiwany | {count} oczekiwane | {count} oczekiwanych | {count} oczekiwanego",
+    "attachmentSummary": "{present} / {expected}"
+  },
   "pt": {
     "submissionDetails": "Detalhes da resposta",
     "formVersion": "Versão do formulário",

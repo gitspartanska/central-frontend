@@ -267,6 +267,14 @@ export default {
       "toggleDeletedSubmissions": "{count} invio cancellato | {count} invii cancellati | {count} invii cancellati"
     }
   },
+  "pl": {
+    "analyzeDisabled": "Dostęp przez OData jest niedostępny z powodu szyfrowania formularza",
+    "analyzeDisabledDeletedData": "Dostęp przez OData jest niedostępny dla usuniętych zgłoszeń",
+    "purgeDescription": "Zgłoszenia i powiązane z nimi dane są usuwane po 30 dniach w koszu",
+    "action": {
+      "toggleDeletedSubmissions": "{count} usunięte zgłoszenie | {count} usunięte zgłoszenia | {count} usuniętych zgłoszeń | {count} usuniętego zgłoszenia"
+    }
+  },
   "pt": {
     "analyzeDisabled": "O acesso ao OData não está disponível devido à encriptação do Formulário",
     "analyzeDisabledDeletedData": "O acesso ao OData não está disponível devido às Respostas excluídas",

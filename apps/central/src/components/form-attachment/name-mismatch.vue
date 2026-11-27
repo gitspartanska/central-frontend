@@ -172,6 +172,16 @@ export default {
       "ファイル名が一致しないため、ダブルチェックしています。"
     ]
   },
+  "pl": {
+    "title": {
+      "upload": "Prześlij plik",
+      "replace": "Zastąp plik"
+    },
+    "introduction": [
+      "Czy na pewno chcesz przesłać {filename} jako {attachmentName}?",
+      "Pytamy dla pewności, bo nazwy plików się różnią."
+    ]
+  },
   "pt": {
     "title": {
       "upload": "Subir arquivo",

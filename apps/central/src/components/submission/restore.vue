@@ -136,6 +136,17 @@ const restore = () => {
       "noConfirm": "Ripristino immediato senza conferma fino a quando non lascio la pagina"
     }
   },
+  "pl": {
+    "title": "Przywróć zgłoszenie",
+    "introduction": [
+      "Czy na pewno chcesz przywrócić to zgłoszenie?",
+      "Zgłoszenie zostanie przywrócone do poprzedniego stanu, razem z powiązanymi danymi, np. komentarzami.",
+      "Jeśli zgłoszenie zostanie ponownie usunięte, zostanie trwale usunięte dopiero po kolejnych 30 dniach."
+    ],
+    "field": {
+      "noConfirm": "Przywracaj od razu bez potwierdzenia, dopóki nie opuszczę strony"
+    }
+  },
   "pt": {
     "title": "Recuperar Resposta",
     "introduction": [

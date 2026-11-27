@@ -103,6 +103,12 @@ const placeholder = (counts) => {
       "none": "Nessuno/a"
     }
   },
+  "pl": {
+    "action": {
+      "all": "Wszystkie",
+      "none": "Żadne"
+    }
+  },
   "pt": {
     "action": {
       "all": "Todos",

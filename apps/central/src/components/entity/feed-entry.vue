@@ -531,6 +531,21 @@ const showBranchData = () => {
       }
     }
   },
+  "pl": {
+    "title": {
+      "submission": {
+        "approval": {
+          "full": "{reviewState} przez: {name}",
+          "reviewState": "Zatwierdzone"
+        }
+      },
+      "entity": {
+        "create": {
+          "submission": "Utworzono encję {label} na liście encji {dataset}"
+        }
+      }
+    }
+  },
   "pt": {
     "title": {
       "submission": {

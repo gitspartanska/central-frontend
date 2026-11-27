@@ -117,6 +117,12 @@ export default {
       "notOpen": "このバージョンのODK Centralでは、プレビューは、公開状態のフォームでのみ利用可能です。"
     }
   },
+  "pl": {
+    "disabled": {
+      "processing": "Podgląd tego formularza jest jeszcze przetwarzany. Odśwież stronę później i spróbuj ponownie.",
+      "notOpen": "W tej wersji ODK Central podgląd jest dostępny tylko dla formularzy w stanie Otwarty."
+    }
+  },
   "pt": {
     "disabled": {
       "processing": "A visualização prévia não terminou de processar esse formulário. Por favor, atualize a página mais tarde e tente novamente.",

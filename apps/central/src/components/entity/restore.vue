@@ -140,6 +140,11 @@ const restore = () => {
       "noConfirm": "Ripristino immediato senza conferma fino a quando non lascio la pagina"
     }
   },
+  "pl": {
+    "field": {
+      "noConfirm": "Przywracaj od razu bez potwierdzenia, dopóki nie opuszczę strony"
+    }
+  },
   "pt": {
     "title": "Recuperar {label}",
     "introduction": [

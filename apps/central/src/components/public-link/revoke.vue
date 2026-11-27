@@ -116,6 +116,12 @@ const revoke = () => {
       "一般公開リンクを無効化しようとしています。これにより、この一般公開リンクを用いた全てのデータの提出が出来なくなります。これには現在すでに入力が開始されたフォームの提出も含まれます。"
     ]
   },
+  "pl": {
+    "title": "Unieważnij link dostępu publicznego",
+    "introduction": [
+      "Zamierzasz unieważnić ten link dostępu publicznego. Wszystkie próby przesłania danych przez ten link zostaną odrzucone, także dla już rozpoczętych wypełnień."
+    ]
+  },
   "pt": {
     "title": "Revogar link de acesso público",
     "introduction": [

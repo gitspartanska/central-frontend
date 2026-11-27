@@ -662,6 +662,48 @@ export default {
       "comment": "{name}によるコメント"
     }
   },
+  "pl": {
+    "title": {
+      "create": "Przesłane przez: {name}",
+      "entity": {
+        "create": "Utworzono encję {label} na liście encji {dataset}",
+        "update": "Zaktualizowano encję {label} na liście encji {dataset}",
+        "error": "Problem z przetworzeniem encji"
+      },
+      "updateReviewState": {
+        "null": {
+          "full": "{reviewState} – {name}",
+          "reviewState": "Otrzymane"
+        },
+        "hasIssues": {
+          "full": "{reviewState} – {name}",
+          "reviewState": "Wymaga poprawek"
+        },
+        "edited": {
+          "full": "{reviewState} przez: {name}",
+          "reviewState": "Edytowane"
+        },
+        "approved": {
+          "full": "{reviewState} przez: {name}",
+          "reviewState": "Zatwierdzone"
+        },
+        "rejected": {
+          "full": "{reviewState} przez: {name}",
+          "reviewState": "Odrzucone"
+        }
+      },
+      "comment": "Komentarz: {name}",
+      "delete": "Usunięte przez: {name}",
+      "undelete": "Przywrócone przez: {name}",
+      "submissionBacklog": {
+        "hold": "Oczekuje na poprzednie zgłoszenie w łańcuchu aktualizacji offline przed aktualizacją encji",
+        "force": "Przetworzono zgłoszenie z kolejki bez poprzedniego zgłoszenia w łańcuchu aktualizacji offline",
+        "reprocess": "Otrzymano poprzednie zgłoszenie w łańcuchu aktualizacji offline"
+      }
+    },
+    "deleted": "(usunięta)",
+    "entityErrorInstructions": "Sprawdź definicję formularza i zgłoszenie pod kątem błędów. Po poprawkach edytuj zgłoszenie i prześlij je ponownie, aby ponowić przetwarzanie."
+  },
   "pt": {
     "title": {
       "create": "Enviado por {name}",

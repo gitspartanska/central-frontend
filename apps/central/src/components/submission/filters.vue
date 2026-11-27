@@ -119,6 +119,12 @@ export default {
       "submissionDate": "フォームの送信日"
     }
   },
+  "pl": {
+    "field": {
+      "submissionDate": "Data przesłania"
+    },
+    "allSubmissionDateSelected": "Cały okres"
+  },
   "pt": {
     "field": {
       "submissionDate": "Enviado em"

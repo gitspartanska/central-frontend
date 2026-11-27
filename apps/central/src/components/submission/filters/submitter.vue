@@ -196,6 +196,17 @@ const placeholder = (counts) => {
       "submitter": "フォーム送信者"
     }
   },
+  "pl": {
+    "field": {
+      "submitter": "Przesłane przez",
+      "search": "Szukaj przesyłających…"
+    },
+    "action": {
+      "all": "Wszyscy",
+      "none": "Nikt"
+    },
+    "unknown": "Nieznany przesyłający"
+  },
   "pt": {
     "field": {
       "submitter": "Enviado por",

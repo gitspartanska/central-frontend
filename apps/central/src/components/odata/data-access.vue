@@ -72,6 +72,11 @@ const { oidcEnabled } = inject('config');
       "connectData": "Collegare Dati"
     }
   },
+  "pl": {
+    "action": {
+      "connectData": "Połącz dane"
+    }
+  },
   "pt": {
     "action": {
       "connectData": "Dados de conexão"

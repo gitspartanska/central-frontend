@@ -352,6 +352,35 @@ export default {
       "409_6": "バージョン名が以前の下書き、または削除されたフォームと競合しています。以下の入力項目から新しいものに変更するか、もしくは新しい定義フォームをアップロードしてください。"
     }
   },
+  "pl": {
+    "title": "Opublikuj wersję roboczą",
+    "warnings": {
+      "attachments": {
+        "full": "Nie przesłano wszystkich {formAttachments} wymaganych przez formularz. Możesz to zignorować, ale aby dodać te załączniki później, trzeba będzie utworzyć nową wersję roboczą.",
+        "formAttachments": "załączników formularza"
+      },
+      "testing": {
+        "full": "Nie {tested} przez przesłanie zgłoszenia testowego. Nie jest to obowiązkowe, ale zdecydowanie zalecane.",
+        "tested": "przetestowano jeszcze tego formularza"
+      }
+    },
+    "introduction": [
+      "Zamierzasz ustawić tę wersję roboczą jako opublikowaną wersję formularza. Zmiany w definicji formularza i załącznikach zostaną zatwierdzone.",
+      "Istniejące zgłoszenia pozostaną bez zmian, ale wszystkie testowe zgłoszenia wersji roboczej zostaną usunięte.",
+      "Każda wersja formularza musi mieć unikalną nazwę wersji. Obecnie wersja robocza ma taką samą nazwę wersji jak wcześniej opublikowana wersja. Możesz ustawić nową nazwę, przesyłając definicję formularza z żądaną nazwą, albo wpisać ją poniżej, a serwer zmieni ją za Ciebie.",
+      "Czy chcesz kontynuować?"
+    ],
+    "newProperties": "Opublikowanie tej wersji roboczej utworzy {count} właściwość. | Opublikowanie tej wersji roboczej utworzy {count} właściwości. | Opublikowanie tej wersji roboczej utworzy {count} właściwości. | Opublikowanie tej wersji roboczej utworzy {count} właściwości.",
+    "problem": {
+      "409_6": "Nazwa wersji tej wersji roboczej koliduje z wcześniejszą wersją tego formularza albo z usuniętym formularzem. Zmień ją w polu poniżej albo prześlij nową definicję formularza."
+    },
+    "field": {
+      "note": "Uwagi do wersji"
+    },
+    "placeholder": {
+      "note": "Opisz tę wersję (opcjonalnie)…"
+    }
+  },
   "pt": {
     "title": "Publicar rascunho",
     "warnings": {

@@ -172,6 +172,14 @@ const filteredPublicLinks = computed(() => {
       "accessLink": "アクセスリンク"
     }
   },
+  "pl": {
+    "noFilterResults": "Żaden link dostępu publicznego nie pasuje do bieżącego filtra.",
+    "header": {
+      "once": "Jedno zgłoszenie",
+      "accessLink": "Link dostępu",
+      "createdAtAndActions": "{createdAt} / {actions}"
+    }
+  },
   "pt": {
     "header": {
       "once": "Resposta única",

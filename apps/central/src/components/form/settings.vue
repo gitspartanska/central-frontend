@@ -353,6 +353,32 @@ const hideAndReset = () => {
       "delete": "フォームを削除"
     }
   },
+  "pl": {
+    "state": {
+      "title": "Stan formularza",
+      "body": {
+        "full": "Stan tego formularza ustawisz w {formAccessSettings} projektu.",
+        "formAccessSettings": "ustawieniach dostępu do formularzy"
+      }
+    },
+    "action": {
+      "delete": "Usuń ten formularz"
+    },
+    "alert": {
+      "delete": "Formularz „{name}” został usunięty."
+    },
+    "webFormsSetting": {
+      "webForms": "Formularz WWW",
+      "description": "Wypełniaj, podglądaj i edytuj formularz „{formName}” za pomocą",
+      "enketoDescription": "Nie jest już aktywnie rozwijany. Używaj do specjalistycznych funkcji, których ODK Web Forms jeszcze nie obsługuje.",
+      "odkWebFormsDescription": {
+        "full": "Nowoczesne rozwiązanie, które z czasem zastąpi Enketo. {preview}.",
+        "preview": "Zobacz podgląd"
+      },
+      "enketoSelected": "Formularz „{formName}” jest teraz wypełniany, podglądany i edytowany w Enketo.",
+      "owfSelected": "Formularz „{formName}” jest teraz wypełniany, podglądany i edytowany w ODK Web Forms."
+    }
+  },
   "pt": {
     "state": {
       "title": "Status do formulário",

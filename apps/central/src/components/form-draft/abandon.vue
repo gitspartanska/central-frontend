@@ -224,6 +224,24 @@ export default {
       "abandon": "削除"
     }
   },
+  "pl": {
+    "title": {
+      "abandon": "Porzuć wersję roboczą",
+      "deleteForm": "Usuń formularz"
+    },
+    "introduction": {
+      "abandon": [
+        "Zamierzasz trwale usunąć wersję roboczą tego formularza. Zostaną usunięte robocza definicja formularza, przesłane robocze załączniki i wszystkie zgłoszenia testowe.",
+        "Opublikowana definicja formularza, jej załączniki i zgłoszenia pozostaną bez zmian."
+      ],
+      "deleteForm": [
+        "Zamierzasz usunąć tę roboczą definicję formularza razem z przesłanymi roboczymi załącznikami i wszystkimi zgłoszeniami testowymi. Formularz nie był jeszcze opublikowany, więc zostanie usunięty w całości i przeniesiony do kosza."
+      ]
+    },
+    "action": {
+      "abandon": "Porzuć"
+    }
+  },
   "pt": {
     "title": {
       "abandon": "Abandonar rascunho",

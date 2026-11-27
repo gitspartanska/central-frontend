@@ -171,6 +171,14 @@ export default {
       "idAndVersion": "フォームIDとバージョン"
     }
   },
+  "pl": {
+    "header": {
+      "closedForms": "Zamknięte formularze",
+      "reviewStates": "Statusy oceny",
+      "latest": "Ostatnie",
+      "idAndVersion": "Identyfikator i wersja"
+    }
+  },
   "pt": {
     "header": {
       "closedForms": "Formulários Fechados",

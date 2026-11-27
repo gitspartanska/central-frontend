@@ -112,6 +112,13 @@ const xmlPath = computed(() =>
       "viewXml": "XMLをブラウザで表示する"
     }
   },
+  "pl": {
+    "action": {
+      "downloadXml": "Pobierz XML",
+      "def": "Definicja",
+      "viewXml": "Pokaż XML w przeglądarce"
+    }
+  },
   "pt": {
     "action": {
       "def": "Definição",

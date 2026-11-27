@@ -434,6 +434,20 @@ export default {
       "success": "{count}のファイルのアップロードに成功"
     }
   },
+  "pl": {
+    "action": {
+      "upload": "wybierz pliki"
+    },
+    "orDrag": "lub przeciągnij pliki na tę sekcję, aby je przesłać",
+    "problem": {
+      "noneUploaded": "{message} Nie przesłano żadnego pliku.",
+      "someUploaded": "{message} Przesłano tylko {uploaded} z {total} plików. | {message} Przesłano tylko {uploaded} z {total} plików. | {message} Przesłano tylko {uploaded} z {total} plików. | {message} Przesłano tylko {uploaded} z {total} plików."
+    },
+    "alert": {
+      "success": "Przesłano {count} plik. | Przesłano {count} pliki. | Przesłano {count} plików. | Przesłano {count} pliku.",
+      "link": "Lista encji została połączona."
+    }
+  },
   "pt": {
     "problem": {
       "noneUploaded": "{message} Nenhum arquivo foi carregado.",

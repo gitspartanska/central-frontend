@@ -351,6 +351,25 @@ export default {
       "title": "１つ以上のファイルをドラッグ＆ドロップしてアップロードする。"
     }
   },
+  "pl": {
+    "type": {
+      "image": "Obraz",
+      "audio": "Dźwięk",
+      "video": "Wideo",
+      "file": "Plik danych"
+    },
+    "replace": "Zastąp",
+    "notUploaded": {
+      "text": "Jeszcze nie przesłano",
+      "title": "Aby przesłać pliki, przeciągnij i upuść jeden lub więcej plików na tę stronę"
+    },
+    "linkedToDataset": "Połączono z listą encji {datasetName}",
+    "uploadToOverride": "Prześlij plik, aby go zastąpić.",
+    "action": {
+      "linkDataset": "Połącz listę encji {datasetName}"
+    },
+    "override": "Zastąp"
+  },
   "pt": {
     "type": {
       "image": "Imagem",

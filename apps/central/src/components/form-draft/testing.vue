@@ -153,6 +153,14 @@ const hidePopover = () => { popoverData.target = null; };
       "willBeDeleted": "verrà cancellato"
     }
   },
+  "pl": {
+    "title": "Testuj tę wersję roboczą",
+    "entitiesTesting": "Ta definicja formularza tworzy lub aktualizuje encje. Wersje robocze formularzy nie tworzą ani nie aktualizują encji, więc aby sprawdzić działanie encji, trzeba opublikować formularz.",
+    "deletionWarning": {
+      "full": "Zgłoszenia przesłane tutaj {willBeDeleted} po opublikowaniu tej wersji roboczej!",
+      "willBeDeleted": "zostaną usunięte"
+    }
+  },
   "pt": {
     "title": "Testar esse Rascunho",
     "deletionWarning": {

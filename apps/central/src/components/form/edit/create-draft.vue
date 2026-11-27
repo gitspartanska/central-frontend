@@ -134,6 +134,15 @@ const create = () => {
       "create": "新規下書きの作成"
     }
   },
+  "pl": {
+    "title": "Wersja robocza",
+    "subtitle": "Brak aktywnej wersji roboczej tego formularza",
+    "toMakeChanges": "aby wprowadzić zmiany w tym formularzu lub jego załącznikach.",
+    "noEffectUntilPublish": "Opublikowana wersja nie zmieni się, dopóki nie opublikujesz wersji roboczej.",
+    "action": {
+      "create": "Utwórz nową wersję roboczą"
+    }
+  },
   "pt": {
     "title": "Versão Rascunho",
     "subtitle": "Não há Rascunho ativo para esse Formulário",

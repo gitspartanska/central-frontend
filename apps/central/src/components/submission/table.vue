@@ -174,6 +174,12 @@ defineExpose({ afterReview, afterDelete });
       "stateAndActions": "レビュー・ステータスと操作"
     }
   },
+  "pl": {
+    "header": {
+      "stateAndActions": "Stan i akcje",
+      "deletedAt": "Data usunięcia"
+    }
+  },
   "pt": {
     "header": {
       "stateAndActions": "Status e ações",
