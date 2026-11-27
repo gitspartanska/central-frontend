@@ -71,6 +71,9 @@ defineOptions({
   "it": {
     "help": "Aiuto"
   },
+  "pl": {
+    "help": "Pomoc"
+  },
   "pt": {
     "help": "Ajuda"
   },

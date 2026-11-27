@@ -1,0 +1,222 @@
+{
+  "title": {
+    "resetPassword": "Resetowanie hasła",
+    "setPassword": "Ustawienie hasła",
+    "editProfile": "Edycja profilu",
+    "download": "Pobieranie",
+    "pageNotFound": "Nie znaleziono strony",
+    "details": "Szczegóły"
+  },
+  "projectShow": {
+    "tab": {
+      "formAccess": "Dostęp do formularzy"
+    }
+  },
+  "formHead": {
+    "tab": {
+      "publicAccess": "Dostęp publiczny",
+      "versions": "Wersje",
+      "editForm": "Edycja formularza"
+    }
+  },
+  "systemHome": {
+    "title": "Zarządzanie systemem",
+    "tab": {
+      "audits": "Dziennik audytu serwera",
+      "customization": "Personalizacja",
+      "analytics": "Raportowanie użycia"
+    }
+  },
+  "role": {
+    "none": "Brak",
+    "admin": "Administrator",
+    "manager": "Kierownik projektu",
+    "viewer": "Przeglądający projekt",
+    "formfill": "Zbierający dane"
+  },
+  "formState": {
+    "open": "Otwarty",
+    "closing": "Zamykany",
+    "closed": "Zamknięty",
+    "unpublished": "Jeszcze nieopublikowany"
+  },
+  "reviewState": {
+    "received": "Otrzymane",
+    "hasIssues": "Wymaga poprawek",
+    "edited": "Edytowane",
+    "approved": "Zatwierdzone",
+    "rejected": "Odrzucone",
+    "null": "@:reviewState.received"
+  },
+  "audit": {
+    "action": {
+      "user": {
+        "session_create": "@:action.logIn"
+      }
+    }
+  },
+  "action": {
+    "add": "Dodaj",
+    "cancel": "Anuluj",
+    "clear": "Wyczyść",
+    "close": "Zamknij",
+    "comment": "Skomentuj",
+    "continue": "Dalej",
+    "create": "Utwórz",
+    "createSubmission": "Nowe zgłoszenie",
+    "delete": "Usuń",
+    "done": "Gotowe",
+    "download": "Pobierz",
+    "edit": "Edytuj",
+    "editProfile": "Edytuj profil",
+    "finish": "Zakończ",
+    "logIn": "Zaloguj się",
+    "looksGood": "Wszystko się zgadza, kontynuuj",
+    "more": "Więcej",
+    "neverMind": "Jednak anuluj",
+    "next": "Dalej",
+    "noCancel": "Nie, anuluj",
+    "ok": "OK",
+    "proceed": "Kontynuuj",
+    "refresh": "Odśwież",
+    "refreshPage": "Odśwież stronę",
+    "resetPassword": "Zresetuj hasło",
+    "review": "Oceń",
+    "save": "Zapisz",
+    "saveSettings": "Zapisz ustawienia",
+    "sort": "Sortuj",
+    "tryAgain": "Spróbuj ponownie",
+    "undo": "Cofnij",
+    "update": "Aktualizuj",
+    "yesProceed": "Tak, kontynuuj",
+    "showPreview": "Podgląd",
+    "hidePreview": "Ukryj podgląd",
+    "expand": "Rozwiń",
+    "collapse": "Zwiń",
+    "selectRow": "Zaznacz wiersz",
+    "reset": "Resetuj",
+    "change": "Zmień"
+  },
+  "field": {
+    "comment": "Dodaj komentarz…",
+    "dateRange": "Zakres dat",
+    "displayName": "Nazwa wyświetlana",
+    "email": "Adres e-mail",
+    "name": "Nazwa",
+    "newPassword": "Nowe hasło",
+    "oldPassword": "Stare hasło",
+    "passphrase": "Hasło szyfrowania",
+    "password": "Hasło",
+    "passwordConfirm": "Nowe hasło (powtórz)",
+    "title": "Tytuł",
+    "type": "Typ"
+  },
+  "header": {
+    "actions": "Akcje",
+    "created": "Utworzono",
+    "createdBy": "Utworzone przez",
+    "createdAt": "Data utworzenia",
+    "updatedBy": "Zaktualizowane przez",
+    "displayName": "Nazwa wyświetlana",
+    "email": "Adres e-mail",
+    "instanceId": "Identyfikator instancji",
+    "lastSubmission": "Ostatnie zgłoszenie",
+    "recentActivity": "Ostatnia aktywność",
+    "name": "Nazwa",
+    "listName": "Nazwa listy",
+    "submitterName": "Przesłane przez",
+    "submissionDate": "Data przesłania",
+    "time": "Czas",
+    "type": "Typ",
+    "entities": "Liczba encji",
+    "lastEntity": "Ostatnia encja",
+    "value": "Wartość"
+  },
+  "plural": {
+    "appUser": "Użytkownik aplikacji | Użytkownicy aplikacji | Użytkowników aplikacji | Użytkownika aplikacji",
+    "form": "Formularz | Formularze | Formularzy | Formularza",
+    "project": "Projekt | Projekty | Projektów | Projektu",
+    "submission": "Zgłoszenie | Zgłoszenia | Zgłoszeń | Zgłoszenia",
+    "user": "Użytkownik | Użytkownicy | Użytkowników | Użytkownika",
+    "webUser": "Użytkownik WWW | Użytkownicy WWW | Użytkowników WWW | Użytkownika WWW"
+  },
+  "resource": {
+    "appUser": "Użytkownik aplikacji",
+    "appUsers": "Użytkownicy aplikacji",
+    "attachments": "Załączniki",
+    "config": "Konfiguracja serwera",
+    "entity": "Encja",
+    "entities": "Encje",
+    "entityList": "Lista encji",
+    "entityLists": "Listy encji",
+    "form": "Formularz",
+    "forms": "Formularze",
+    "newForm": "Nowy formularz",
+    "formAttachments": "Załączniki formularza",
+    "project": "Projekt",
+    "projects": "Projekty",
+    "property": "Właściwość",
+    "properties": "Właściwości",
+    "publicLink": "Link dostępu publicznego",
+    "user": "Użytkownik",
+    "users": "Użytkownicy",
+    "webUser": "Użytkownik WWW",
+    "webUsers": "Użytkownicy WWW",
+    "session": "Sesja",
+    "submission": "Zgłoszenie",
+    "submissions": "Zgłoszenia",
+    "projectRoles": "Role w projekcie",
+    "formPreview": "Podgląd formularza"
+  },
+  "login": {
+    "odkLogo": "Logo ODK",
+    "defaultTitle": "Witamy w ODK Central",
+    "defaultDescription": "Zaloguj się na swoje konto, aby rozpocząć",
+    "heroImage": "Obraz strony logowania"
+  },
+  "common": {
+    "activity": "Aktywność",
+    "anybody": "(Ktokolwiek)",
+    "areYouSure": "Czy na pewno chcesz kontynuować?",
+    "basicInfo": "Informacje podstawowe",
+    "conflict": "Konflikt",
+    "conflicts": "Konflikty",
+    "dangerZone": "Strefa zagrożenia",
+    "data": "Dane",
+    "docs": "Dokumentacja",
+    "emptyMap": "Brak danych do wyświetlenia na mapie.",
+    "emptyValue": "(puste)",
+    "error": "Błąd",
+    "filter": "Filtr",
+    "forum": "Forum",
+    "lastUpdate": "Ostatnia aktualizacja",
+    "loading": "Wczytywanie…",
+    "map": "Mapa",
+    "no": "Nie",
+    "noResults": "Brak wyników",
+    "noUndo": "Tej operacji nie można cofnąć.",
+    "rowNumber": "Wiersz",
+    "success": "Gotowe!",
+    "system": "System",
+    "yes": "Tak",
+    "tab": {
+      "settings": "Ustawienia"
+    },
+    "table": "Tabela",
+    "total": "Razem",
+    "totalSubmissions": "Liczba zgłoszeń",
+    "propertiesCount": "{inform} z {count} właściwości | {inform} z {count} właściwości | {inform} z {count} właściwości | {inform} z {count} właściwości",
+    "new": "Nowość!",
+    "totalEntities": "Liczba encji",
+    "versionShort": "v{version}",
+    "warning": "Ostrzeżenie",
+    "recommended": "zalecane",
+    "none": "(brak)",
+    "search": "Szukaj",
+    "useEnketo": "Tryb zgodności z Enketo",
+    "updateInProgress": "Trwa aktualizacja",
+    "reviewState": "Status oceny",
+    "status": "Status",
+    "version": "Wersja"
+  }
+}

@@ -96,6 +96,9 @@ const selectLocale = (locale) => {
   "ja": {
     "helpTranslate": "Centralの翻訳に貢献する"
   },
+  "pl": {
+    "helpTranslate": "Pomóż tłumaczyć Central"
+  },
   "pt": {
     "helpTranslate": "Ajude a traduzir o Central"
   },

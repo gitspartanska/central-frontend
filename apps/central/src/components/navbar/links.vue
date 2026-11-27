@@ -97,6 +97,9 @@ export default {
   "ja": {
     "current": "現在"
   },
+  "pl": {
+    "current": "bieżące"
+  },
   "pt": {
     "current": "atual"
   },

@@ -203,6 +203,9 @@ $border-height: 3px;
   "ja": {
     "analyticsNotice": "Centralの改善を支援！"
   },
+  "pl": {
+    "analyticsNotice": "Pomóż ulepszyć Central!"
+  },
   "pt": {
     "analyticsNotice": "Ajude a melhorar o Central!"
   },

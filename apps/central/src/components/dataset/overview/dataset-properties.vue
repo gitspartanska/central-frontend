@@ -250,6 +250,11 @@ const deleteProperty = () => {
     },
     "deleted": "La proprietà “{name}” è stata eliminata."
   },
+  "pl": {
+    "confirmation": {
+      "confirm": "@:action.delete"
+    }
+  },
   "pt": {
     "emptyTable": "As Entidades nesta Lista de Entidades não têm nenhuma propriedade definida pelo usuário.",
     "none": "(Nenhum)",

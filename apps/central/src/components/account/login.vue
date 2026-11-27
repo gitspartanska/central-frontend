@@ -393,6 +393,24 @@ export default {
       "401_2": "メールアドレスとパスワードの一方、または両方が違います。"
     }
   },
+  "pl": {
+    "alert": {
+      "alreadyLoggedIn": "Użytkownik jest już zalogowany. Odśwież stronę, aby kontynuować.",
+      "changePassword": "Aby chronić konto, użyj hasła o długości co najmniej 10 znaków."
+    },
+    "oidc": {
+      "body": "Kliknij Dalej, aby przejść do strony logowania.",
+      "error": {
+        "auth-ok-user-not-found": "Z Twoim adresem e-mail nie jest powiązane żadne konto Central. Poproś administratora Central o utworzenie konta.",
+        "email-not-verified": "Twój adres e-mail nie został zweryfikowany przez serwer logowania. Skontaktuj się z administratorem serwera.",
+        "email-claim-not-provided": "Central nie ma dostępu do adresu e-mail powiązanego z Twoim kontem. Przyczyną może być błędna konfiguracja po stronie administratora serwera albo brak adresu e-mail w Twoim koncie. Może to też wynikać z ustawień prywatności wybranych podczas logowania. W takim przypadku spróbuj ponownie i zezwól na udostępnienie adresu e-mail.",
+        "internal-server-error": "Podczas logowania wystąpił błąd. Skontaktuj się z administratorem serwera."
+      }
+    },
+    "problem": {
+      "401_2": "Nieprawidłowy adres e-mail lub hasło."
+    }
+  },
   "pt": {
     "alert": {
       "alreadyLoggedIn": "O usuário encontrasse logado atualmente. Por favor atualize a página para continuar.",

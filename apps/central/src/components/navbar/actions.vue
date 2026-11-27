@@ -164,6 +164,15 @@ export default {
       "logOut": "ログアウトに成功しました。"
     }
   },
+  "pl": {
+    "notLoggedIn": "Niezalogowany",
+    "action": {
+      "logOut": "Wyloguj się"
+    },
+    "alert": {
+      "logOut": "Wylogowano pomyślnie."
+    }
+  },
   "pt": {
     "notLoggedIn": "Não está logado",
     "action": {
