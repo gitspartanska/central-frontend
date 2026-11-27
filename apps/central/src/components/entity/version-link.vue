@@ -99,6 +99,11 @@ const text = computed(() => {
     "api": "Aggiornato da {name}",
     "bulk": "File {filename} caricato da {name}"
   },
+  "pl": {
+    "submission": "Zgłoszenie {instanceName}",
+    "api": "Aktualizacja: {name}",
+    "bulk": "Plik {filename} przesłany przez: {name}"
+  },
   "pt": {
     "submission": "Resposta {instanceName}",
     "api": "Atualização por {name}",

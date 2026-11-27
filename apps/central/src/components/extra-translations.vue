@@ -60,6 +60,13 @@ using existing transifex process.
       "sentence2": "Se non si vuole mantenere Central, provare con {OdkCloudLink}."
     }
   },
+  "pl": {
+    "outdatedVersionHtml": {
+      "heading": "Używasz mocno nieaktualnej wersji ODK Central",
+      "sentence1": "Zaktualizuj teraz, aby chronić dane i korzystać z najnowszych funkcji.",
+      "sentence2": "Jeśli nie chcesz samodzielnie utrzymywać Central, wypróbuj {OdkCloudLink}."
+    }
+  },
   "pt": {
     "outdatedVersionHtml": {
       "heading": "Você está usando uma versão consideravelmente ultrapassada do ODK Central",

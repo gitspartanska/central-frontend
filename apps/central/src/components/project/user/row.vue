@@ -194,6 +194,12 @@ export default {
       "projectRole": "プロジェクトでの役割"
     }
   },
+  "pl": {
+    "cannotAssignRole": "Nie możesz zmienić własnej roli w projekcie.",
+    "field": {
+      "projectRole": "Rola w projekcie"
+    }
+  },
   "pt": {
     "cannotAssignRole": "Você não pode alterar a sua própria função no projeto.",
     "field": {

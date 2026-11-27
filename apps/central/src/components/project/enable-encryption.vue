@@ -605,6 +605,60 @@ export default {
       {}
     ]
   },
+  "pl": {
+    "title": "Włącz szyfrowanie",
+    "steps": [
+      {
+        "introduction": [
+          [
+            "Po włączeniu szyfrowania:",
+            "Dane ukończonych zgłoszeń będą szyfrowane na urządzeniach mobilnych.",
+            "Dane zgłoszeń przechowywane na serwerze Central będą zaszyfrowane.",
+            [
+              "Formularze z ręcznie skonfigurowanymi kluczami {submission} nadal będą ich używać i trzeba je będzie odszyfrowywać ręcznie.",
+              "Aby te formularze korzystały z automatycznego szyfrowania Central, usuń z nich konfigurację {base64RsaPublicKey}."
+            ],
+            "Nie będzie już można edytować ani przeglądać danych zgłoszeń online.",
+            "Nie będzie już można analizować danych przez OData.",
+            "Nie będzie już można edytować zgłoszeń w przeglądarce.",
+            "Nowe zgłoszenia nie będą już przetwarzane na encje."
+          ],
+          [
+            "Ponadto w tej wersji ODK Central:",
+            [
+              "Istniejące zgłoszenia pozostaną niezaszyfrowane."
+            ],
+            [
+              "Po włączeniu szyfrowania nie można go wyłączyć."
+            ],
+            "Zgłoszenia testowe istniejących wersji roboczych formularzy zostaną trwale usunięte."
+          ],
+          {
+            "full": "Więcej o szyfrowaniu przeczytasz {here}. Jeśli tego chcesz, kliknij Dalej.",
+            "here": "tutaj"
+          }
+        ]
+      },
+      {
+        "introduction": [
+          "Najpierw wybierz hasło szyfrowania. Serwer go nie przechowuje. Tylko osoby, które je znają, mogą odszyfrować i odczytać dane zgłoszeń.",
+          {
+            "full": "Jeśli zgubisz to hasło szyfrowania, {no} sposobu na odzyskanie ani hasła, ani danych.",
+            "no": "nie ma"
+          }
+        ]
+      }
+    ],
+    "success": [
+      "Szyfrowanie zostało skonfigurowane dla tego projektu. Aby zaczęło działać, urządzenia mobilne muszą pobrać lub ponownie pobrać najnowsze formularze."
+    ],
+    "field": {
+      "hint": "Podpowiedź do hasła szyfrowania (opcjonalnie)"
+    },
+    "alert": {
+      "passphraseTooShort": "Hasło szyfrowania musi mieć co najmniej 10 znaków."
+    }
+  },
   "pt": {
     "title": "Habilitar encriptação",
     "steps": [

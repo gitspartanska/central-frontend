@@ -154,6 +154,13 @@ watchEffect(() => {
     "upload": "Carica",
     "submissionDeleted": "Questo invio è stato eliminato."
   },
+  "pl": {
+    "entityDetails": "Szczegóły encji",
+    "creatingSubmission": "Zgłoszenie tworzące",
+    "creatingSource": "Źródło utworzenia",
+    "upload": "Przesłany plik",
+    "submissionDeleted": "To zgłoszenie zostało usunięte."
+  },
   "pt": {
     "entityDetails": "Detalhes da Entidade",
     "creatingSubmission": "Criando Resposta",

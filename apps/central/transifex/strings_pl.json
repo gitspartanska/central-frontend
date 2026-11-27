@@ -141,212 +141,212 @@
   "audit": {
     "category": {
       "nonverbose": {
-        "string": "",
+        "string": "Wszystkie działania",
         "developer_comment": "This is a category of actions performed on the server. It is shown in a dropdown when filtering the log of actions by type."
       },
       "user": {
-        "string": "",
+        "string": "Działania użytkowników WWW",
         "developer_comment": "This is a category of actions performed on the server. It is shown in a dropdown when filtering the log of actions by type."
       },
       "project": {
-        "string": "",
+        "string": "Działania w projektach",
         "developer_comment": "This is a category of actions performed on the server. It is shown in a dropdown when filtering the log of actions by type."
       },
       "form": {
-        "string": "",
+        "string": "Działania na formularzach",
         "developer_comment": "This is a category of actions performed on the server. It is shown in a dropdown when filtering the log of actions by type."
       },
       "field_key": {
-        "string": "",
+        "string": "Działania użytkowników aplikacji",
         "developer_comment": "This is a category of actions performed on the server. It is shown in a dropdown when filtering the log of actions by type."
       },
       "public_link": {
-        "string": "",
+        "string": "Działania na linkach dostępu publicznego",
         "developer_comment": "This is a category of actions performed on the server. It is shown in a dropdown when filtering the log of actions by type."
       },
       "dataset": {
-        "string": "",
+        "string": "Działania na listach encji",
         "developer_comment": "This is a category of actions performed on the server. It is shown in a dropdown when filtering the log of actions by type."
       },
       "config": {
-        "string": "",
+        "string": "Działania w konfiguracji serwera",
         "developer_comment": "This is a category of actions performed on the server. It is shown in a dropdown when filtering the log of actions by type."
       },
       "upgrade": {
-        "string": "",
+        "string": "Aktualizacja serwera",
         "developer_comment": "This is a category of actions performed on the server. It is shown in a dropdown when filtering the log of actions by type."
       },
       "task": {
-        "string": "",
+        "string": "Operacja systemowa",
         "developer_comment": "This is a category of actions performed on the server. It is shown in a dropdown when filtering the log of actions by type."
       }
     },
     "action": {
       "default": {
         "create": {
-          "string": "",
+          "string": "Utworzenie",
           "developer_comment": "This is shown in the log of actions performed on the server. It is a type of action."
         },
         "update": {
-          "string": "",
+          "string": "Zmiana danych",
           "developer_comment": "This is shown in the log of actions performed on the server. It is a type of action."
         },
         "session_end": {
-          "string": "",
+          "string": "Unieważnienie",
           "developer_comment": "This is shown in the log of actions performed on the server. It is a type of action."
         },
         "delete": {
-          "string": "",
+          "string": "Usunięcie",
           "developer_comment": "This is shown in the log of actions performed on the server. It is a type of action."
         },
         "property_set": {
-          "string": "",
+          "string": "Ustawienie właściwości",
           "developer_comment": "This is shown in the log of actions performed on the server. It is a type of action."
         }
       },
       "analytics": {
-        "string": "",
+        "string": "Raport użycia",
         "developer_comment": "This is shown in the log of actions performed on the server."
       },
       "blobs": {
         "s3_upload": {
-          "string": "",
+          "string": "Przesłanie plików do magazynu",
           "developer_comment": "This is shown in the log of actions performed on the server."
         },
         "s3_failed_to_pending": {
-          "string": "",
+          "string": "Oznaczenie plików do ponownego przesłania do magazynu",
           "developer_comment": "This is shown in the log of actions performed on the server."
         }
       },
       "config": {
         "set": {
-          "string": "",
+          "string": "Ustawienie",
           "developer_comment": "This is shown in the log of actions performed on the server. It is a type of action that can be taken on a Server Configuration."
         }
       },
       "dataset": {
         "update": {
-          "string": "",
+          "string": "Aktualizacja",
           "developer_comment": "This is shown in the log of actions performed on the server. It is a type of action that can be taken on an Entity List."
         },
         "update_publish": {
-          "string": "",
+          "string": "Publikacja",
           "developer_comment": "This is shown in the log of actions performed on the server. It is a type of action that can be taken on an Entity List."
         },
         "update_property_delete": {
-          "string": "",
+          "string": "Usunięcie właściwości",
           "developer_comment": "This is shown in the log of actions performed on the server. It is a type of action that can be taken on an Entity List."
         }
       },
       "entity": {
         "bulk_delete": {
-          "string": "",
+          "string": "Usunięcie zbiorcze",
           "developer_comment": "This is the text for an action, for example, the text of a button."
         },
         "bulk_restore": {
-          "string": "",
+          "string": "Przywrócenie zbiorcze",
           "developer_comment": "This is the text for an action, for example, the text of a button."
         }
       },
       "actor_property": {
         "create": {
-          "string": "",
+          "string": "Utworzenie właściwości niestandardowej",
           "developer_comment": "This is shown in the log of actions performed on the server. It is a type of action that can be taken on an Actor Property."
         }
       },
       "field_key": {
         "assignment_create": {
-          "string": "",
+          "string": "Nadanie dostępu",
           "developer_comment": "This is shown in the log of actions performed on the server. It is a type of action that can be taken on an App User."
         },
         "assignment_delete": {
-          "string": "",
+          "string": "Odebranie dostępu",
           "developer_comment": "This is shown in the log of actions performed on the server. It is a type of action that can be taken on an App User."
         }
       },
       "form": {
         "update_draft_set": {
-          "string": "",
+          "string": "Utworzenie lub aktualizacja wersji roboczej",
           "developer_comment": "This is shown in the log of actions performed on the server. It is a type of action that can be taken on a Form."
         },
         "update_draft_replace": {
-          "string": "",
+          "string": "Zastąpienie wersji roboczej",
           "developer_comment": "This is shown in the log of actions performed on the server. It is a type of action that can be taken on a Form."
         },
         "update_draft_update": {
-          "string": "",
+          "string": "Zmiana ustawień wersji roboczej",
           "developer_comment": "This is shown in the log of actions performed on the server. It is a type of action that can be taken on a Form."
         },
         "update_publish": {
-          "string": "",
+          "string": "Publikacja wersji roboczej",
           "developer_comment": "This is shown in the log of actions performed on the server. It is a type of action that can be taken on a Form."
         },
         "update_draft_delete": {
-          "string": "",
+          "string": "Porzucenie wersji roboczej",
           "developer_comment": "This is shown in the log of actions performed on the server. It is a type of action that can be taken on a Form."
         },
         "attachment_update": {
-          "string": "",
+          "string": "Aktualizacja załączników",
           "developer_comment": "This is shown in the log of actions performed on the server. It is a type of action that can be taken on a Form."
         },
         "submission_export": {
-          "string": "",
+          "string": "Pobranie zgłoszeń",
           "developer_comment": "This is shown in the log of actions performed on the server. It is a type of action that can be taken on a Form."
         },
         "restore": {
-          "string": "",
+          "string": "Przywrócenie",
           "developer_comment": "This is shown in the log of actions performed on the server. It is a type of action that can be taken on a Form."
         },
         "purge": {
-          "string": "",
+          "string": "Trwałe usunięcie",
           "developer_comment": "This is shown in the log of actions performed on the server. It is a type of action that can be taken on a Form."
         }
       },
       "public_link": {
         "assignment_create": {
-          "string": "",
+          "string": "Nadanie dostępu",
           "developer_comment": "This is shown in the log of actions performed on the server. It is a type of action that can be taken on a Public Access Link."
         },
         "assignment_delete": {
-          "string": "",
+          "string": "Odebranie dostępu",
           "developer_comment": "This is shown in the log of actions performed on the server. It is a type of action that can be taken on a Public Access Link."
         }
       },
       "submission": {
         "purge": {
-          "string": "",
+          "string": "Trwałe usunięcie zgłoszeń",
           "developer_comment": "This is shown in the log of actions performed on the server."
         }
       },
       "upgrade": {
         "process_form": {
-          "string": "",
+          "string": "Przetworzenie formularza",
           "developer_comment": "This is shown in the log of actions performed on the server. It is a type of action that the server performs when it is upgraded."
         },
         "process_form_draft": {
-          "string": "",
+          "string": "Przetworzenie wersji roboczej formularza",
           "developer_comment": "This is shown in the log of actions performed on the server. It is a type of action that the server performs when it is upgraded."
         },
         "process_form_entities_version": {
-          "string": "",
+          "string": "Oznaczenie formularza do aktualizacji",
           "developer_comment": "This is shown in the log of actions performed on the server. It is a type of action that the server performs when it is upgraded."
         },
         "server": {
-          "string": "",
+          "string": "Nowa wersja",
           "developer_comment": "This is shown in the log of actions performed on the server. It is a type of action that the server performs when it is upgraded."
         }
       },
       "user": {
         "assignment_create": {
-          "string": "",
+          "string": "Przypisanie roli",
           "developer_comment": "This is shown in the log of actions performed on the server. It is a type of action that can be taken on or for a Web User."
         },
         "assignment_delete": {
-          "string": "",
+          "string": "Odebranie roli",
           "developer_comment": "This is shown in the log of actions performed on the server. It is a type of action that can be taken on or for a Web User."
         },
         "delete": {
-          "string": "",
+          "string": "Wyłączenie konta",
           "developer_comment": "This is shown in the log of actions performed on the server. It is a type of action that can be taken on or for a Web User."
         }
       }
@@ -795,50 +795,50 @@
   },
   "alert": {
     "passwordTooShort": {
-      "string": ""
+      "string": "Hasło musi mieć co najmniej 10 znaków."
     },
     "updateEntity": {
-      "string": ""
+      "string": "Encja została zaktualizowana."
     },
     "updateReviewState": {
-      "string": ""
+      "string": "Ocena została zapisana."
     },
     "versionChange": {
-      "string": ""
+      "string": "Serwer został zaktualizowany."
     },
     "submissionDeleted": {
-      "string": ""
+      "string": "Zgłoszenie zostało usunięte."
     },
     "submissionRestored": {
-      "string": ""
+      "string": "Zgłoszenie zostało przywrócone."
     },
     "entityRestored": {
-      "string": ""
+      "string": "Encja „{label}” została przywrócona."
     }
   },
   "moreInfo": {
     "clickHere": {
       "full": {
-        "string": "",
+        "string": "Aby dowiedzieć się więcej, {clickHere}.",
         "developer_comment": "{clickHere} is a separate string that will be translated below. Its text will be formatted within ODK Central, for example, it might be bold or a link. Its text is:\n\nclick here"
       },
       "clickHere": {
-        "string": "",
+        "string": "kliknij tutaj",
         "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {clickHere} is in the following text:\n\nFor more information, {clickHere}."
       }
     },
     "helpArticle": {
       "full": {
-        "string": "",
+        "string": "Więcej informacji znajdziesz w {helpArticle}.",
         "developer_comment": "{helpArticle} is a separate string that will be translated below. Its text will be formatted within ODK Central, for example, it might be bold or a link. Its text is:\n\nthis help article"
       },
       "helpArticle": {
-        "string": "",
+        "string": "tym artykule pomocy",
         "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {helpArticle} is in the following text:\n\nFor more information, please see {helpArticle}."
       }
     },
     "learnMore": {
-      "string": "",
+      "string": "Dowiedz się więcej.",
       "developer_comment": "This is a link to more information."
     }
   },
@@ -859,20 +859,20 @@
   },
   "analytics": {
     "alwaysImprove": {
-      "string": ""
+      "string": "Stale pracujemy nad ulepszaniem ODK Central."
     },
     "needFeedback": {
       "full": {
-        "string": "",
+        "string": "Potrzebujemy do tego {your} opinii, aby zrozumieć, jak korzystasz z Central i co możemy dla Ciebie poprawić.",
         "developer_comment": "\"This\" refers to improving Central.\n\n{your} is a separate string that will be translated below. Its text will be formatted within ODK Central, for example, it might be bold or a link. Its text is:\n\nyour"
       },
       "your": {
-        "string": "",
+        "string": "Twojej",
         "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {your} is in the following text:\n\nTo do this, we need {your} feedback, so that we can understand how you are using Central, and how it could be better for you."
       }
     },
     "mailingListOptIn": {
-      "string": ""
+      "string": "Wysyłaj mi od czasu do czasu wiadomości o nowych funkcjach i dobrych praktykach."
     }
   },
   "submission": {
@@ -909,24 +909,24 @@
   },
   "entity": {
     "label": {
-      "string": "",
+      "string": "Etykieta",
       "developer_comment": "This is the label of an Entity."
     },
     "entityLabel": {
-      "string": ""
+      "string": "Etykieta encji"
     },
     "entityId": {
-      "string": "",
+      "string": "Identyfikator encji",
       "developer_comment": "This is the UUID of an Entity."
     },
     "noProperties": {
-      "string": ""
+      "string": "Ten formularz ustawia tylko „label”."
     },
     "noEntity": {
-      "string": ""
+      "string": "(brak)"
     },
     "conflictsCount": {
-      "string": "{count, plural, one {} few {} many {} other {}}"
+      "string": "{count, plural, one {{count} konflikt} few {{count} konflikty} many {{count} konfliktów} other {{count} konfliktu}}"
     }
   },
   "common": {
@@ -1070,10 +1070,10 @@
     "request": {
       "alert": {
         "fileSize": {
-          "string": ""
+          "string": "Plik „{name}”, który próbujesz przesłać, przekracza limit 100 MB."
         },
         "entityTooLarge": {
-          "string": ""
+          "string": "Dane, które próbujesz przesłać, są zbyt duże."
         }
       }
     }
@@ -1081,50 +1081,50 @@
   "util": {
     "csv": {
       "readError": {
-        "string": "",
+        "string": "Wystąpił problem z odczytem pliku: {message}",
         "developer_comment": "{message} is a description of the problem."
       },
       "invalidCSV": {
-        "string": ""
+        "string": "Plik „{name}” nie jest prawidłowym plikiem .csv i nie można go odczytać."
       },
       "rowError": {
-        "string": "",
+        "string": "Problem w wierszu {row} pliku: {message}",
         "developer_comment": "{row} is a row number. {message} is a description of the problem."
       },
       "invalidQuotes": {
-        "string": "",
+        "string": "Pole w cudzysłowie jest nieprawidłowe. Sprawdź, czy wiersz nie zawiera nietypowych wartości.",
         "developer_comment": "This is an error that is shown for a spreadsheet. The field may be any cell in the spreadsheet."
       },
       "emptyRow": {
-        "string": ""
+        "string": "Wiersz jest pusty."
       },
       "dataWithoutHeader": {
-        "string": "{count, plural, one {} few {} many {} other {}}",
+        "string": "{count, plural, one {Oczekiwano {expected} kolumny, a znaleziono {actual}.} few {Oczekiwano {expected} kolumn, a znaleziono {actual}.} many {Oczekiwano {expected} kolumn, a znaleziono {actual}.} other {Oczekiwano {expected} kolumny, a znaleziono {actual}.}}",
         "developer_comment": "This is an error that is shown for a data file. {expected} and {actual} are each a number of columns. The string will be pluralized based on {expected}."
       }
     },
     "request": {
       "noRequest": {
-        "string": ""
+        "string": "Wystąpił błąd: nie wysłano żądania."
       },
       "noResponse": {
-        "string": ""
+        "string": "Wystąpił błąd: brak odpowiedzi na żądanie."
       },
       "errorNotProblem": {
-        "string": "",
+        "string": "Wystąpił błąd: kod {status}.",
         "developer_comment": "{status} is an HTTP status code, for example, 404."
       },
       "problem": {
         "404_1": {
-          "string": "",
+          "string": "Nie znaleziono szukanego zasobu. Mógł zostać usunięty.",
           "developer_comment": "A \"resource\" is a generic term for something in Central, for example, a Project, a Web User, or a Form."
         },
         "409_17": {
           "message": {
-            "string": "{count, plural, one {} few {} many {} other {}}"
+            "string": "{count, plural, one {Ten formularz próbuje utworzyć nową właściwość encji, która różni się od istniejącej tylko wielkością liter:} few {Ten formularz próbuje utworzyć nowe właściwości encji, które różnią się od istniejących tylko wielkością liter:} many {Ten formularz próbuje utworzyć nowe właściwości encji, które różnią się od istniejących tylko wielkością liter:} other {Ten formularz próbuje utworzyć nowe właściwości encji, które różnią się od istniejących tylko wielkością liter:}}"
           },
           "duplicateProperty": {
-            "string": "",
+            "string": "{provided} (istniejąca: {current})",
             "developer_comment": "Error message format for the duplicate properties (different capitalization) in an Entity-list. {provided} is the property name in the uploaded Form. {current} is the existing property name in the Entity-list."
           }
         }
@@ -1133,17 +1133,17 @@
     "session": {
       "alert": {
         "expiresSoon": {
-          "string": ""
+          "string": "Sesja wkrótce wygaśnie! Zostaniesz wylogowany za 2 minuty."
         },
         "expired": {
-          "string": ""
+          "string": "Sesja wygasła. Zaloguj się ponownie, aby kontynuować."
         },
         "logoutError": {
           "thereWasProblem": {
-            "string": ""
+            "string": "Wystąpił problem z wylogowaniem."
           },
           "pleaseRefresh": {
-            "string": ""
+            "string": "Odśwież stronę i spróbuj ponownie."
           }
         }
       }
@@ -1151,29 +1151,29 @@
   },
   "router": {
     "unsavedChanges": {
-      "string": ""
+      "string": "Czy na pewno chcesz opuścić tę stronę? Zmiany mogą nie zostać zapisane."
     }
   },
   "component": {
     "AccountClaim": {
       "title": {
-        "string": ""
+        "string": "Ustaw nowe hasło"
       },
       "action": {
         "set": {
-          "string": "",
+          "string": "Ustaw hasło",
           "developer_comment": "This is the text for an action, for example, the text of a button."
         }
       },
       "problem": {
         "401_2": {
-          "string": "",
+          "string": "{message} Link z wiadomości e-mail mógł wygasnąć i może być potrzebna nowa wiadomość.",
           "developer_comment": "{message} is an error message from the server."
         }
       },
       "alert": {
         "success": {
-          "string": ""
+          "string": "Hasło zostało zresetowane."
         }
       }
     },
@@ -1213,134 +1213,134 @@
     },
     "AccountPageContainer": {
       "customLogoAlt": {
-        "string": ""
+        "string": "Logo organizacji"
       }
     },
     "AccountResetPassword": {
       "title": {
-        "string": ""
+        "string": "Resetowanie hasła"
       },
       "subtitle": {
-        "string": ""
+        "string": "Podaj adres e-mail, aby zresetować hasło"
       },
       "alert": {
         "success": {
-          "string": ""
+          "string": "Na adres {email} wysłano wiadomość z dalszymi instrukcjami."
         }
       }
     },
     "ActorPropertiesNew": {
       "addProperty": {
-        "string": ""
+        "string": "Dodaj właściwość"
       },
       "addPropertyHint": {
-        "string": ""
+        "string": "Wpisz unikalną nazwę właściwości"
       }
     },
     "ActorPropertiesUpsert": {
       "description": {
         "full": {
-          "string": "",
+          "string": "Właściwości pomagają {assignEntities}, kontrolować dostęp i łączyć użytkowników z potrzebnymi im danymi.",
           "developer_comment": "{assignEntities} is a separate string that will be translated below. Its text will be formatted within ODK Central, for example, it might be bold or a link. Its text is:\n\nassign the right Entities"
         },
         "assignEntities": {
-          "string": "",
+          "string": "przypisywać właściwe encje",
           "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {assignEntities} is in the following text:\n\nProperties help {assignEntities}, control access, and connect users to the data they need."
         }
       },
       "noProperties": {
-        "string": ""
+        "string": "Nie dodano jeszcze żadnych właściwości."
       }
     },
     "AnalyticsForm": {
       "enabled": {
         "null": {
           "0": {
-            "string": ""
+            "string": "Przypomnij nam później."
           },
           "1": {
-            "string": ""
+            "string": "Administratorzy nadal będą widzieć komunikat u góry ekranu."
           }
         },
         "true": {
           "0": {
             "full": {
-              "string": "",
+              "string": "{weWillShare} i akceptujemy {termsOfService} oraz {privacyPolicy}.",
               "developer_comment": "The following are separate strings that will be translated below. They will be formatted within ODK Central, for example, they might be bold or a link.\n\n- {weWillShare} has the text: We are willing to share anonymous usage data monthly with the Central team,\n- {termsOfService} has the text: Terms of Service\n- {privacyPolicy} has the text: Privacy Policy"
             },
             "weWillShare": {
-              "string": "",
+              "string": "Chcemy co miesiąc udostępniać zespołowi Central anonimowe dane o użyciu",
               "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {weWillShare} is in the following text:\n\n{weWillShare} and we accept the {termsOfService} and {privacyPolicy}."
             },
             "termsOfService": {
-              "string": "",
+              "string": "Warunki korzystania z usługi",
               "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {termsOfService} is in the following text:\n\n{weWillShare} and we accept the {termsOfService} and {privacyPolicy}."
             },
             "privacyPolicy": {
-              "string": "",
+              "string": "Politykę prywatności",
               "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {privacyPolicy} is in the following text:\n\n{weWillShare} and we accept the {termsOfService} and {privacyPolicy}."
             }
           },
           "1": {
-            "string": ""
+            "string": "Jakie dane są wysyłane?"
           }
         },
         "false": {
           "0": {
-            "string": ""
+            "string": "Nie chcemy udostępniać żadnych informacji."
           },
           "1": {
-            "string": ""
+            "string": "To przypomnienie nie pojawi się ponownie."
           }
         }
       },
       "contact": {
         "0": {
-          "string": ""
+          "string": "Zgadzam się dołączyć do raportu moje dane kontaktowe."
         },
         "1": {
-          "string": ""
+          "string": "Możemy się z Tobą skontaktować, aby dowiedzieć się więcej o tym, jak korzystasz z Central."
         }
       },
       "field": {
         "workEmail": {
-          "string": "",
+          "string": "Służbowy adres e-mail",
           "developer_comment": "This is the text of a form field."
         },
         "organization": {
-          "string": "",
+          "string": "Nazwa organizacji",
           "developer_comment": "This is the text of a form field."
         }
       },
       "alert": {
         "success": {
-          "string": ""
+          "string": "Ustawienia zostały zapisane."
         }
       }
     },
     "AnalyticsIntroduction": {
       "title": {
-        "string": "",
+        "string": "Pomóż ulepszyć Central!",
         "developer_comment": "This is the title at the top of a pop-up."
       },
       "introduction": {
         "0": {
           "full": {
-            "string": "",
+            "string": "W zakładce {usageReporting} w ustawieniach systemu możesz zdecydować o udostępnianiu zespołowi Central zanonimizowanych danych o użyciu lub danych kontaktowych.",
             "developer_comment": "{usageReporting} is a separate string that will be translated below. Its text will be formatted within ODK Central, for example, it might be bold or a link. Its text is:\n\nUsage Reporting"
           },
           "usageReporting": {
-            "string": "",
+            "string": "Raportowanie użycia",
             "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {usageReporting} is in the following text:\n\nIn the {usageReporting} tab in System Settings, you can choose to share anonymized usage data or contact information with the Central team."
           }
         },
         "1": {
-          "string": ""
+          "string": "Tam możesz też wyłączyć ten komunikat na stałe."
         }
       },
       "action": {
         "improveCentral": {
-          "string": "",
+          "string": "Ulepsz Central",
           "developer_comment": "This is the text for an action, for example, the text of a button."
         }
       }
@@ -1348,751 +1348,751 @@
     "AnalyticsList": {
       "heading": {
         "0": {
-          "string": ""
+          "string": "Poniżej możesz zdecydować, czy ten serwer Central będzie udostępniać zespołowi Central anonimowe informacje o użyciu. To ustawienie dotyczy całego serwera."
         }
       },
       "auditsTitle": {
-        "string": "",
+        "string": "Ostatnie raporty użycia",
         "developer_comment": "This is a title shown above a section of the page."
       }
     },
     "AnalyticsMetricsTable": {
       "recent": {
-        "string": ""
+        "string": "w ciągu ostatnich 45 dni"
       },
       "fields": {
         "num_admins": {
-          "string": ""
+          "string": "Liczba administratorów"
         },
         "num_projects_encryption": {
-          "string": ""
+          "string": "Liczba projektów z włączonym szyfrowaniem"
         },
         "num_questions_biggest_form": {
-          "string": ""
+          "string": "Liczba pytań w największym formularzu"
         },
         "num_audit_log_entries": {
-          "string": ""
+          "string": "Liczba wpisów w dzienniku audytu"
         },
         "num_archived_projects": {
-          "string": ""
+          "string": "Liczba zarchiwizowanych projektów"
         },
         "num_unique_managers": {
-          "string": ""
+          "string": "Liczba unikalnych kierowników projektu"
         },
         "num_unique_viewers": {
-          "string": ""
+          "string": "Liczba unikalnych przeglądających projekt"
         },
         "num_unique_collectors": {
-          "string": ""
+          "string": "Liczba unikalnych zbierających dane"
         },
         "database_size": {
-          "string": ""
+          "string": "Rozmiar bazy danych systemu"
         },
         "uses_external_db": {
-          "string": ""
+          "string": "Serwer korzysta z zewnętrznej bazy danych"
         },
         "num_managers": {
-          "string": ""
+          "string": "Liczba kierowników projektu"
         },
         "num_viewers": {
-          "string": ""
+          "string": "Liczba przeglądających projekt"
         },
         "num_data_collectors": {
-          "string": ""
+          "string": "Liczba zbierających dane"
         },
         "num_app_users": {
-          "string": ""
+          "string": "Liczba użytkowników aplikacji"
         },
         "num_device_ids": {
-          "string": ""
+          "string": "Liczba identyfikatorów urządzeń"
         },
         "num_public_access_links": {
-          "string": ""
+          "string": "Liczba linków dostępu publicznego"
         },
         "num_forms": {
-          "string": ""
+          "string": "Liczba formularzy"
         },
         "num_forms_with_repeats": {
-          "string": ""
+          "string": "Liczba formularzy z grupami powtarzalnymi"
         },
         "num_forms_with_geospatial": {
-          "string": ""
+          "string": "Liczba formularzy z danymi geograficznymi"
         },
         "num_forms_with_encryption": {
-          "string": ""
+          "string": "Liczba formularzy z szyfrowaniem"
         },
         "num_forms_with_audits": {
-          "string": ""
+          "string": "Liczba formularzy z audytem"
         },
         "num_forms_webforms_enabled": {
-          "string": ""
+          "string": "Liczba formularzy z włączonym ODK Web Forms"
         },
         "num_reused_form_ids": {
-          "string": ""
+          "string": "Liczba ponownie użytych identyfikatorów formularzy"
         },
         "num_open_forms": {
-          "string": ""
+          "string": "Liczba otwartych formularzy"
         },
         "num_closing_forms": {
-          "string": ""
+          "string": "Liczba zamykanych formularzy"
         },
         "num_closed_forms": {
-          "string": ""
+          "string": "Liczba zamkniętych formularzy"
         },
         "num_submissions_received": {
-          "string": ""
+          "string": "Liczba zgłoszeń – otrzymane"
         },
         "num_submissions_approved": {
-          "string": ""
+          "string": "Liczba zgłoszeń – zatwierdzone"
         },
         "num_submissions_has_issues": {
-          "string": ""
+          "string": "Liczba zgłoszeń – wymaga poprawek"
         },
         "num_submissions_rejected": {
-          "string": ""
+          "string": "Liczba zgłoszeń – odrzucone"
         },
         "num_submissions_edited": {
-          "string": ""
+          "string": "Liczba zgłoszeń – edytowane"
         },
         "num_submissions_with_edits": {
-          "string": ""
+          "string": "Liczba zgłoszeń z edycjami"
         },
         "num_submissions_with_comments": {
-          "string": ""
+          "string": "Liczba zgłoszeń z komentarzami"
         },
         "num_submissions_from_app_users": {
-          "string": ""
+          "string": "Liczba zgłoszeń od użytkowników aplikacji"
         },
         "num_submissions_from_public_links": {
-          "string": ""
+          "string": "Liczba zgłoszeń z linków publicznych"
         },
         "num_submissions_from_web_users": {
-          "string": ""
+          "string": "Liczba zgłoszeń od użytkowników WWW"
         },
         "description_length": {
-          "string": ""
+          "string": "Długość opisu projektu"
         },
         "num_datasets_deleted": {
-          "string": ""
+          "string": "Liczba usunięć list encji"
         },
         "num_dataset_properties_deleted": {
-          "string": ""
+          "string": "Liczba usunięć właściwości encji"
         },
         "num_owner_only_datasets_per_project": {
-          "string": ""
+          "string": "Liczba list encji ograniczonych do własnych encji"
         },
         "num_custom_user_properties": {
-          "string": ""
+          "string": "Liczba niestandardowych właściwości użytkowników"
         },
         "num_user_property_filtered_datasets": {
-          "string": ""
+          "string": "Liczba list encji ograniczonych według właściwości użytkowników"
         },
         "num_properties": {
-          "string": ""
+          "string": "Liczba właściwości"
         },
         "num_creation_forms": {
-          "string": ""
+          "string": "Liczba formularzy aktualizujących listę encji"
         },
         "num_followup_forms": {
-          "string": ""
+          "string": "Liczba formularzy korzystających z listy encji"
         },
         "num_entities": {
-          "string": ""
+          "string": "Liczba encji na liście encji"
         },
         "num_failed_entities": {
-          "string": ""
+          "string": "Liczba błędów tworzenia encji"
         },
         "num_entity_updates": {
-          "string": ""
+          "string": "Liczba aktualizacji encji"
         },
         "num_entity_updates_sub": {
-          "string": ""
+          "string": "Liczba aktualizacji encji przez zgłoszenia"
         },
         "num_entity_updates_api": {
-          "string": ""
+          "string": "Liczba aktualizacji encji przez API"
         },
         "num_entities_updated": {
-          "string": ""
+          "string": "Liczba zmienionych encji"
         },
         "num_entity_conflicts": {
-          "string": ""
+          "string": "Liczba encji, które kiedykolwiek miały konflikt"
         },
         "num_entity_conflicts_resolved": {
-          "string": ""
+          "string": "Liczba encji z konfliktem oznaczonym jako rozwiązany"
         },
         "num_bulk_create_events": {
-          "string": ""
+          "string": "Liczba przesłań zbiorczych"
         },
         "biggest_bulk_upload": {
-          "string": ""
+          "string": "Liczba wierszy w największym przesłaniu zbiorczym"
         },
         "sso_enabled": {
-          "string": ""
+          "string": "SSO włączone na serwerze"
         },
         "login_customization_logo_set": {
-          "string": ""
+          "string": "Ustawiono własne logo strony logowania"
         },
         "login_customization_hero_image_set": {
-          "string": ""
+          "string": "Ustawiono własny obraz strony logowania"
         },
         "login_customization_title_set": {
-          "string": ""
+          "string": "Ustawiono własny tytuł strony logowania"
         },
         "login_customization_description_set": {
-          "string": ""
+          "string": "Ustawiono własny opis strony logowania"
         },
         "num_client_audit_attachments": {
-          "string": ""
+          "string": "Liczba załączników audytu klienta"
         },
         "num_client_audit_attachments_failures": {
-          "string": ""
+          "string": "Liczba błędów przetwarzania audytu klienta"
         },
         "num_client_audit_rows": {
-          "string": ""
+          "string": "Liczba wierszy audytu klienta"
         },
         "num_audits_failed": {
-          "string": ""
+          "string": "Liczba zdarzeń dziennika audytu, które co najmniej raz zakończyły się błędem"
         },
         "num_audits_failed5": {
-          "string": ""
+          "string": "Liczba zdarzeń dziennika audytu, które ostatecznie zakończyły się błędem"
         },
         "num_audits_unprocessed": {
-          "string": ""
+          "string": "Liczba zdarzeń dziennika audytu z opóźnionym przetwarzaniem"
         },
         "num_offline_entity_branches": {
-          "string": ""
+          "string": "Liczba łańcuchów encji offline"
         },
         "num_offline_entity_interrupted_branches": {
-          "string": ""
+          "string": "Liczba przerwanych łańcuchów encji offline"
         },
         "num_offline_entity_submissions_reprocessed": {
-          "string": ""
+          "string": "Liczba zgłoszeń encji offline przetworzonych w zmienionej kolejności"
         },
         "max_entity_submission_delay": {
-          "string": ""
+          "string": "Maksymalne opóźnienie przetwarzania zgłoszenia encji"
         },
         "avg_entity_submission_delay": {
-          "string": ""
+          "string": "Średnie opóźnienie przetwarzania zgłoszenia encji"
         },
         "uses_external_blob_store": {
-          "string": ""
+          "string": "Serwer korzysta z zewnętrznego magazynu zgodnego z S3"
         },
         "num_offline_entity_submissions_force_processed": {
-          "string": ""
+          "string": "Liczba wymuszonych przetworzeń zgłoszeń encji offline"
         },
         "max_entity_branch_delay": {
-          "string": ""
+          "string": "Maksymalny czas przetwarzania łańcucha aktualizacji encji offline"
         },
         "num_owner_only_datasets": {
-          "string": ""
+          "string": "Liczba list encji ograniczonych do własnych encji"
         },
         "num_xml_only_form_defs": {
-          "string": ""
+          "string": "Liczba definicji formularzy bez powiązanego XLSForm"
         },
         "num_blob_files": {
-          "string": ""
+          "string": "Liczba plików binarnych"
         },
         "num_blob_files_on_s3": {
-          "string": ""
+          "string": "Liczba plików binarnych w magazynie zgodnym z S3"
         },
         "num_reset_failed_to_pending_count": {
-          "string": ""
+          "string": "Liczba ręcznych ponowień nieudanego przesłania do magazynu zgodnego z S3"
         },
         "num_entity_creates_sub": {
-          "string": ""
+          "string": "Liczba encji utworzonych przez zgłoszenia"
         },
         "num_entity_creates_api": {
-          "string": ""
+          "string": "Liczba encji utworzonych przez API"
         },
         "num_entity_creates_bulk": {
-          "string": ""
+          "string": "Liczba encji utworzonych przez przesłanie zbiorcze"
         },
         "max_geo_per_form": {
-          "string": ""
+          "string": "Maksymalna liczba zgłoszeń z danymi geograficznymi w formularzu"
         },
         "num_entity_bulk_deletes": {
-          "string": ""
+          "string": "Liczba zdarzeń zbiorczego usuwania encji w dzienniku audytu"
         },
         "num_datasets_with_geometry": {
-          "string": ""
+          "string": "Liczba list encji z właściwością geometrii"
         },
         "num_entity_create_forms": {
-          "string": ""
+          "string": "Liczba formularzy tworzących encje"
         },
         "num_repeat_entity_create_forms": {
-          "string": ""
+          "string": "Liczba formularzy tworzących encje w grupach powtarzalnych"
         },
         "num_entity_update_forms": {
-          "string": ""
+          "string": "Liczba formularzy aktualizujących encje"
         },
         "num_repeat_entity_update_forms": {
-          "string": ""
+          "string": "Liczba formularzy aktualizujących encje w grupach powtarzalnych"
         },
         "num_entity_create_update_forms": {
-          "string": ""
+          "string": "Liczba formularzy, które tworzą i aktualizują encje"
         },
         "num_entities_with_geometry": {
-          "string": ""
+          "string": "Liczba encji z danymi geometrii"
         },
         "num_multi_entity_errors": {
-          "string": ""
+          "string": "Liczba błędów encji w grupach powtarzalnych"
         },
         "num_wf_submissions": {
-          "string": ""
+          "string": "Liczba zgłoszeń przez ODK Web Forms"
         },
         "num_enketo_submissions": {
-          "string": ""
+          "string": "Liczba zgłoszeń przez Enketo"
         },
         "num_wf_submission_edits": {
-          "string": ""
+          "string": "Liczba edycji zgłoszeń przez ODK Web Forms"
         },
         "num_enketo_submission_edits": {
-          "string": ""
+          "string": "Liczba edycji zgłoszeń przez Enketo"
         }
       }
     },
     "AnalyticsPreview": {
       "title": {
-        "string": "",
+        "string": "Zanonimizowany raport użycia",
         "developer_comment": "This is the title at the top of a pop-up."
       },
       "introduction": {
         "0": {
-          "string": ""
+          "string": "Dziękujemy, że rozważasz przesłanie informacji o użyciu. Te dane pomogą nam ustalić priorytety zgodnie z Twoimi potrzebami!"
         },
         "1": {
-          "string": ""
+          "string": "Poniżej widać raport, który obecnie zbieramy. W odpowiedzi na nowe funkcje i potrzeby zakres raportu może się czasem zmieniać, ale zawsze będą to wyłącznie zbiorcze wartości, takie jak tutaj."
         },
         "2": {
-          "string": ""
+          "string": "W każdej chwili możesz tu wrócić i sprawdzić, jakie dane są zbierane."
         }
       },
       "projects": {
         "title": {
-          "string": "",
+          "string": "Podsumowania projektów",
           "developer_comment": "This is the title shown above a series of metrics about Project usage."
         },
         "subtitle": {
-          "string": "{count, plural, one {} few {} many {} other {}}"
+          "string": "{count, plural, one {(Najbardziej aktywny projekt z {count} projektu)} few {(Najbardziej aktywny projekt z {count} projektów)} many {(Najbardziej aktywny projekt z {count} projektów)} other {(Najbardziej aktywny projekt z {count} projektu)}}"
         }
       },
       "submissionStates": {
-        "string": "",
+        "string": "Statusy zgłoszeń",
         "developer_comment": "This is the title of a single table in the analytics metrics report of metrics about submission state (approved, rejected, etc)"
       },
       "entities": {
         "title": {
-          "string": "",
+          "string": "Podsumowania encji",
           "developer_comment": "This is the title shown above a series of metrics about Entities usage."
         },
         "subtitle": {
-          "string": "{count, plural, one {} few {} many {} other {}}"
+          "string": "{count, plural, one {(Najbardziej aktywna lista encji z {count} listy)} few {(Najbardziej aktywna lista encji z {count} list)} many {(Najbardziej aktywna lista encji z {count} list)} other {(Najbardziej aktywna lista encji z {count} listy)}}"
         }
       },
       "other": {
-        "string": "",
+        "string": "Inne",
         "developer_comment": "This is the title of a single table in the analytics metrics report of other additional metrics that don't fit into other categories"
       }
     },
     "AsyncRoute": {
       "alert": {
         "loadError": {
-          "string": ""
+          "string": "Nie udało się wczytać strony. Odśwież stronę i spróbuj ponownie."
         }
       }
     },
     "AuditFilters": {
       "noLogDateSelected": {
-        "string": "",
+        "string": "(brak)",
         "developer_comment": "Text shown when no Audit log date is selected in the filter"
       }
     },
     "AuditList": {
       "heading": {
         "0": {
-          "string": ""
+          "string": "Tu znajdziesz dziennik istotnych działań wykonanych na tym serwerze, w tym zmian w ustawieniach użytkowników, projektów i formularzy."
         }
       },
       "emptyTable": {
-        "string": ""
+        "string": "Brak pasujących wpisów w dzienniku audytu."
       }
     },
     "AuditRow": {
       "deletedMessage": {
-        "string": "",
+        "string": "Ten zasób został usunięty.",
         "developer_comment": "This shows as a tool tip in the audit log explaining that a resource has been deleted."
       },
       "purgedMessage": {
-        "string": "",
+        "string": "Ten zasób został trwale usunięty.",
         "developer_comment": "This shows as a tool tip in the audit log explaining that a resource has been purged (deleted forever)."
       }
     },
     "AuditTable": {
       "header": {
         "initiator": {
-          "string": "",
+          "string": "Wykonawca",
           "developer_comment": "This is the text of a table column header."
         },
         "target": {
-          "string": "",
+          "string": "Obiekt",
           "developer_comment": "This is the text of a table column header."
         },
         "details": {
-          "string": "",
+          "string": "Szczegóły",
           "developer_comment": "This is the text of a table column header."
         }
       }
     },
     "CollectQr": {
       "draft": {
-        "string": "",
+        "string": "Tymczasowy kod testowy",
         "developer_comment": "This is shown below a QR code for a draft form."
       }
     },
     "ConfigError": {
       "title": {
-        "string": "",
+        "string": "Błąd wczytywania Central",
         "developer_comment": "This is the title at the top of a panel."
       },
       "body": {
-        "string": ""
+        "string": "Wystąpił błąd podczas wczytywania Central."
       }
     },
     "ConfigLogin": {
       "title": {
-        "string": ""
+        "string": "Strona logowania"
       }
     },
     "ConfigLoginEdit": {
       "logo": {
         "label": {
-          "string": ""
+          "string": "Logo"
         },
         "help": {
-          "string": ""
+          "string": "Zalecamy logo w formacie PNG z przezroczystym tłem, o wymiarach co najmniej 150×150 pikseli."
         }
       },
       "title": {
         "help": {
-          "string": ""
+          "string": "Tytuł strony logowania serwera."
         }
       },
       "description": {
         "label": {
-          "string": ""
+          "string": "Podtytuł"
         },
         "help": {
-          "string": ""
+          "string": "Instrukcje dla użytkowników, powitanie albo opis tego serwera."
         }
       },
       "hero": {
         "help": {
-          "string": ""
+          "string": "Prześlij pionowy obraz, najlepiej w proporcjach 4:5. Wybierz atrakcyjny obraz, który oddaje charakter Twojej marki lub przekazu. Obraz będzie przycinany na różnych ekranach, więc najważniejsze elementy umieść na środku."
         }
       }
     },
     "ConfigLoginFileSelect": {
       "select": {
         "full": {
-          "string": "",
+          "string": "Przeciągnij obraz tutaj albo {upload}",
           "developer_comment": "{upload} is a separate string that will be translated below. Its text will be formatted within ODK Central, for example, it might be bold or a link. Its text is:\n\nupload file"
         },
         "upload": {
-          "string": "",
+          "string": "prześlij plik",
           "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {upload} is in the following text:\n\nDrag image here or {upload}"
         }
       },
       "action": {
         "remove": {
-          "string": "",
+          "string": "Usuń obraz",
           "developer_comment": "This is the text for an action, for example, the text of a button."
         }
       },
       "alert": {
         "invalidType": {
-          "string": ""
+          "string": "Nieobsługiwany typ pliku."
         },
         "post": {
-          "string": ""
+          "string": "Obraz został zapisany."
         },
         "del": {
-          "string": ""
+          "string": "Obraz został usunięty."
         }
       }
     },
     "ConfigLoginPreview": {
       "introduction": {
-        "string": ""
+        "string": "Tak wygląda teraz strona logowania:"
       }
     },
     "CustomPropsFilter": {
       "action": {
         "all": {
-          "string": "",
+          "string": "Wszystkie",
           "developer_comment": "This is the text of the button in dropdown menu of an actor (app user or public link) \"Properties\" filter, that allows the user to select all app users with all properties (no filter applied)."
         }
       }
     },
     "DatasetDelete": {
       "title": {
-        "string": "",
+        "string": "Usuń listę encji",
         "developer_comment": "This is the title at the top of a pop-up."
       },
       "introduction": {
         "0": {
-          "string": ""
+          "string": "Czy na pewno chcesz usunąć listę encji „{name}”? Tej operacji nie można cofnąć."
         }
       }
     },
     "DatasetEntities": {
       "upload": {
-        "string": ""
+        "string": "Prześlij encje"
       },
       "newEntity": {
-        "string": "",
+        "string": "Nowa encja",
         "developer_comment": "This is shown on a button for creating new Entities"
       },
       "alert": {
         "upload": {
-          "string": ""
+          "string": "Encje zostały przesłane."
         },
         "create": {
-          "string": ""
+          "string": "Encja została utworzona."
         }
       },
       "purgeDescription": {
-        "string": ""
+        "string": "Encje są usuwane po 30 dniach w koszu"
       },
       "action": {
         "toggleDeletedEntities": {
-          "string": "{count, plural, one {} few {} many {} other {}}",
+          "string": "{count, plural, one {{count} usunięta encja} few {{count} usunięte encje} many {{count} usuniętych encji} other {{count} usuniętej encji}}",
           "developer_comment": "This is the text for an action, for example, the text of a button."
         }
       },
       "analyzeDisabledDeletedData": {
-        "string": ""
+        "string": "Dostęp przez OData jest niedostępny dla usuniętych encji"
       }
     },
     "DatasetList": {
       "heading": {
         "0": {
-          "string": "",
+          "string": "Encje pozwalają przekazywać informacje między formularzami, dzięki czemu możesz zbierać dane podłużne, prowadzić przypadki w czasie i obsługiwać inne wieloetapowe procesy.",
           "developer_comment": "A brief introduction to Entities shown above Entity Lists for the current Project"
         },
         "1": {
-          "string": ""
+          "string": "Encje są tworzone na etapie projektowania formularza i można je dołączyć do dowolnego formularza."
         }
       },
       "new": {
-        "string": "",
+        "string": "Nowa",
         "developer_comment": "This is the text of a button that is used to create a new Entity List. It is shown next to a heading whose text is \"Entity Lists\"."
       }
     },
     "DatasetNew": {
       "title": {
-        "string": "",
+        "string": "Utwórz listę encji",
         "developer_comment": "This is the title at the top of a pop-up."
       },
       "encrypted": {
-        "string": "",
+        "string": "Ten projekt jest zaszyfrowany. Formularze i zgłoszenia nie będą mogły zmieniać encji na tej liście. Encjami trzeba zarządzać w Central lub przez API.",
         "developer_comment": "This is shown in the introduction as a usage note/warning when the project is encrypted."
       },
       "entityListName": {
-        "string": "",
+        "string": "Nazwa listy encji",
         "developer_comment": "This appears above a text input field for the name of an Entity List"
       },
       "success": {
         "0": {
-          "string": ""
+          "string": "Lista encji „{name}” została utworzona."
         },
         "1": {
-          "string": ""
+          "string": "Możesz zacząć od dodania jej właściwości bezpośrednio na tej stronie albo przesłać formularze, które z niej korzystają. W tym drugim przypadku właściwości używane w formularzu zostaną utworzone automatycznie przy jego publikacji."
         }
       },
       "problem": {
         "409_3": {
-          "string": ""
+          "string": "W tym projekcie istnieje już lista encji o nazwie „{datasetName}”."
         }
       }
     },
     "DatasetOverview": {
       "entityProperties": {
-        "string": "",
+        "string": "Właściwości encji",
         "developer_comment": "This is a title shown above a section of the page."
       },
       "new": {
-        "string": "",
+        "string": "Nowa",
         "developer_comment": "This is shown on a button for creating new Entity Properties"
       }
     },
     "DatasetOverviewDatasetProperties": {
       "emptyTable": {
-        "string": ""
+        "string": "Encje na tej liście nie mają właściwości zdefiniowanych przez użytkownika."
       },
       "none": {
-        "string": "",
+        "string": "(Brak)",
         "developer_comment": "This is shown in an Entity property row in a column about Forms, and 'None' refers to Forms."
       },
       "confirmation": {
         "title": {
-          "string": ""
+          "string": "Usuń właściwość"
         },
         "body": {
-          "string": "",
+          "string": "Czy na pewno chcesz usunąć właściwość „{propertyName}”? Tej operacji nie można cofnąć.",
           "developer_comment": "This is shown on a confirmation dialog box. {propertyName} is the name of the property that is being deleted."
         }
       },
       "deleted": {
-        "string": "",
+        "string": "Właściwość „{name}” została usunięta.",
         "developer_comment": "This is shown after a Property has been successfully deleted. {name} is the name of the deleted property."
       }
     },
     "DatasetOverviewDeletePropertyError": {
       "title": {
-        "string": ""
+        "string": "Usuń właściwość"
       },
       "intro": {
-        "string": "",
+        "string": "Zanim usuniesz właściwość „{propertyName}”, musisz:",
         "developer_comment": "This text is followed by a list of actions."
       },
       "clearEntities": {
-        "string": "{count, plural, one {} few {} many {} other {}}",
+        "string": "{count, plural, one {Wyczyścić jej wartość w {count} encji} few {Wyczyścić jej wartość w {count} encjach} many {Wyczyścić jej wartość w {count} encjach} other {Wyczyścić jej wartość w {count} encji}}",
         "developer_comment": "This text appears in a list of required actions. \"It\" refers to an Entity property."
       },
       "unlinkForms": {
-        "string": "{count, plural, one {} few {} many {} other {}}",
+        "string": "{count, plural, one {Odłączyć {count} formularz, który ją ustawia} few {Odłączyć {count} formularze, które ją ustawiają} many {Odłączyć {count} formularzy, które ją ustawiają} other {Odłączyć {count} formularza, które ją ustawiają}}",
         "developer_comment": "This text appears in a list of required actions. \"It\" refers to an Entity property."
       },
       "relatedToEntities": {
-        "string": "{count, plural, one {} few {} many {} other {}}",
+        "string": "{count, plural, one {Ustawiona w {count} encji} few {Ustawiona w {count} encjach} many {Ustawiona w {count} encjach} other {Ustawiona w {count} encji}}",
         "developer_comment": "This text refers to an Entity property that is set."
       },
       "moreEntities": {
-        "string": "{count, plural, one {} few {} many {} other {}}",
+        "string": "{count, plural, one {i jeszcze {count} encja} few {i jeszcze {count} encje} many {i jeszcze {count} encji} other {i jeszcze {count} encji}}",
         "developer_comment": "This text is shown beneath a partial list of Entities. If there are more than a few Entities, then only the first few Entities are shown, followed by this text."
       },
       "relatedToForms": {
-        "string": "{count, plural, one {} few {} many {} other {}}",
+        "string": "{count, plural, one {Ustawiana przez {count} formularz} few {Ustawiana przez {count} formularze} many {Ustawiana przez {count} formularzy} other {Ustawiana przez {count} formularza}}",
         "developer_comment": "This text refers to an Entity property that is set."
       }
     },
     "DatasetOverviewNewProperty": {
       "newPropertyName": {
-        "string": ""
+        "string": "Nazwa nowej właściwości"
       },
       "title": {
-        "string": "",
+        "string": "Dodaj właściwość encji",
         "developer_comment": "This is the title at the top of a pop-up."
       },
       "introduction": {
         "0": {
-          "string": ""
+          "string": "Aby dodać właściwość encji, wybierz poniżej unikalną nazwę właściwości."
         },
         "1": {
-          "string": ""
+          "string": "Nowe właściwości możesz też dodać, przesyłając formularz, który z nich korzysta. Wtedy zostaną utworzone przy publikacji formularza."
         }
       }
     },
     "DatasetOwnerOnly": {
       "panel": {
         "title": {
-          "string": "",
+          "string": "Dostęp do listy encji",
           "developer_comment": "This is a title shown above a section of the page."
         }
       },
       "accessAll": {
-        "string": ""
+        "string": "Dostęp do wszystkich encji"
       },
       "accessAllDefault": {
-        "string": ""
+        "string": "Dostęp do wszystkich encji (domyślnie)"
       },
       "ownerOnly": {
-        "string": ""
+        "string": "Dostęp tylko do własnych encji"
       },
       "radio": {
         "false": {
-          "string": ""
+          "string": "Użytkownicy aplikacji i zbierający dane w tym projekcie będą mieć dostęp do wszystkich encji w przypisanych im formularzach."
         },
         "true": {
-          "string": ""
+          "string": "Użytkownicy aplikacji i zbierający dane w tym projekcie będą mieć dostęp tylko do utworzonych przez siebie encji. Chroni to prywatność i ogranicza przesyłanie danych."
         }
       },
       "filterByProperty": {
         "label": {
-          "string": ""
+          "string": "Filtruj według właściwości"
         },
         "description": {
-          "string": ""
+          "string": "Określ, które encje widzą użytkownicy aplikacji i linki publiczne, porównując ich właściwości."
         },
         "entityPropertyLabel": {
-          "string": "",
+          "string": "Pokazuj tylko encje, w których",
           "developer_comment": "This text is shown above the access rule filter dropdown. Translators are free not to translate this literally"
         },
         "entityPropertyPlaceholder": {
-          "string": "",
+          "string": "Właściwość encji",
           "developer_comment": "Placeholder text shown on a access rule filter dropdown."
         },
         "userPropertyLabel": {
-          "string": "",
+          "string": "jest równe właściwości użytkownika",
           "developer_comment": "This text is shown above the access rule filter dropdown. Translators are free not to translate this literally"
         },
         "userPropertyPlaceholder": {
-          "string": "",
+          "string": "Właściwość użytkownika",
           "developer_comment": "Placeholder text shown on a access rule filter dropdown"
         },
         "disabled": {
           "datasetProperties": {
-            "string": ""
+            "string": "Nie zdefiniowano żadnych właściwości encji."
           },
           "userProperties": {
-            "string": ""
+            "string": "Nie zdefiniowano żadnych właściwości niestandardowych."
           },
           "both": {
-            "string": ""
+            "string": "Nie zdefiniowano żadnych właściwości encji ani użytkowników."
           }
         },
         "currentRule": {
-          "string": "",
+          "string": "Reguła: {entityProperty} (właściwość encji) = {userProperty} (właściwość użytkownika)",
           "developer_comment": "{entityProperty} is the name of an Entity property. {userProperty} is the name of a User property."
         }
       },
       "falseModal": {
         "introduction": {
-          "string": ""
+          "string": "Użytkownicy aplikacji i zbierający dane będą mieć dostęp do wszystkich encji, także tych, których nie utworzyli."
         }
       },
       "trueModal": {
         "introduction": {
-          "string": ""
+          "string": "Użytkownicy aplikacji i zbierający dane stracą dostęp do encji, których nie utworzyli. Pozostali użytkownicy zachowają dostęp do wszystkich encji."
         },
         "action": {
           "confirm": {
-            "string": "",
+            "string": "Dostęp do własnych encji",
             "developer_comment": "This is the text for an action, for example, the text of a button."
           }
         }
       },
       "alert": {
         "changeToFalse": {
-          "string": ""
+          "string": "Użytkownicy aplikacji i zbierający dane mają teraz dostęp do wszystkich encji."
         },
         "changeToTrue": {
-          "string": ""
+          "string": "Użytkownicy aplikacji i zbierający dane mają teraz dostęp tylko do utworzonych przez siebie encji."
         },
         "changeToProperty": {
-          "string": ""
+          "string": "Użytkownicy aplikacji i linki publiczne mają teraz dostęp tylko do encji spełniających regułę filtra."
         }
       },
       "accessByFilterRule": {
         "title": {
-          "string": ""
+          "string": "Filtruj według właściwości"
         },
         "introduction": {
-          "string": ""
+          "string": "Użytkownicy aplikacji i linki publiczne będą mieć dostęp tylko do encji, w których wybrana właściwość zgadza się z ich właściwością użytkownika."
         },
         "action": {
           "save": {
-            "string": "",
+            "string": "Zapisz regułę filtra",
             "developer_comment": "This is the text for an action, for example, the text of a button."
           }
         }
@@ -2100,111 +2100,111 @@
     },
     "DatasetPendingSubmissions": {
       "title": {
-        "string": ""
+        "string": "Zgłoszenia oczekujące"
       },
       "action": {
         "changeSetting": {
-          "string": "",
+          "string": "Zmień ustawienie",
           "developer_comment": "This is the text for an action, for example, the text of a button."
         }
       },
       "explanation": {
         "userAction": {
-          "string": ""
+          "string": "Ustawiasz tworzenie encji w momencie otrzymania zgłoszenia przez Central."
         },
         "implication": {
           "full": {
-            "string": "{count, plural, one {} few {} many {} other {}}",
+            "string": "{count, plural, one {Masz obecnie {records}, które nie są oznaczone jako Zatwierdzone ani Odrzucone.} few {Masz obecnie {records}, które nie są oznaczone jako Zatwierdzone ani Odrzucone.} many {Masz obecnie {records}, które nie są oznaczone jako Zatwierdzone ani Odrzucone.} other {Masz obecnie {records}, które nie są oznaczone jako Zatwierdzone ani Odrzucone.}}",
             "developer_comment": "{records} is a separate string that will be translated below. Its text will be formatted within ODK Central, for example, it might be bold or a link. In its plural form, its text is:\n\n{count} pending records"
           },
           "records": {
-            "string": "{count, plural, one {} few {} many {} other {}}",
+            "string": "{count, plural, one {{count} oczekujący rekord} few {{count} oczekujące rekordy} many {{count} oczekujących rekordów} other {{count} oczekującego rekordu}}",
             "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {records} is in the following text. (The plural form of the text is shown.)\n\nYou currently have {records} not marked Approved nor Rejected."
           }
         }
       },
       "dontConvert": {
         "label": {
-          "string": ""
+          "string": "Rozumiem i nie stanowi to dla mnie problemu."
         },
         "description": {
-          "string": ""
+          "string": "Zmień ustawienie i nic nie rób z oczekującymi zgłoszeniami."
         }
       },
       "convert": {
         "label": {
-          "string": ""
+          "string": "Przetwórz wszystkie oczekujące zgłoszenia, które tworzą encje."
         },
         "description": {
-          "string": ""
+          "string": "Zmień ustawienie i utwórz encje ze wszystkich zgłoszeń, które wskazują na utworzenie encji i nie zostały zatwierdzone ani odrzucone."
         }
       }
     },
     "DatasetRow": {
       "action": {
         "download": {
-          "string": "",
+          "string": "Pobierz dane (.csv)",
           "developer_comment": "This is the text for an action, for example, the text of a button."
         }
       },
       "possibleConflictsCount": {
-        "string": "{count, plural, one {} few {} many {} other {}}"
+        "string": "{count, plural, one {{count} możliwy konflikt} few {{count} możliwe konflikty} many {{count} możliwych konfliktów} other {{count} możliwego konfliktu}}"
       }
     },
     "DatasetSettings": {
       "entityWorkflow": {
-        "string": "",
+        "string": "Przepływ pracy encji",
         "developer_comment": "This is a title shown above a section of the page."
       },
       "onReceipt": {
         "label": {
-          "string": ""
+          "string": "Twórz encje, gdy tylko Central otrzyma zgłoszenia"
         },
         "description": {
-          "string": ""
+          "string": "Nie będzie możliwości sprawdzenia ani poprawienia danych przed utworzeniem encji."
         },
         "successMessage": {
-          "string": ""
+          "string": "Encje będą tworzone, gdy tylko Central otrzyma zgłoszenia."
         }
       },
       "onApproval": {
         "label": {
-          "string": ""
+          "string": "Twórz encje, gdy zgłoszenia zostaną oznaczone jako Zatwierdzone"
         },
         "description": {
-          "string": ""
+          "string": "Dane encji nie zmienią się, dopóki ktoś nie oceni danych. W razie potrzeby można je poprawić."
         },
         "successMessage": {
-          "string": ""
+          "string": "Encje będą tworzone, gdy zgłoszenia zostaną oznaczone jako Zatwierdzone."
         }
       },
       "action": {
         "delete": {
-          "string": "",
+          "string": "Usuń listę encji",
           "developer_comment": "This is the text for an action, for example, the text of a button."
         }
       },
       "alert": {
         "delete": {
-          "string": ""
+          "string": "Lista encji „{name}” została usunięta."
         }
       },
       "dependentForms": {
         "description": {
           "0": {
-            "string": "",
+            "string": "Lista encji „{name}” jest połączona z: {formsCount}.",
             "developer_comment": "{formsCount} is the number of Forms that are dependent on the Entity List. Example: 4 Forms"
           },
           "1": {
-            "string": "",
+            "string": "Zanim ją usuniesz, musisz odłączyć ją od powiązanych formularzy.",
             "developer_comment": "\"It\" refers to an Entity List."
           },
           "2": {
-            "string": ""
+            "string": "Dowiedz się więcej."
           }
         },
         "formsCount": {
-          "string": "{count, plural, one {} few {} many {} other {}}",
+          "string": "{count, plural, one {{count} formularz} few {{count} formularze} many {{count} formularzy} other {{count} formularza}}",
           "developer_comment": "This text will be inserted where {formsCount} is in the following sentence:\n\nThe Entity List “{name}” is linked to {formsCount}."
         }
       }
@@ -2212,46 +2212,46 @@
     "DatasetShow": {
       "infoNav": {
         "connectedForms": {
-          "string": "{count, plural, one {} few {} many {} other {}}",
+          "string": "{count, plural, one {Aktualizowana przez {count} formularz} few {Aktualizowana przez {count} formularze} many {Aktualizowana przez {count} formularzy} other {Aktualizowana przez {count} formularza}}",
           "developer_comment": "This dropdown title refers to Entity Lists that are updated by a Form."
         },
         "linkedForms": {
-          "string": "{count, plural, one {} few {} many {} other {}}",
+          "string": "{count, plural, one {Używana w {count} formularzu} few {Używana w {count} formularzach} many {Używana w {count} formularzach} other {Używana w {count} formularza}}",
           "developer_comment": "This dropdown title refers to Entity Lists that are linked to a Form."
         }
       }
     },
     "DatasetSummaryRow": {
       "new": {
-        "string": "",
+        "string": "nowa!",
         "developer_comment": "This is shown when an Entity List is new"
       },
       "addedByThisDraft": {
-        "string": "",
+        "string": "Dodana przez tę wersję roboczą",
         "developer_comment": "This is shown when mouse hovers over plus icon of new Entity Property"
       }
     },
     "DatasetTable": {
       "emptyTable": {
-        "string": ""
+        "string": "W tym projekcie nie utworzono jeszcze żadnych encji."
       }
     },
     "DatasetTrashRow": {
       "action": {
         "download": {
-          "string": "",
+          "string": "Pobierz dane (.csv)",
           "developer_comment": "This is the text for an action, for example, the text of a button."
         }
       }
     },
     "DatasetTrashTable": {
       "message": {
-        "string": ""
+        "string": "Listy encji są usuwane po 30 dniach w koszu"
       }
     },
     "Download": {
       "body": {
-        "string": ""
+        "string": "Pobieranie pliku {filename} wkrótce się rozpocznie. Gdy się zacznie, możesz opuścić tę stronę."
       }
     },
     "EnketoFill": {
@@ -2277,188 +2277,188 @@
     "EntityActivity": {
       "action": {
         "delete": {
-          "string": "",
+          "string": "Usuń encję",
           "developer_comment": "This is the text for an action, for example, the text of a button."
         }
       }
     },
     "EntityBasicDetails": {
       "entityDetails": {
-        "string": ""
+        "string": "Szczegóły encji"
       },
       "creatingSubmission": {
-        "string": "",
+        "string": "Zgłoszenie tworzące",
         "developer_comment": "This is shown above the Submission that created the Entity."
       },
       "creatingSource": {
-        "string": "",
+        "string": "Źródło utworzenia",
         "developer_comment": "This is shown above the source (e.g. a CSV file) that created the entity"
       },
       "upload": {
-        "string": "",
+        "string": "Przesłany plik",
         "developer_comment": "This describes an \"upload\" being a generic source of an entity"
       },
       "submissionDeleted": {
-        "string": ""
+        "string": "To zgłoszenie zostało usunięte."
       }
     },
     "EntityConflictSummary": {
       "title": {
-        "string": ""
+        "string": "Równoległe aktualizacje danych"
       },
       "subtitle": {
         "0": {
-          "string": ""
+          "string": "Co najmniej jedna aktualizacja została wprowadzona na podstawie danych, które mogły być nieaktualne."
         },
         "1": {
-          "string": ""
+          "string": "Przejrzyj to podsumowanie równoległych aktualizacji."
         }
       },
       "footer": {
         "0": {
-          "string": ""
+          "string": "Jeśli któreś wartości wymagają poprawy, możesz edytować dane encji bezpośrednio."
         },
         "1": {
-          "string": ""
+          "string": "Jeśli wszystko wygląda dobrze, kliknij „Oznacz jako rozwiązane”, aby usunąć to ostrzeżenie."
         }
       },
       "confirmation": {
         "title": {
-          "string": ""
+          "string": "Czy ta encja jest w porządku?"
         },
         "body": {
-          "string": ""
+          "string": "Po przejrzeniu potencjalnie konfliktowych aktualizacji i wprowadzeniu potrzebnych zmian kliknij Potwierdź poniżej, aby usunąć ostrzeżenie o równoległej aktualizacji."
         },
         "confirm": {
-          "string": ""
+          "string": "Potwierdź"
         }
       },
       "conflictResolved": {
-        "string": ""
+        "string": "Ostrzeżenie o konflikcie zostało usunięte."
       }
     },
     "EntityConflictTable": {
       "noConflicts": {
-        "string": "",
+        "string": "Brak konfliktów do wyświetlenia.",
         "developer_comment": "This is shown if all conflicts between versions have been resolved for an Entity."
       },
       "basedOn": {
         "label": {
-          "string": "",
+          "string": "Na podstawie",
           "developer_comment": "\"Based on\" as in \"the version of the Entity that this version is based on\". That version is known as the \"base version\". It is the version of the Entity that the author saw when they made their changes."
         },
         "description": {
-          "string": ""
+          "string": "Wersja tej encji, którą autor widział, wprowadzając zmiany"
         }
       },
       "source": {
         "label": {
-          "string": ""
+          "string": "Źródło"
         },
         "description": {
-          "string": ""
+          "string": "Aktualizacja, która utworzyła tę wersję"
         }
       },
       "status": {
         "historical": {
-          "string": ""
+          "string": "Ta historyczna wersja jest pokazana, bo niedawna równoległa aktualizacja została wprowadzona na jej podstawie."
         },
         "lastGoodVersion": {
-          "string": ""
+          "string": "To najnowsza zgodna wersja. Po tej aktualizacji równolegle wprowadzono potencjalnie konfliktowe zmiany."
         },
         "softConflict": {
-          "string": ""
+          "string": "Ta wersja mogła powstać na podstawie starych danych."
         },
         "hardConflict": {
-          "string": ""
+          "string": "Ta wersja powstała równolegle z innymi aktualizacjami, z których część zapisuje te same właściwości."
         }
       },
       "branch": {
-        "string": "",
+        "string": "Łańcuch aktualizacji offline",
         "developer_comment": "A series of updates that were made offline"
       }
     },
     "EntityDelete": {
       "title": {
-        "string": "",
+        "string": "Usuń {label}",
         "developer_comment": "This is the title at the top of a pop-up. {label} is the label of an Entity."
       },
       "introduction": {
         "0": {
-          "string": "",
+          "string": "Czy na pewno chcesz usunąć „{label}”?",
           "developer_comment": "{label} is the label of an Entity."
         }
       },
       "field": {
         "noConfirm": {
-          "string": "",
+          "string": "Usuwaj od razu bez potwierdzenia, dopóki nie opuszczę strony",
           "developer_comment": "This is the text of a form field."
         }
       }
     },
     "EntityDiff": {
       "noChange": {
-        "string": ""
+        "string": "Brak zmian do wyświetlenia."
       }
     },
     "EntityDiffHead": {
       "introduction": {
-        "string": "",
+        "string": "Ta aktualizacja ze zgłoszenia została zastosowana do wersji {version} tej encji, ale powstała na podstawie wersji {baseVersion}.",
         "developer_comment": "{version} and {baseVersion} are version numbers."
       },
       "hardConflict": {
         "description": {
-          "string": ""
+          "string": "Inne aktualizacje zapisały już te same właściwości."
         }
       },
       "softConflict": {
         "title": {
-          "string": "",
+          "string": "Równoległa aktualizacja",
           "developer_comment": "An update to an Entity that was made at the same time as another update"
         }
       },
       "tab": {
         "baseDiff": {
-          "string": "",
+          "string": "Widok autora",
           "developer_comment": "A comparison between two versions of an Entity, from the point of view of the data collector (the author)"
         },
         "serverDiff": {
-          "string": "",
+          "string": "Widok Central",
           "developer_comment": "A comparison between two versions of an Entity, from the point of view of the Central server"
         },
         "updating": {
-          "string": "",
+          "string": "(aktualizuje {version})",
           "developer_comment": "This text is shown for an update to an Entity. {version} is a short version identifier, for example, \"v3\". It is the version that the update was applied to."
         }
       }
     },
     "EntityDiffRow": {
       "conflictingProp": {
-        "string": "",
+        "string": "Inna aktualizacja zapisała już tę właściwość.",
         "developer_comment": "This is shown for an Entity property that is part of a conflict between versions of the Entity."
       }
     },
     "EntityDiffTable": {
       "header": {
         "oldValue": {
-          "string": "",
+          "string": "Stara wartość",
           "developer_comment": "The value of an Entity property in an older version of the Entity"
         },
         "newValue": {
-          "string": "",
+          "string": "Nowa wartość",
           "developer_comment": "The value of an Entity property in a newer version of the Entity"
         }
       },
       "comparing": {
-        "string": "",
+        "string": "Porównanie",
         "developer_comment": "This is shown when Central displays a comparison of two versions of an Entity."
       },
       "version": {
-        "string": "",
+        "string": "{version} ({source})",
         "developer_comment": "{version} is a short identifier of an Entity version, for example, \"v3\". {source} indicates what created the Entity version, for example, \"Update by Alice\"."
       },
       "accuracyWarning": {
-        "string": "",
+        "string": "W tym przypadku widok autora może być niedokładny.",
         "developer_comment": "The author's view is a comparison between two versions of an Entity, from the point of view of the data collector (the author)."
       }
     },
@@ -2467,16 +2467,16 @@
         "submission": {
           "create": {
             "notDeleted": {
-              "string": "",
+              "string": "Zgłoszenie {instanceName} przesłane przez: {submitter}",
               "developer_comment": "This text is shown in a list of events. {submitter} is the name of a user, a team of users, or a Public Access Link."
             },
             "deleted": {
               "full": {
-                "string": "",
+                "string": "{deletedSubmission} przesłane przez: {name}",
                 "developer_comment": "This text is shown in a list of events. {name} is the name of a user, a team of users, or a Public Access Link.\n\n{deletedSubmission} is a separate string that will be translated below. Its text will be formatted within ODK Central, for example, it might be bold or a link. Its text is:\n\n(deleted Submission {id})"
               },
               "deletedSubmission": {
-                "string": "",
+                "string": "(usunięte zgłoszenie {id})",
                 "developer_comment": "This text is shown in a list of events. {id} is the Submission instance ID.\n\nThis text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {deletedSubmission} is in the following text:\n\n{deletedSubmission} uploaded by {name}"
               }
             }
@@ -2485,78 +2485,78 @@
         "entity": {
           "create": {
             "api": {
-              "string": "",
+              "string": "Encja {label} utworzona przez: {name}",
               "developer_comment": "This text is shown in a list of events. {name} is the name of a Web User."
             },
             "bulkSource": {
-              "string": "",
+              "string": "Plik {name} przesłany przez: {actor}",
               "developer_comment": "This text is shown in a list of events. {name} is a filename, e.g. myfile.csv, and {actor} is a name/link to a Web User."
             }
           },
           "update_version": {
             "submission": {
               "notDeleted": {
-                "string": ""
+                "string": "Dane zaktualizowane przez zgłoszenie {instanceName}"
               },
               "deleted": {
                 "full": {
-                  "string": "",
+                  "string": "Dane zaktualizowane przez {deletedSubmission}",
                   "developer_comment": "{deletedSubmission} is a separate string that will be translated below. Its text will be formatted within ODK Central, for example, it might be bold or a link. Its text is:\n\n(deleted Submission {id})"
                 },
                 "deletedSubmission": {
-                  "string": "",
+                  "string": "(usunięte zgłoszenie {id})",
                   "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {deletedSubmission} is in the following text:\n\nData updated by {deletedSubmission}"
                 }
               }
             },
             "api": {
-              "string": "",
+              "string": "Dane zaktualizowane przez: {name}",
               "developer_comment": "This text is shown in a list of events. {name} is the name of a Web User."
             }
           },
           "update_resolve": {
-            "string": "",
+            "string": "Ostrzeżenie o konflikcie rozwiązane przez: {name}",
             "developer_comment": "This text is shown in a list of events. {name} is the name of a Web User."
           },
           "delete": {
-            "string": "",
+            "string": "Encja {label} usunięta przez: {name}",
             "developer_comment": "This text is shown in a list of events. {name} is the name of a Web User."
           },
           "restore": {
-            "string": "",
+            "string": "Encja {label} przywrócona przez: {name}",
             "developer_comment": "This text is shown in a list of events. {name} is the name of a Web User."
           }
         }
       },
       "offlineUpdate": {
-        "string": "",
+        "string": "Aktualizacja offline",
         "developer_comment": "This is shown for an update to an Entity when the update was made offline as part of a chain of updates."
       }
     },
     "EntityFiltersConflict": {
       "conflict": {
         "true": {
-          "string": "",
+          "string": "Możliwy konflikt",
           "developer_comment": "This is an option in a dropdown that allows the user to select one or more conflict statuses."
         },
         "false": {
-          "string": "",
+          "string": "Brak konfliktu",
           "developer_comment": "This is an option in a dropdown that allows the user to select one or more conflict statuses."
         }
       },
       "field": {
         "conflict": {
-          "string": "",
+          "string": "Status konfliktu",
           "developer_comment": "This is the text of a form field."
         }
       },
       "action": {
         "all": {
-          "string": "",
+          "string": "Wszystkie",
           "developer_comment": "This is the text of the button in dropdown menu of conflict statuses filter, that allows the user to select all conflict statuses."
         },
         "none": {
-          "string": "",
+          "string": "Żadne",
           "developer_comment": "This is the text of the button in dropdown menu of conflict statuses filter, that allows the user to unselect all conflict statuses."
         }
       }
@@ -2564,111 +2564,111 @@
     "EntityFiltersCreator": {
       "field": {
         "creator": {
-          "string": "",
+          "string": "Utworzone przez",
           "developer_comment": "This is the text of a form field that shows the names of users that have created Entities."
         },
         "search": {
-          "string": "",
+          "string": "Szukaj autorów…",
           "developer_comment": "This is the text of a form field."
         }
       },
       "action": {
         "all": {
-          "string": "",
+          "string": "Wszyscy",
           "developer_comment": "This is the text of the button in dropdown menu of entity \"created by\" filter, that allows the user to select all creators."
         },
         "none": {
-          "string": "",
+          "string": "Nikt",
           "developer_comment": "This is the text of the button in dropdown menu of creator filter, that allows the user to unselect all creators."
         }
       },
       "unknown": {
-        "string": ""
+        "string": "Nieznany autor"
       },
       "emptyTable": {
-        "string": ""
+        "string": "Nie ma jeszcze żadnych encji."
       }
     },
     "EntityFiltersViewAs": {
       "noUserSelected": {
-        "string": ""
+        "string": "Ja"
       },
       "viewAs": {
-        "string": ""
+        "string": "Wyświetl jako"
       },
       "resetToMe": {
-        "string": ""
+        "string": "Wróć do mojego widoku"
       },
       "search": {
-        "string": ""
+        "string": "Szukaj użytkowników aplikacji…"
       }
     },
     "EntityList": {
       "noEntities": {
-        "string": "",
+        "string": "Brak encji do wyświetlenia.",
         "developer_comment": "This text is shown when there are no Entities to show in a table."
       },
       "noMatching": {
-        "string": ""
+        "string": "Brak pasujących encji."
       },
       "emptyMap": {
-        "string": ""
+        "string": "Na mapie widoczne są tylko encje z danymi we właściwości geometrii."
       },
       "allDeletedOnPage": {
-        "string": ""
+        "string": "Wszystkie encje na tej stronie zostały usunięte."
       },
       "alert": {
         "delete": {
-          "string": ""
+          "string": "Encja „{label}” została usunięta."
         },
         "bulkDelete": {
-          "string": "{count, plural, one {} few {} many {} other {}}"
+          "string": "{count, plural, one {Usunięto {count} encję.} few {Usunięto {count} encje.} many {Usunięto {count} encji.} other {Usunięto {count} encji.}}"
         },
         "restored": {
-          "string": "{count, plural, one {} few {} many {} other {}}"
+          "string": "{count, plural, one {Przywrócono {count} encję.} few {Przywrócono {count} encje.} many {Przywrócono {count} encji.} other {Przywrócono {count} encji.}}"
         }
       },
       "filterDisabledMessage": {
-        "string": ""
+        "string": "Filtrowanie jest niedostępne dla usuniętych encji"
       },
       "searchDisabledMessage": {
-        "string": ""
+        "string": "Wyszukiwanie jest niedostępne dla usuniętych encji"
       },
       "mapDisabled": {
-        "string": ""
+        "string": "Mapa jest niedostępna dla usuniętych encji"
       },
       "downloadDisabled": {
-        "string": ""
+        "string": "Pobieranie jest niedostępne dla usuniętych encji"
       },
       "deletedEntity": {
         "emptyTable": {
-          "string": ""
+          "string": "Brak usuniętych encji."
         },
         "allRestoredOnPage": {
-          "string": ""
+          "string": "Wszystkie encje na tej stronie zostały przywrócone."
         }
       },
       "actionBar": {
         "message": {
-          "string": "{count, plural, one {} few {} many {} other {}}"
+          "string": "{count, plural, one {Zaznaczono {count} encję} few {Zaznaczono {count} encje} many {Zaznaczono {count} encji} other {Zaznaczono {count} encji}}"
         }
       },
       "bulkOpInProgress": {
-        "string": ""
+        "string": "Trwa operacja zbiorcza"
       },
       "action": {
         "download": {
           "unfiltered": {
-            "string": "{count, plural, one {} few {} many {} other {}}",
+            "string": "{count, plural, one {Pobierz {count} encję} few {Pobierz wszystkie {count} encje} many {Pobierz wszystkie {count} encji} other {Pobierz wszystkie {count} encji}}",
             "developer_comment": "This is the text for an action, for example, the text of a button."
           },
           "filtered": {
             "withCount": {
-              "string": "{count, plural, one {} few {} many {} other {}}",
+              "string": "{count, plural, one {Pobierz {count} pasującą encję} few {Pobierz {count} pasujące encje} many {Pobierz {count} pasujących encji} other {Pobierz {count} pasującej encji}}",
               "developer_comment": "This is the text for an action, for example, the text of a button."
             },
             "withoutCount": {
-              "string": "",
+              "string": "Pobierz wszystkie pasujące encje",
               "developer_comment": "This is the text of a button. This text is shown when the number of matching Entities is unknown."
             }
           }
@@ -2677,90 +2677,90 @@
     },
     "EntityMapView": {
       "loading": {
-        "string": ""
+        "string": "Przygotowywanie mapy. Może to chwilę potrwać."
       },
       "overlapTitle": {
-        "string": "{count, plural, one {} few {} many {} other {}}"
+        "string": "{count, plural, one {{count} encja w tym obszarze} few {{count} encje w tym obszarze} many {{count} encji w tym obszarze} other {{count} encji w tym obszarze}}"
       }
     },
     "EntityMetadataRow": {
       "reviewParallelUpdates": {
-        "string": "",
+        "string": "Przejrzyj równoległe aktualizacje",
         "developer_comment": "This is the text for an action, for example, the text of a button."
       }
     },
     "EntityResolve": {
       "title": {
-        "string": "",
+        "string": "Równoległe aktualizacje „{label}”",
         "developer_comment": "This is the title at the top of a pop-up. {label} is the label of an Entity."
       },
       "instructions": {
         "0": {
-          "string": ""
+          "string": "Encja „{label}” była aktualizowana równolegle. Zmiany mogą być ze sobą sprzeczne, bo powstały na podstawie starszych danych niż te, do których Central je ostatecznie zastosował."
         },
         "1": {
-          "string": ""
+          "string": "Przejrzyj aktualizacje, wprowadź potrzebne poprawki, a jeśli masz pewność, że dane encji są prawidłowe, kliknij „Oznacz jako rozwiązane”, aby usunąć to ostrzeżenie."
         }
       },
       "action": {
         "table": {
           "show": {
-            "string": "",
+            "string": "Pokaż tabelę podsumowania",
             "developer_comment": "This is the text for an action, for example, the text of a button."
           },
           "hide": {
-            "string": "",
+            "string": "Ukryj tabelę podsumowania",
             "developer_comment": "This is the text for an action, for example, the text of a button."
           }
         },
         "seeMoreDetails": {
-          "string": "",
+          "string": "Pokaż więcej szczegółów",
           "developer_comment": "This is the text for an action, for example, the text of a button."
         },
         "editEntity": {
-          "string": "",
+          "string": "Edytuj encję",
           "developer_comment": "This is the text for an action, for example, the text of a button."
         },
         "markAsResolved": {
-          "string": "",
+          "string": "Oznacz jako rozwiązane",
           "developer_comment": "This is the text for an action, for example, the text of a button."
         }
       },
       "successMessage": {
-        "string": ""
+        "string": "Ostrzeżenie o konflikcie zostało usunięte z encji."
       },
       "problem": {
         "400_32": {
-          "string": ""
+          "string": "Inny użytkownik oznaczył już konflikt jako rozwiązany. Odśwież stronę, aby zobaczyć aktualne dane."
         }
       }
     },
     "EntityRestore": {
       "title": {
-        "string": "",
+        "string": "Przywróć {label}",
         "developer_comment": "This is the title at the top of a pop-up. {label} is the label of an Entity."
       },
       "introduction": {
         "0": {
-          "string": "",
+          "string": "Czy na pewno chcesz przywrócić „{label}”?",
           "developer_comment": "{label} is the label of an Entity."
         },
         "1": {
-          "string": ""
+          "string": "Encja zostanie przywrócona do poprzedniego stanu."
         },
         "2": {
-          "string": ""
+          "string": "Jeśli encja zostanie ponownie usunięta, zostanie trwale usunięta dopiero po kolejnych 30 dniach."
         }
       }
     },
     "EntityShow": {
       "back": {
         "title": {
-          "string": "",
+          "string": "Szczegóły encji",
           "developer_comment": "This is shown at the top of the page."
         },
         "back": {
-          "string": "",
+          "string": "Powrót do tabeli {datasetName}",
           "developer_comment": "This is shown at the top of the page. The user can click it to go back."
         }
       }
@@ -2768,406 +2768,406 @@
     "EntityTable": {
       "header": {
         "updatedAtAndActions": {
-          "string": "",
+          "string": "Ostatnia aktualizacja / akcje",
           "developer_comment": "This is the text of a column header of a table of Entities. The column shows when each Entity was last updated, as well as actions that can be taken on the Entity."
         },
         "deletedAt": {
-          "string": "",
+          "string": "Data usunięcia",
           "developer_comment": "Heading of the column that shows Entity deletion timestamp"
         }
       }
     },
     "EntityUpdate": {
       "title": {
-        "string": "",
+        "string": "Aktualizuj {label}",
         "developer_comment": "This is the title at the top of a pop-up. {label} is the label of an Entity."
       },
       "geometryDisabled": {
-        "string": ""
+        "string": "Geometrii nie można zmieniać z poziomu mapy."
       },
       "problem": {
         "409_15": {
-          "string": ""
+          "string": "Dane zostały zmienione przez innego użytkownika. Odśwież stronę, aby zobaczyć aktualne dane."
         }
       }
     },
     "EntityUpload": {
       "currentEntities": {
-        "string": ""
+        "string": "Obecne encje"
       },
       "newEntities": {
-        "string": ""
+        "string": "Nowe encje"
       },
       "table": {
         "file": {
-          "string": ""
+          "string": "Dane do importu"
         }
       },
       "action": {
         "append": {
-          "string": "",
+          "string": "Dodaj encje",
           "developer_comment": "This is the text for an action, for example, the text of a button."
         }
       },
       "alert": {
         "blankLabel": {
-          "string": ""
+          "string": "Brak etykiety."
         },
         "noData": {
-          "string": ""
+          "string": "Plik nie zawiera żadnych danych."
         }
       }
     },
     "EntityUploadDataError": {
       "title": {
-        "string": ""
+        "string": "Błąd danych"
       }
     },
     "EntityUploadDataTemplate": {
       "text": {
         "full": {
-          "string": "",
+          "string": "Potrzebujesz punktu wyjścia? {downloadTemplate}.",
           "developer_comment": "{downloadTemplate} is a separate string that will be translated below. Its text will be formatted within ODK Central, for example, it might be bold or a link. Its text is:\n\nDownload a CSV template"
         },
         "downloadTemplate": {
-          "string": "",
+          "string": "Pobierz szablon CSV",
           "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {downloadTemplate} is in the following text:\n\nNeed a starting point? {downloadTemplate}."
         }
       }
     },
     "EntityUploadErrors": {
       "title": {
-        "string": "{count, plural, one {} few {} many {} other {}}",
+        "string": "{count, plural, one {Sprawdź {count} błąd} few {Sprawdź {count} błędy} many {Sprawdź {count} błędów} other {Sprawdź {count} błędu}}",
         "developer_comment": "This text is shown above a section that lists errors in the user's data."
       },
       "introduction": {
-        "string": ""
+        "string": "Przed przesłaniem encji trzeba poprawić błędy."
       },
       "delimiterNotComma": {
-        "string": ""
+        "string": "Te błędy mogą wynikać z błędnie rozpoznanego separatora komórek. Użyto: {delimiter}."
       },
       "invalidQuotes": {
         "title": {
-          "string": ""
+          "string": "Nieprawidłowe pole w cudzysłowie w wierszu nagłówka"
         },
         "description": {
-          "string": ""
+          "string": "Sprawdź, czy wiersz nagłówka pliku nie zawiera nietypowych wartości."
         }
       },
       "missingLabel": {
         "title": {
-          "string": "",
+          "string": "Wymagana jest właściwość {label}",
           "developer_comment": "{label} will have the text \"label\" and refers to the \"label\" property. The name of the property is not translated."
         },
         "description": {
-          "string": ""
+          "string": "Etykieta to nazwa, pod którą każda encja jest widoczna w Central i w innych miejscach."
         }
       },
       "duplicateColumn": {
         "title": {
-          "string": ""
+          "string": "Zduplikowane nagłówki kolumn"
         },
         "description": {
-          "string": ""
+          "string": "Każda kolumna musi mieć unikalny nagłówek."
         },
         "headersReused": {
-          "string": "{count, plural, one {} few {} many {} other {}}",
+          "string": "{count, plural, one {Ten nagłówek występuje więcej niż raz:} few {Te nagłówki występują więcej niż raz:} many {Te nagłówki występują więcej niż raz:} other {Te nagłówki występują więcej niż raz:}}",
           "developer_comment": "This text is followed by a list of column headers."
         }
       },
       "emptyColumn": {
         "title": {
-          "string": ""
+          "string": "Pusta komórka w wierszu nagłówka"
         },
         "description": {
-          "string": ""
+          "string": "Usuń puste kolumny z pliku."
         }
       }
     },
     "EntityUploadExtraProperties": {
       "action": {
         "selectAll": {
-          "string": "",
+          "string": "Zaznacz wszystkie",
           "developer_comment": "This is the text of a button that allows the user to select all the columns of a table."
         }
       },
       "created": {
-        "string": ""
+        "string": "Ta właściwość została utworzona przy poprzedniej próbie przesłania."
       },
       "createdAll": {
-        "string": ""
+        "string": "Wszystkie właściwości zostały utworzone przy poprzedniej próbie przesłania."
       }
     },
     "EntityUploadFileSelect": {
       "upload": {
-        "string": ""
+        "string": "Prześlij plik .csv"
       },
       "errors": {
-        "string": "{count, plural, one {} few {} many {} other {}}"
+        "string": "{count, plural, one {Przed dodaniem encji trzeba poprawić {count} błąd} few {Przed dodaniem encji trzeba poprawić {count} błędy} many {Przed dodaniem encji trzeba poprawić {count} błędów} other {Przed dodaniem encji trzeba poprawić {count} błędu}}"
       },
       "text": {
         "full": {
-          "string": "",
+          "string": "Przeciągnij i upuść tutaj plik .csv albo {chooseFile}",
           "developer_comment": "{chooseFile} is a separate string that will be translated below. Its text will be formatted within ODK Central, for example, it might be bold or a link. Its text is:\n\nchoose a file"
         },
         "chooseFile": {
-          "string": "",
+          "string": "wybierz plik",
           "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {chooseFile} is in the following text:\n\nDrag and drop a .csv file here, or {chooseFile}"
         }
       },
       "parsing": {
-        "string": ""
+        "string": "Odczytywanie danych…"
       }
     },
     "EntityUploadHeaderReview": {
       "title": {
-        "string": "{count, plural, one {} few {} many {} other {}}",
+        "string": "{count, plural, one {Sprawdź {count} ostrzeżenie} few {Sprawdź {count} ostrzeżenia} many {Sprawdź {count} ostrzeżeń} other {Sprawdź {count} ostrzeżenia}}",
         "developer_comment": "This text is shown above a section where the user can review warnings about their data."
       }
     },
     "EntityUploadPopup": {
       "rowCount": {
-        "string": "{count, plural, one {} few {} many {} other {}}"
+        "string": "{count, plural, one {Znaleziono {count} wiersz danych} few {Znaleziono {count} wiersze danych} many {Znaleziono {count} wierszy danych} other {Znaleziono {count} wiersza danych}}"
       },
       "status": {
         "creatingProperties": {
-          "string": ""
+          "string": "Tworzenie nowych właściwości…"
         },
         "sending": {
-          "string": "",
+          "string": "Wysyłanie pliku… ({percentUploaded})",
           "developer_comment": "This text is shown while a file is being uploaded to the server."
         },
         "processing": {
-          "string": "",
+          "string": "Przetwarzanie pliku…",
           "developer_comment": "This text is shown after a file has been uploaded to the server, but before the server has finished processing it."
         }
       }
     },
     "EntityUploadWarnings": {
       "introduction": {
-        "string": ""
+        "string": "Niektóre wiersze zawierają ostrzeżenia, które mogą wpłynąć na wynik przesyłania."
       },
       "systemProperties": {
-        "string": "",
+        "string": "Właściwości systemowych nie można ustawiać przez przesłanie pliku .csv",
         "developer_comment": "\"Properties\" refers to Entity properties."
       },
       "caseMismatch": {
         "title": {
-          "string": "",
+          "string": "Kolumna przypomina istniejącą właściwość, ale się z nią nie zgadza",
           "developer_comment": "\"Property\" refers to an Entity property."
         },
         "description": {
-          "string": ""
+          "string": "Wielkość liter w nazwach kolumn ma znaczenie. Sprawdź pisownię i wielkość liter."
         },
         "existingProperty": {
-          "string": "",
+          "string": "Istniejąca właściwość",
           "developer_comment": "\"Property\" refers to an Entity property."
         }
       },
       "invalidProperties": {
-        "string": "{count, plural, one {} few {} many {} other {}}",
+        "string": "{count, plural, one {Ta kolumna nie jest prawidłową nazwą właściwości} few {Te kolumny nie są prawidłowymi nazwami właściwości} many {Te kolumny nie są prawidłowymi nazwami właściwości} other {Te kolumny nie są prawidłowymi nazwami właściwości}}",
         "developer_comment": "\"Property\" refers to an Entity property."
       },
       "missingProperties": {
         "title": {
-          "string": "{count, plural, one {} few {} many {} other {}}",
+          "string": "{count, plural, one {Nie znaleziono właściwości w pliku} few {Nie znaleziono właściwości w pliku} many {Nie znaleziono właściwości w pliku} other {Nie znaleziono właściwości w pliku}}",
           "developer_comment": "\"Property\" refers to an Entity property."
         },
         "description": {
-          "string": "{count, plural, one {} few {} many {} other {}}",
+          "string": "{count, plural, one {Ta właściwość pozostanie pusta.} few {Te właściwości pozostaną puste.} many {Te właściwości pozostaną puste.} other {Te właściwości pozostaną puste.}}",
           "developer_comment": "\"Property\" refers to an Entity property."
         }
       },
       "extraProperties": {
         "title": {
           "one": {
-            "string": ""
+            "string": "Kolumna nie pasuje do istniejących właściwości"
           },
           "multiple": {
-            "string": ""
+            "string": "Te kolumny nie pasują do istniejących właściwości"
           }
         },
         "description": {
           "one": {
-            "string": ""
+            "string": "Zaznacz kolumnę, aby utworzyć nową właściwość. W przeciwnym razie zostanie pominięta."
           },
           "multiple": {
-            "string": "",
+            "string": "Zaznacz, które utworzyć. Pozostałe zostaną pominięte.",
             "developer_comment": "\"Ones\" refers to \"columns\"."
           }
         },
         "error": {
           "one": {
-            "string": ""
+            "string": "Po poprawieniu wszystkich błędów będzie można zaznaczyć kolumnę."
           },
           "multiple": {
-            "string": "",
+            "string": "Po poprawieniu wszystkich błędów będzie można zaznaczyć, które utworzyć.",
             "developer_comment": "\"Ones\" refers to \"columns\"."
           }
         }
       },
       "propertiesIgnored": {
-        "string": "{count, plural, one {} few {} many {} other {}}",
+        "string": "{count, plural, one {Ta właściwość zostanie pominięta.} few {Te właściwości zostaną pominięte.} many {Te właściwości zostaną pominięte.} other {Te właściwości zostaną pominięte.}}",
         "developer_comment": "\"Property\" refers to an Entity property."
       },
       "columnsIgnored": {
-        "string": "{count, plural, one {} few {} many {} other {}}"
+        "string": "{count, plural, one {Ta kolumna zostanie pominięta.} few {Te kolumny zostaną pominięte.} many {Te kolumny zostaną pominięte.} other {Te kolumny zostaną pominięte.}}"
       },
       "row": {
         "raggedRows": {
-          "string": "",
+          "string": "W niektórych wierszach znaleziono mniej kolumn niż oczekiwano:",
           "developer_comment": "This is a warning that is followed by a list of rows."
         },
         "largeCell": {
-          "string": "",
+          "string": "Niektóre komórki są nietypowo duże, co może oznaczać problem z odczytem pliku:",
           "developer_comment": "This is a warning that is followed by a list of rows."
         }
       }
     },
     "EntityUpsert": {
       "titleCreate": {
-        "string": ""
+        "string": "Utwórz nową encję"
       },
       "header": {
         "value": {
-          "string": "",
+          "string": "Wartość",
           "developer_comment": "This is the text of a table column header. \"Value\" refers to the value of an Entity property."
         }
       }
     },
     "EntityVersionLink": {
       "submission": {
-        "string": "",
+        "string": "Zgłoszenie {instanceName}",
         "developer_comment": "This text is shown for a Submission. {instanceName} is the instance name of the Submission."
       },
       "api": {
-        "string": "",
+        "string": "Aktualizacja: {name}",
         "developer_comment": "This refers to an update to an Entity. {name} is the name of a Web User."
       },
       "bulk": {
-        "string": "",
+        "string": "Plik {filename} przesłany przez: {name}",
         "developer_comment": "This refers to creation of an Entity. {filename} is the name of an uploaded file containing the Entity. {name} is the name of a Web User."
       }
     },
     "ExtraTranslations": {
       "outdatedVersionHtml": {
         "heading": {
-          "string": ""
+          "string": "Używasz mocno nieaktualnej wersji ODK Central"
         },
         "sentence1": {
-          "string": ""
+          "string": "Zaktualizuj teraz, aby chronić dane i korzystać z najnowszych funkcji."
         },
         "sentence2": {
-          "string": "",
+          "string": "Jeśli nie chcesz samodzielnie utrzymywać Central, wypróbuj {OdkCloudLink}.",
           "developer_comment": "{OdkCloudLink} is a hyperlink to the ODK Cloud webpage and the text of it is \"ODK Cloud\", which doesn't need to be translated."
         }
       }
     },
     "FeedbackButton": {
       "feedback": {
-        "string": "",
+        "string": "Opinia",
         "developer_comment": "Text for a hovering feedback button shown anchored to right of screen. If your language doesn't have a single word or short phrase for \"feedback\", consider something like \"comments\" or \"reactions\"."
       }
     },
     "FieldKeyEdit": {
       "title": {
-        "string": "",
+        "string": "Edycja użytkownika aplikacji „{displayName}”",
         "developer_comment": "This is the title at the top of a pop-up for editing an App User. {displayName} is the the name of the App User"
       }
     },
     "FieldKeyList": {
       "action": {
         "create": {
-          "string": "",
+          "string": "Utwórz użytkownika aplikacji",
           "developer_comment": "This is the text for an action, for example, the text of a button."
         }
       },
       "heading": {
         "0": {
           "full": {
-            "string": "",
+            "string": "Użytkownicy aplikacji służą do zbierania danych w aplikacji, takiej jak {collect}. Zwykle reprezentują wspólną rolę, np. „Ankieter”, ale mogą też oznaczać konkretne osoby. Użytkownicy aplikacji w tym projekcie mogą pobierać i używać tylko formularzy z tego projektu. Nowy użytkownik aplikacji na początku nie ma dostępu do żadnego formularza. Dostęp do formularzy ustawisz w zakładce {formAccess}.",
             "developer_comment": "{collect} is a link whose text is \"ODK Collect\".\n\n{formAccess} is a separate string that will be translated below. Its text will be formatted within ODK Central, for example, it might be bold or a link. Its text is:\n\nForm Access"
           },
           "formAccess": {
-            "string": "",
+            "string": "Dostęp do formularzy",
             "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {formAccess} is in the following text:\n\nApp Users are used to collect data from an application such as {collect}. They typically represent a shared role such as “Vaccinator” but may also represent individuals. App Users in this Project can only download and use Forms within this Project. When you create a new App User, it will not have access to any Forms at first. To set the Forms each App User may access, use the {formAccess} tab."
           }
         },
         "1": {
           "full": {
-            "string": "",
+            "string": "Użytkownicy aplikacji sprawdzają się najlepiej, gdy osoby zbierające dane potrzebują wielu formularzy, pracują offline albo formularz jest złożony. Jeśli respondenci mają wypełniać formularz samodzielnie albo formularz działa tylko online, {clickHere}, aby poznać inne możliwości.",
             "developer_comment": "{clickHere} is a separate string that will be translated below. Its text will be formatted within ODK Central, for example, it might be bold or a link. Its text is:\n\nclick here"
           },
           "clickHere": {
-            "string": "",
+            "string": "kliknij tutaj",
             "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {clickHere} is in the following text:\n\nApp Users are most appropriate when data collectors need access to multiple Forms, are offline, or you have a complex Form. If you need respondents to self-report or have an online-only form, {clickHere} for other options."
           }
         }
       },
       "header": {
         "lastUsed": {
-          "string": "",
+          "string": "Ostatnie użycie",
           "developer_comment": "This is the text of a table column header."
         },
         "lastUsedAndActions": {
-          "string": "",
+          "string": "{lastUsed} / {actions}",
           "developer_comment": "Header for the table column that shows the last used date and action buttons."
         },
         "configureClient": {
-          "string": "",
+          "string": "Konfiguracja klienta",
           "developer_comment": "Header for the table column that shows QR codes to configure data collection clients such as ODK Collect."
         }
       },
       "emptyTable": {
-        "string": ""
+        "string": "Nie ma jeszcze użytkowników aplikacji. Utwórz ich, aby pobierać formularze i przesyłać dane z urządzenia."
       },
       "noFilterResults": {
-        "string": ""
+        "string": "Żaden użytkownik aplikacji nie pasuje do bieżącego filtra."
       },
       "alert": {
         "create": {
-          "string": ""
+          "string": "Użytkownik aplikacji „{displayName}” został utworzony."
         },
         "edit": {
-          "string": ""
+          "string": "Użytkownik aplikacji „{displayName}” został zaktualizowany."
         },
         "revoke": {
-          "string": ""
+          "string": "Dostęp użytkownika aplikacji {displayName} został cofnięty."
         }
       }
     },
     "FieldKeyNew": {
       "title": {
-        "string": "",
+        "string": "Utwórz użytkownika aplikacji",
         "developer_comment": "This is the title at the top of a pop-up."
       },
       "introduction": {
         "0": {
-          "string": ""
+          "string": "Ten użytkownik na początku nie będzie miał dostępu do żadnego formularza. Formularze przypiszesz po jego utworzeniu."
         }
       },
       "success": {
         "0": {
-          "string": ""
+          "string": "Użytkownik aplikacji „{displayName}” został utworzony."
         },
         "1": {
-          "string": "",
+          "string": "Możesz od razu skonfigurować urządzenie mobilne dla „{displayName}” albo zrobić to później w tabeli użytkowników aplikacji, klikając „Pokaż kod”.",
           "developer_comment": "Clicking \"See code\" displays a QR code."
         },
         "2": {
           "full": {
-            "string": "",
+            "string": "Aby dać temu użytkownikowi dostęp do formularzy, przejdź do {formAccessSettings} tego projektu.",
             "developer_comment": "{formAccessSettings} is a separate string that will be translated below. Its text will be formatted within ODK Central, for example, it might be bold or a link. Its text is:\n\nForm Access settings"
           },
           "formAccessSettings": {
-            "string": "",
+            "string": "ustawień dostępu do formularzy",
             "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {formAccessSettings} is in the following text:\n\nYou may wish to visit this Project’s {formAccessSettings} to give this user access to Forms."
           }
         }
       },
       "action": {
         "createAnother": {
-          "string": "",
+          "string": "Utwórz kolejnego",
           "developer_comment": "This is the text of a button that is used to create another App User."
         }
       }
@@ -3175,11 +3175,11 @@
     "FieldKeyQrPanel": {
       "title": {
         "managed": {
-          "string": "",
+          "string": "Kod konfiguracji klienta",
           "developer_comment": "This is the title at the top of a pop-up. \"Client\" refers to a data collection client like ODK Collect. \"Code\" refers to a QR code."
         },
         "legacy": {
-          "string": "",
+          "string": "Starszy kod konfiguracji klienta",
           "developer_comment": "This is the title at the top of a pop-up. \"Client\" refers to a data collection client like ODK Collect. \"Code\" refers to a QR code."
         }
       },
@@ -3187,101 +3187,101 @@
         "0": {
           "managed": {
             "full": {
-              "string": "",
+              "string": "To jest {managedCode}.",
               "developer_comment": "{managedCode} is a separate string that will be translated below. Its text will be formatted within ODK Central, for example, it might be bold or a link. Its text is:\n\nManaged QR Code"
             },
             "managedCode": {
-              "string": "",
+              "string": "zarządzany kod QR",
               "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {managedCode} is in the following text:\n\nThis is a {managedCode}."
             }
           },
           "legacy": {
             "full": {
-              "string": "",
+              "string": "To jest {legacyCode}.",
               "developer_comment": "{legacyCode} is a separate string that will be translated below. Its text will be formatted within ODK Central, for example, it might be bold or a link. Its text is:\n\nLegacy QR Code"
             },
             "legacyCode": {
-              "string": "",
+              "string": "starszy kod QR",
               "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {legacyCode} is in the following text:\n\nThis is a {legacyCode}."
             }
           }
         },
         "1": {
           "managed": {
-            "string": "",
+            "string": "Collect będzie mieć dokładnie te formularze, które są dostępne dla „{displayName}”, i automatycznie zastosuje ich aktualizacje. Użytkownicy nie muszą ręcznie pobierać pustych formularzy (Get Blank Form). Ukończone formularze będą też wysyłane automatycznie, gdy tylko pojawi się połączenie.",
             "developer_comment": "\"Get Blank Form\" is the text of a button in ODK Collect."
           },
           "legacy": {
-            "string": "",
+            "string": "Użytkownicy muszą ręcznie pobierać puste formularze (Get Blank Form) na urządzeniu i sami decydować, które aktualizować. Ukończone formularze też muszą wysyłać ręcznie (Send Finalized Form).",
             "developer_comment": "\"Get Blank Form\" and \"Send Finalized Form\" are the text of buttons in ODK Collect."
           }
         },
         "2": {
           "managed": {
             "full": {
-              "string": "",
+              "string": "Aby przywrócić dawne działanie, {switchToLegacy}.",
               "developer_comment": "The following are separate strings that will be translated below. They will be formatted within ODK Central, for example, they might be bold or a link.\n\n- {switchToLegacy} has the text: switch to a {legacyCode}\n- {legacyCode} has the text: Legacy QR Code"
             },
             "switchToLegacy": {
-              "string": "",
+              "string": "przełącz na {legacyCode}",
               "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {switchToLegacy} is in the following text:\n\nFor the old behavior, {switchToLegacy}.\n\nNote that {legacyCode} is a separate string that will be translated below. Its text is:\n\nLegacy QR Code"
             },
             "legacyCode": {
-              "string": "",
+              "string": "starszy kod QR",
               "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {legacyCode} is in the following text:\n\nFor the old behavior, switch to a {legacyCode}."
             }
           },
           "legacy": {
             "full": {
-              "string": "",
+              "string": "Aby proces był bardziej kontrolowany i odporny na błędy, {switchToManaged}.",
               "developer_comment": "The following are separate strings that will be translated below. They will be formatted within ODK Central, for example, they might be bold or a link.\n\n- {switchToManaged} has the text: switch to a {managedCode}\n- {managedCode} has the text: Managed QR Code"
             },
             "switchToManaged": {
-              "string": "",
+              "string": "przełącz na {managedCode}",
               "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {switchToManaged} is in the following text:\n\nFor a more controlled and foolproof process, {switchToManaged}.\n\nNote that {managedCode} is a separate string that will be translated below. Its text is:\n\nManaged QR Code"
             },
             "managedCode": {
-              "string": "",
+              "string": "zarządzany kod QR",
               "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {managedCode} is in the following text:\n\nFor a more controlled and foolproof process, switch to a {managedCode}."
             }
           }
         },
         "3": {
-          "string": ""
+          "string": "Zeskanuj ten kod QR, aby skonfigurować urządzenie z kontem „{displayName}”."
         }
       }
     },
     "FieldKeyRevoke": {
       "title": {
-        "string": "",
+        "string": "Cofnij dostęp użytkownika",
         "developer_comment": "This is the title at the top of a pop-up."
       },
       "introduction": {
         "0": {
-          "string": "",
+          "string": "Czy na pewno chcesz cofnąć dostęp użytkownikowi aplikacji {displayName}?",
           "developer_comment": "{displayName} is formatted in bold."
         },
         "1": {
-          "string": ""
+          "string": "Dotychczasowe zgłoszenia tego użytkownika pozostaną, ale osoby korzystające z tego konta będą potrzebować nowego, aby dalej pobierać formularze i przesyłać zgłoszenia."
         }
       }
     },
     "FieldKeyRow": {
       "seeCode": {
-        "string": "",
+        "string": "Pokaż kod",
         "developer_comment": "Clicking on this text displays an App User QR code for configuring ODK Collect."
       },
       "accessRevoked": {
-        "string": "",
+        "string": "Dostęp cofnięty",
         "developer_comment": "This text is shown for an App User whose access has been revoked."
       },
       "action": {
         "editAppUser": {
-          "string": "",
+          "string": "Edytuj użytkownika aplikacji",
           "developer_comment": "This is the text for an action, for example, the text of a button."
         },
         "revokeAccess": {
-          "string": "",
+          "string": "Cofnij dostęp",
           "developer_comment": "This is the text for an action, for example, the text of a button."
         }
       }
@@ -4241,79 +4241,79 @@
     },
     "GeojsonMap": {
       "showing": {
-        "string": "",
+        "string": "Wyświetlono {count} z {total}",
         "developer_comment": "{count} and {total} are both numbers."
       },
       "zoomToFit": {
-        "string": "",
+        "string": "Dopasuj widok do wszystkich danych",
         "developer_comment": "Shown above control button on map to zoom out to show all features"
       },
       "noWebGL": {
         "title": {
-          "string": ""
+          "string": "Wykryto problem z grafiką."
         },
         "message": {
-          "string": ""
+          "string": "Przeglądarka nie może teraz wyświetlić mapy. Włącz przyspieszanie sprzętowe grafiki."
         }
       }
     },
     "Home": {
       "heading": {
         "0": {
-          "string": ""
+          "string": "Witamy w Central."
         }
       }
     },
     "HomeNews": {
       "title": {
-        "string": "",
+        "string": "Aktualności",
         "developer_comment": "This is a title shown above a section of the page."
       }
     },
     "HomeSummary": {
       "projects": {
         "body": {
-          "string": ""
+          "string": "Central jest podzielony na projekty. Każdy ma własne formularze i powiązane dane."
         }
       },
       "users": {
         "body": {
-          "string": ""
+          "string": "Użytkowników można przypisywać do projektów, aby nimi zarządzali, zbierali dane lub oceniali zgłoszenia."
         }
       },
       "docs": {
         "body": {
-          "string": ""
+          "string": "Przewodnik dla początkujących i dokumentacja użytkownika są dostępne w serwisie ODK Docs."
         }
       },
       "forum": {
         "body": {
-          "string": ""
+          "string": "Potrzebujesz pomocy? Zadaj pytanie na forum albo przejrzyj wcześniejsze dyskusje."
         }
       }
     },
     "MapPopup": {
       "action": {
         "back": {
-          "string": "",
+          "string": "Powrót do listy",
           "developer_comment": "This is the text for an action, for example, the text of a button."
         }
       }
     },
     "MarkdownTextarea": {
       "markdownSupported": {
-        "string": "",
+        "string": "Obsługiwany Markdown",
         "developer_comment": "This is a link to an external website with Markdown style guidelines"
       },
       "preview": {
-        "string": "",
+        "string": "Podgląd",
         "developer_comment": "This is text shown as a label above the preview of Markdown formatting (special formatting of user-submitted text)"
       }
     },
     "Multiselect": {
       "action": {
         "apply": {
-          "string": "",
+          "string": "Zastosuj",
           "developer_comment": "This is the text for an action, for example, the text of a button."
         }
       }
@@ -4364,7 +4364,7 @@
     },
     "NotFound": {
       "body": {
-        "string": ""
+        "string": "Nie znaleziono żądanej strony."
       }
     },
     "OdataDataAccess": {
@@ -4394,72 +4394,72 @@
     },
     "OutdatedVersion": {
       "title": {
-        "string": "",
+        "string": "Nieaktualna wersja",
         "developer_comment": "This is a title for the outdated version banner shown for the screenreaders only"
       },
       "instructionsToUpgrade": {
-        "string": ""
+        "string": "Instrukcja aktualizacji"
       },
       "instructionsToUpgradeTooltip": {
-        "string": ""
+        "string": "Kliknij, aby zobaczyć instrukcję aktualizacji Central"
       },
       "dismiss": {
-        "string": ""
+        "string": "Ukryj na 30 dni"
       },
       "dismissTooltip": {
-        "string": ""
+        "string": "Kliknij, aby ukryć to ostrzeżenie na 30 dni."
       }
     },
     "Pagination": {
       "action": {
         "first": {
-          "string": "",
+          "string": "Pierwsza strona",
           "developer_comment": "This is the text for an action, for example, the text of a button."
         },
         "previous": {
-          "string": "",
+          "string": "Poprzednia strona",
           "developer_comment": "This is the text for an action, for example, the text of a button."
         },
         "next": {
-          "string": "",
+          "string": "Następna strona",
           "developer_comment": "This is the text for an action, for example, the text of a button."
         },
         "last": {
-          "string": "",
+          "string": "Ostatnia strona",
           "developer_comment": "This is the text for an action, for example, the text of a button."
         }
       },
       "rows": {
-        "string": "{count, plural, one {} few {} many {} other {}}",
+        "string": "{count, plural, one {Wiersz {range} z {count}} few {Wiersze {range} z {count}} many {Wiersze {range} z {count}} other {Wiersze {range} z {count}}}",
         "developer_comment": "{range} is a range of row numbers, for example, 1-5. {count} is the total number of rows. The string will be pluralized based on the number of rows in the range."
       },
       "zeroRow": {
-        "string": "",
+        "string": "Wiersz 0 z {count}",
         "developer_comment": "Shown when no row is displayed on the page because all rows are deleted or some other reasons. {count} is the total number of rows across all pages."
       },
       "field": {
         "size": {
-          "string": "",
+          "string": "na stronę",
           "developer_comment": "This is shown next to a field to select the number of rows to show on each page."
         }
       }
     },
     "ProjectArchive": {
       "title": {
-        "string": "",
+        "string": "Archiwizacja projektu",
         "developer_comment": "This is the title at the top of a pop-up."
       },
       "introduction": {
         "0": {
-          "string": ""
+          "string": "Zamierzasz zarchiwizować projekt „{name}”. Będzie działał tak jak dotąd, ale zostanie przeniesiony na koniec listy projektów na stronie głównej Central."
         },
         "1": {
           "full": {
-            "string": "",
+            "string": "{noUndo}, choć możliwość przywracania projektów z archiwum jest planowana w przyszłej wersji.",
             "developer_comment": "{noUndo} is a separate string that will be translated below. Its text will be formatted within ODK Central, for example, it might be bold or a link. Its text is:\n\nThis action cannot be undone"
           },
           "noUndo": {
-            "string": "",
+            "string": "Tej operacji nie można cofnąć",
             "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {noUndo} is in the following text:\n\n{noUndo}, but the ability to unarchive a Project is planned for a future release."
           }
         }
@@ -4467,32 +4467,32 @@
     },
     "ProjectEdit": {
       "title": {
-        "string": "",
+        "string": "Podstawowe informacje",
         "developer_comment": "This is a title shown above a section of the page."
       },
       "field": {
         "name": {
-          "string": "",
+          "string": "Nazwa projektu",
           "developer_comment": "This is the text of a form field."
         },
         "description": {
-          "string": "",
+          "string": "Opis projektu",
           "developer_comment": "This is the text of a form field."
         },
         "note": {
-          "string": "",
+          "string": "Dodaj tu uwagi, linki, instrukcje i inne materiały.",
           "developer_comment": "This is the text of a form field."
         }
       },
       "alert": {
         "success": {
-          "string": ""
+          "string": "Ustawienia projektu zostały zapisane."
         }
       }
     },
     "ProjectEnableEncryption": {
       "title": {
-        "string": "",
+        "string": "Włącz szyfrowanie",
         "developer_comment": "This is the title at the top of a pop-up."
       },
       "steps": {
@@ -4500,63 +4500,63 @@
           "introduction": {
             "0": {
               "0": {
-                "string": ""
+                "string": "Po włączeniu szyfrowania:"
               },
               "1": {
-                "string": ""
+                "string": "Dane ukończonych zgłoszeń będą szyfrowane na urządzeniach mobilnych."
               },
               "2": {
-                "string": ""
+                "string": "Dane zgłoszeń przechowywane na serwerze Central będą zaszyfrowane."
               },
               "3": {
                 "0": {
-                  "string": "",
+                  "string": "Formularze z ręcznie skonfigurowanymi kluczami {submission} nadal będą ich używać i trzeba je będzie odszyfrowywać ręcznie.",
                   "developer_comment": "{submission} will have the text \"<submission>\", which is XML and will not be translated."
                 },
                 "1": {
-                  "string": "",
+                  "string": "Aby te formularze korzystały z automatycznego szyfrowania Central, usuń z nich konfigurację {base64RsaPublicKey}.",
                   "developer_comment": "{base64RsaPublicKey} will have the text \"base64RsaPublicKey\", which is code and will not be translated."
                 }
               },
               "4": {
-                "string": ""
+                "string": "Nie będzie już można edytować ani przeglądać danych zgłoszeń online."
               },
               "5": {
-                "string": ""
+                "string": "Nie będzie już można analizować danych przez OData."
               },
               "6": {
-                "string": ""
+                "string": "Nie będzie już można edytować zgłoszeń w przeglądarce."
               },
               "7": {
-                "string": ""
+                "string": "Nowe zgłoszenia nie będą już przetwarzane na encje."
               }
             },
             "1": {
               "0": {
-                "string": "",
+                "string": "Ponadto w tej wersji ODK Central:",
                 "developer_comment": "don't translate this sentence, it is not used anywhere"
               },
               "1": {
                 "0": {
-                  "string": ""
+                  "string": "Istniejące zgłoszenia pozostaną niezaszyfrowane."
                 }
               },
               "2": {
                 "0": {
-                  "string": ""
+                  "string": "Po włączeniu szyfrowania nie można go wyłączyć."
                 }
               },
               "3": {
-                "string": ""
+                "string": "Zgłoszenia testowe istniejących wersji roboczych formularzy zostaną trwale usunięte."
               }
             },
             "2": {
               "full": {
-                "string": "",
+                "string": "Więcej o szyfrowaniu przeczytasz {here}. Jeśli tego chcesz, kliknij Dalej.",
                 "developer_comment": "{here} is a separate string that will be translated below. Its text will be formatted within ODK Central, for example, it might be bold or a link. Its text is:\n\nhere"
               },
               "here": {
-                "string": "",
+                "string": "tutaj",
                 "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {here} is in the following text:\n\nYou can learn more about encryption {here}. If this sounds like something you want, press Next to proceed."
               }
             }
@@ -4565,15 +4565,15 @@
         "1": {
           "introduction": {
             "0": {
-              "string": ""
+              "string": "Najpierw wybierz hasło szyfrowania. Serwer go nie przechowuje. Tylko osoby, które je znają, mogą odszyfrować i odczytać dane zgłoszeń."
             },
             "1": {
               "full": {
-                "string": "",
+                "string": "Jeśli zgubisz to hasło szyfrowania, {no} sposobu na odzyskanie ani hasła, ani danych.",
                 "developer_comment": "{no} is a separate string that will be translated below. Its text will be formatted within ODK Central, for example, it might be bold or a link. Its text is:\n\nno"
               },
               "no": {
-                "string": "",
+                "string": "nie ma",
                 "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {no} is in the following text:\n\nIf you lose this encryption password, there is {no} way to recover it or your data."
               }
             }
@@ -4582,99 +4582,99 @@
       },
       "success": {
         "0": {
-          "string": ""
+          "string": "Szyfrowanie zostało skonfigurowane dla tego projektu. Aby zaczęło działać, urządzenia mobilne muszą pobrać lub ponownie pobrać najnowsze formularze."
         }
       },
       "field": {
         "hint": {
-          "string": "",
+          "string": "Podpowiedź do hasła szyfrowania (opcjonalnie)",
           "developer_comment": "This is the text of a form field."
         }
       },
       "alert": {
         "passphraseTooShort": {
-          "string": ""
+          "string": "Hasło szyfrowania musi mieć co najmniej 10 znaków."
         }
       }
     },
     "ProjectFormAccess": {
       "heading": {
         "0": {
-          "string": ""
+          "string": "Użytkownicy aplikacji widzą i mogą wypełniać tylko te formularze, do których dostęp nadano im w tabeli poniżej. Kierownicy projektu i zbierający dane mogą w przeglądarce wypełnić każdy formularz projektu, który jest w stanie Otwarty."
         }
       },
       "emptyTable": {
-        "string": ""
+        "string": "Brak formularzy do wyświetlenia."
       },
       "alert": {
         "success": {
-          "string": ""
+          "string": "Zmiany zostały zapisane."
         }
       }
     },
     "ProjectFormAccessRow": {
       "draftTitle": {
-        "string": ""
+        "string": "Ten formularz nie ma jeszcze opublikowanej wersji. Nie pojawi się na urządzeniach, dopóki wersja robocza nie zostanie opublikowana. Po publikacji zostaną użyte widoczne tu ustawienia."
       },
       "field": {
         "state": {
-          "string": "",
+          "string": "Stan",
           "developer_comment": "This is the text of a form field. \"State\" refers to the Form State. Form States control the lifecycle state of each Form."
         },
         "appUserAccess": {
-          "string": "",
+          "string": "Dostęp użytkownika aplikacji",
           "developer_comment": "This is the text of a form field."
         }
       }
     },
     "ProjectFormAccessStates": {
       "title": {
-        "string": "",
+        "string": "Stany formularzy",
         "developer_comment": "This is the title at the top of a pop-up."
       },
       "introduction": {
         "0": {
-          "string": ""
+          "string": "Stan formularza określa etap jego cyklu życia. Zwykle, choć nie zawsze, formularz zaczyna jako Otwarty, a gdy przestaje być potrzebny, przechodzi przez stan Zamykany do Zamkniętego."
         },
         "1": {
           "full": {
-            "string": "",
+            "string": "Formularze w stanie {open} można pobierać i przyjmują nowe zgłoszenia.",
             "developer_comment": "{open} is a separate string that will be translated below. Its text will be formatted within ODK Central, for example, it might be bold or a link. Its text is:\n\nOpen"
           },
           "open": {
-            "string": "",
+            "string": "Otwarty",
             "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {open} is in the following text:\n\n{open} Forms are available to download and will accept new Submissions."
           }
         },
         "2": {
           "full": {
-            "string": "",
+            "string": "Formularze w stanie {closing} przyjmują nowe zgłoszenia, ale {not} można ich pobrać.",
             "developer_comment": "The following are separate strings that will be translated below. They will be formatted within ODK Central, for example, they might be bold or a link.\n\n- {closing} has the text: Closing\n- {not} has the text: not"
           },
           "closing": {
-            "string": "",
+            "string": "Zamykany",
             "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {closing} is in the following text:\n\n{closing} Forms will accept new Submissions, but are {not} available to download."
           },
           "not": {
-            "string": "",
+            "string": "nie",
             "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {not} is in the following text:\n\n{closing} Forms will accept new Submissions, but are {not} available to download."
           }
         },
         "3": {
           "full": {
-            "string": "",
+            "string": "Formularzy w stanie {closed} {not1} można pobrać i {not2} przyjmują nowych zgłoszeń.",
             "developer_comment": "The following are separate strings that will be translated below. They will be formatted within ODK Central, for example, they might be bold or a link.\n\n- {closed} has the text: Closed\n- {not1} has the text: not\n- {not2} has the text: not"
           },
           "closed": {
-            "string": "",
+            "string": "Zamknięty",
             "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {closed} is in the following text:\n\n{closed} Forms are {not1} available to download and will {not2} accept new Submissions."
           },
           "not1": {
-            "string": "",
+            "string": "nie",
             "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {not1} is in the following text:\n\n{closed} Forms are {not1} available to download and will {not2} accept new Submissions."
           },
           "not2": {
-            "string": "",
+            "string": "nie",
             "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {not2} is in the following text:\n\n{closed} Forms are {not1} available to download and will {not2} accept new Submissions."
           }
         }
@@ -4683,127 +4683,127 @@
     "ProjectFormAccessTable": {
       "header": {
         "form": {
-          "string": "",
+          "string": "Formularz",
           "developer_comment": "This is the text of a table column header."
         },
         "state": {
-          "string": "",
+          "string": "Stan",
           "developer_comment": "This is the text of a table column header."
         }
       }
     },
     "ProjectHomeBlock": {
       "encrypted": {
-        "string": "",
+        "string": "Zaszyfrowany",
         "developer_comment": "This text is shown in a small label next to a Project name to indicate that the Project is encrypted."
       },
       "encryptionTip": {
-        "string": ""
+        "string": "Ten projekt korzysta z zarządzanego szyfrowania."
       },
       "showMore": {
-        "string": "{count, plural, one {} few {} many {} other {}}",
+        "string": "{count, plural, one {Pokaż wszystkie formularze ({count})} few {Pokaż wszystkie formularze ({count})} many {Pokaż wszystkie formularze ({count})} other {Pokaż wszystkie formularze ({count})}}",
         "developer_comment": "This clickable text is shown below a table of forms where only a few out of the total number (\"count\") of forms is shown."
       },
       "showMoreDatasets": {
-        "string": "{count, plural, one {} few {} many {} other {}}",
+        "string": "{count, plural, one {Pokaż wszystkie listy encji ({count})} few {Pokaż wszystkie listy encji ({count})} many {Pokaż wszystkie listy encji ({count})} other {Pokaż wszystkie listy encji ({count})}}",
         "developer_comment": "This clickable text is shown below a table of entity lists where only a few out of the total number (\"count\") of entity lists is shown."
       },
       "showFewer": {
-        "string": "{count, plural, one {} few {} many {} other {}}",
+        "string": "{count, plural, one {Pokaż mniej z {count} formularza} few {Pokaż mniej z {count} formularzy} many {Pokaż mniej z {count} formularzy} other {Pokaż mniej z {count} formularza}}",
         "developer_comment": "This clickable text is shown below an expanded table of forms that can be collapsed to hide some forms. \"Count\" refers to the number of forms."
       },
       "showFewerDatasets": {
-        "string": "{count, plural, one {} few {} many {} other {}}",
+        "string": "{count, plural, one {Pokaż mniej z {count} listy encji} few {Pokaż mniej z {count} list encji} many {Pokaż mniej z {count} list encji} other {Pokaż mniej z {count} listy encji}}",
         "developer_comment": "This clickable text is shown below an expanded table of entity lists that can be collapsed to hide some entity list. \"Count\" refers to the number of entity lists."
       },
       "hidden": {
-        "string": "",
+        "string": "ukryte",
         "developer_comment": "Static text shown besides hidden Entity Lists with number of conflicts on the Homepage"
       }
     },
     "ProjectList": {
       "archived": {
-        "string": "",
+        "string": "Zarchiwizowane projekty",
         "developer_comment": "This header is shown above a section of a page, specificially a list of names of archived projects."
       },
       "action": {
         "create": {
-          "string": "",
+          "string": "Nowy",
           "developer_comment": "This is the text of a button that is used to create a new Project."
         }
       },
       "emptyTable": {
         "canCreate": {
-          "string": ""
+          "string": "Na początek utwórz projekt. Projekty porządkują dane, grupując powiązane formularze i użytkowników."
         },
         "cannotCreate": {
-          "string": ""
+          "string": "Brak projektów do wyświetlenia. Jeśli powinny tu być, skontaktuj się z osobą, która utworzyła Twoje konto. Może musieć przypisać Ci rolę w odpowiednich projektach."
         }
       },
       "alert": {
         "create": {
-          "string": ""
+          "string": "Nowy projekt został utworzony."
         }
       }
     },
     "ProjectNew": {
       "title": {
-        "string": "",
+        "string": "Utwórz projekt",
         "developer_comment": "This is the title at the top of a pop-up."
       },
       "introduction": {
         "0": {
-          "string": ""
+          "string": "Projekty grupują formularze i użytkowników aplikacji, co ułatwia ich porządkowanie i zarządzanie nimi, zarówno w tym serwisie, jak i na urządzeniu do zbierania danych."
         }
       }
     },
     "ProjectOverviewDescription": {
       "instructions": {
         "full": {
-          "string": "",
+          "string": "Uwagi, linki, instrukcje i inne materiały dla projektu dodasz w {projectSettings}.",
           "developer_comment": "This is shown in place of an empty project description and serves as a guide for where and how to change the description.\n\n{projectSettings} is a separate string that will be translated below. Its text will be formatted within ODK Central, for example, it might be bold or a link. Its text is:\n\nProject Settings"
         },
         "projectSettings": {
-          "string": "",
+          "string": "ustawieniach projektu",
           "developer_comment": "This is shown in place of an empty project description and serves as a guide for where and how to change the description.\n\nThis text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {projectSettings} is in the following text:\n\nAdd Project notes, links, instructions and other resources to this space in {projectSettings}."
         }
       },
       "note": {
-        "string": "",
+        "string": "Tę wskazówkę widzą tylko kierownicy projektu.",
         "developer_comment": "This note is also shown with an empty project description explaining who sees the message and can take action on it."
       }
     },
     "ProjectSettings": {
       "encryption": {
         "title": {
-          "string": "",
+          "string": "Szyfrowanie",
           "developer_comment": "This is a title shown above a section of the page."
         },
         "body": {
           "unencrypted": {
             "0": {
-              "string": ""
+              "string": "Szyfrowanie danych zgłoszeń nie jest włączone w tym projekcie."
             }
           },
           "encrypted": {
             "0": {
               "full": {
-                "string": "",
+                "string": "Szyfrowanie danych zgłoszeń jest {enabled} w tym projekcie.",
                 "developer_comment": "{enabled} is a separate string that will be translated below. Its text will be formatted within ODK Central, for example, it might be bold or a link. Its text is:\n\nenabled"
               },
               "enabled": {
-                "string": "",
+                "string": "włączone",
                 "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {enabled} is in the following text:\n\nSubmission data encryption is {enabled} for this Project."
               }
             },
             "1": {
-              "string": ""
+              "string": "W tej wersji ODK Central nie można wyłączyć szyfrowania po jego włączeniu."
             }
           }
         },
         "action": {
           "enableEncryption": {
-            "string": "",
+            "string": "Włącz szyfrowanie",
             "developer_comment": "This is the text for an action, for example, the text of a button."
           }
         }
@@ -4811,78 +4811,78 @@
       "dangerZone": {
         "action": {
           "archive": {
-            "string": "",
+            "string": "Zarchiwizuj ten projekt",
             "developer_comment": "This is the text for an action, for example, the text of a button."
           }
         },
         "archived": {
           "0": {
-            "string": ""
+            "string": "Ten projekt został zarchiwizowany."
           },
           "1": {
-            "string": ""
+            "string": "W tej wersji ODK Central nie można przywrócić projektu z archiwum. Ta możliwość jest planowana w przyszłej wersji."
           }
         }
       },
       "alert": {
         "archive": {
-          "string": ""
+          "string": "Projekt „{name}” został zarchiwizowany."
         }
       }
     },
     "ProjectSort": {
       "sortOptions": {
         "alphabetical": {
-          "string": "",
+          "string": "Alfabetycznie",
           "developer_comment": "This text is shown as one option in a dropdown menu for choosing how to sort a list of Projects."
         },
         "newest": {
-          "string": "",
+          "string": "Najnowsze",
           "developer_comment": "This text is shown as one option in a dropdown menu for choosing how to sort a list of Projects."
         }
       }
     },
     "ProjectSubmissionOptions": {
       "title": {
-        "string": "",
+        "string": "Sposoby przesyłania zgłoszeń",
         "developer_comment": "This is the title at the top of a pop-up."
       },
       "introduction": {
         "0": {
-          "string": "",
+          "string": "Dane do ODK Central można przesyłać na kilka sposobów:",
           "developer_comment": "This text is shown above a list of options for submitting data."
         },
         "1": {
           "full": {
-            "string": "",
+            "string": "Utwórz {appUsers} i korzystaj z aplikacji {collect} na Androida. To najlepsze rozwiązanie, gdy osoby zbierające dane potrzebują wielu formularzy, pracują offline albo formularz jest złożony.",
             "developer_comment": "This text is shown in a list of options for submitting data. {collect} is a link whose text is \"ODK Collect\".\n\n{appUsers} is a separate string that will be translated below. Its text will be formatted within ODK Central, for example, it might be bold or a link. Its text is:\n\nApp Users"
           },
           "appUsers": {
-            "string": "",
+            "string": "użytkowników aplikacji",
             "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {appUsers} is in the following text:\n\nCreate {appUsers} and use the {collect} Android application. This is most appropriate when data collectors need access to multiple Forms, are offline, or you have a complex Form."
           }
         },
         "2": {
           "full": {
-            "string": "",
+            "string": "Utwórz jeden lub więcej {publicLinks}, aby udostępnić je respondentom wypełniającym formularz samodzielnie.",
             "developer_comment": "This text is shown in a list of options for submitting data.\n\n{publicLinks} is a separate string that will be translated below. Its text will be formatted within ODK Central, for example, it might be bold or a link. Its text is:\n\nPublic Access Links"
           },
           "publicLinks": {
-            "string": "",
+            "string": "linków dostępu publicznego",
             "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {publicLinks} is in the following text:\n\nCreate one or more {publicLinks} to share with respondents who will self-report."
           }
         },
         "3": {
           "full": {
-            "string": "",
+            "string": "Utwórz {webUser} z rolą {dataCollector} dla każdej osoby, która będzie zbierać dane. Ci użytkownicy logują się do Central i wypełniają formularz w przeglądarce. Kierownicy projektu też mogą tworzyć zgłoszenia w przeglądarce.",
             "developer_comment": "This text is shown in a list of options for submitting data.\n\nThe following are separate strings that will be translated below. They will be formatted within ODK Central, for example, they might be bold or a link.\n\n- {webUser} has the text: Web User\n- {dataCollector} has the text: Data Collector"
           },
           "webUser": {
-            "string": "",
+            "string": "użytkownika WWW",
             "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {webUser} is in the following text:\n\nCreate a {webUser} with the Role of {dataCollector} for each individual who will be collecting data. These Users will log into Central to fill out this Form in a web browser. Project Managers can also create Submissions from a web browser."
           },
           "dataCollector": {
-            "string": "",
+            "string": "Zbierający dane",
             "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {dataCollector} is in the following text:\n\nCreate a {webUser} with the Role of {dataCollector} for each individual who will be collecting data. These Users will log into Central to fill out this Form in a web browser. Project Managers can also create Submissions from a web browser."
           }
         }
@@ -4891,36 +4891,36 @@
     "ProjectUserList": {
       "heading": {
         "0": {
-          "string": "",
+          "string": "Administratorzy całego serwisu są automatycznie kierownikami każdego projektu. Pozostali użytkownicy mogą mieć role przypisane do tego projektu:",
           "developer_comment": "This text is shown above a list of Roles."
         },
         "1": {
           "full": {
-            "string": "",
+            "string": "{projectManagers} mogą wykonywać wszystkie czynności administracyjne związane z tym projektem i wypełniać formularze w przeglądarce",
             "developer_comment": "This text is shown in a list of Roles.\n\n{projectManagers} is a separate string that will be translated below. Its text will be formatted within ODK Central, for example, it might be bold or a link. Its text is:\n\nProject Managers"
           },
           "projectManagers": {
-            "string": "",
+            "string": "Kierownicy projektu",
             "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {projectManagers} is in the following text:\n\n{projectManagers} can perform any administrative task related to this Project and can fill Forms out in a web browser"
           }
         },
         "2": {
           "full": {
-            "string": "",
+            "string": "{projectViewers} mają dostęp do wszystkich danych formularzy i encji w tym projekcie i mogą je pobierać, ale nie mogą zmieniać ustawień ani danych",
             "developer_comment": "This text is shown in a list of Roles.\n\n{projectViewers} is a separate string that will be translated below. Its text will be formatted within ODK Central, for example, it might be bold or a link. Its text is:\n\nProject Viewers"
           },
           "projectViewers": {
-            "string": "",
+            "string": "Przeglądający projekt",
             "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {projectViewers} is in the following text:\n\n{projectViewers} can access and download all Form and Entity data in this Project, but cannot make any changes to settings or data"
           }
         },
         "3": {
           "full": {
-            "string": "",
+            "string": "{dataCollectors} mogą wypełniać formularze w przeglądarce, ale nie mogą przeglądać ani zmieniać danych i ustawień",
             "developer_comment": "This text is shown in a list of Roles.\n\n{dataCollectors} is a separate string that will be translated below. Its text will be formatted within ODK Central, for example, it might be bold or a link. Its text is:\n\nData Collectors"
           },
           "dataCollectors": {
-            "string": "",
+            "string": "Zbierający dane",
             "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {dataCollectors} is in the following text:\n\n{dataCollectors} can fill Forms out in a web browser, but cannot view or change data or settings"
           }
         }
@@ -4928,71 +4928,71 @@
       "field": {
         "q": {
           "canList": {
-            "string": "",
+            "string": "Szukaj użytkownika…",
             "developer_comment": "This is the text of a form field."
           },
           "cannotList": {
-            "string": "",
+            "string": "Wpisz dokładny adres e-mail użytkownika…",
             "developer_comment": "This is the text of a form field."
           }
         }
       },
       "header": {
         "user": {
-          "string": "",
+          "string": "Użytkownik",
           "developer_comment": "This is the text of a table column header."
         },
         "projectRole": {
-          "string": "",
+          "string": "Rola w projekcie",
           "developer_comment": "This is the text of a table column header."
         }
       },
       "emptyTable": {
-        "string": ""
+        "string": "Do tego projektu nie przypisano jeszcze żadnego użytkownika. Aby kogoś dodać, wyszukaj go powyżej."
       },
       "alert": {
         "unassignWithoutReassign": {
-          "string": ""
+          "string": "Wystąpił błąd. Użytkownik „{displayName}” został usunięty z projektu."
         },
         "assignRole": {
-          "string": ""
+          "string": "Gotowe! Użytkownik „{displayName}” otrzymał w tym projekcie rolę „{roleName}”."
         },
         "unassignRole": {
-          "string": ""
+          "string": "Użytkownik „{displayName}” został usunięty z tego projektu."
         }
       },
       "action": {
         "clearSearch": {
-          "string": "",
+          "string": "Wyczyść wyszukiwanie",
           "developer_comment": "This is the text for an action, for example, the text of a button."
         }
       }
     },
     "ProjectUserRow": {
       "cannotAssignRole": {
-        "string": ""
+        "string": "Nie możesz zmienić własnej roli w projekcie."
       },
       "field": {
         "projectRole": {
-          "string": "",
+          "string": "Rola w projekcie",
           "developer_comment": "This is the text of a form field."
         }
       }
     },
     "PropertyInput": {
       "invalidName": {
-        "string": ""
+        "string": "Nieprawidłowa nazwa właściwości"
       },
       "duplicate": {
         "title": {
-          "string": ""
+          "string": "Właściwość o tej nazwie już istnieje"
         },
         "description": {
-          "string": ""
+          "string": "Nazwy właściwości muszą być unikalne, niezależnie od wielkości liter."
         }
       },
       "tryDifferent": {
-        "string": "",
+        "string": "Spróbuj innej nazwy.",
         "developer_comment": "\"Name\" refers to the name of an Entity property."
       }
     },
@@ -5665,164 +5665,164 @@
     },
     "TableRefreshBar": {
       "dataRefreshTime": {
-        "string": "",
+        "string": "Dane odświeżono {date} o {time}",
         "developer_comment": "Text shown above the data tables to tell users when data was last fetched / refreshed. {date} is only the date component and {time} is only the time component."
       }
     },
     "TimeAndUser": {
       "text": {
-        "string": "",
+        "string": "{dateTime}, {displayName}",
         "developer_comment": "This shows the date and time at which a particular user completed an action, for example: \"2020/01/01 01:23 by Alice\". {dateTime} may show a formatted date like \"2020/01/01\", or it may use a word like \"today\", \"yesterday\", or \"Sunday\"."
       }
     },
     "UserEditBasicDetails": {
       "title": {
-        "string": "",
+        "string": "Podstawowe informacje",
         "developer_comment": "This is a title shown above a section of the page."
       },
       "emailDisabled": {
-        "string": ""
+        "string": "Nie można zmienić adresu e-mail. Służy on Central i serwerowi logowania do potwierdzania Twojej tożsamości."
       },
       "action": {
         "update": {
-          "string": "",
+          "string": "Zaktualizuj dane",
           "developer_comment": "This is the text for an action, for example, the text of a button."
         }
       },
       "problem": {
         "409_3": {
-          "string": ""
+          "string": "Nie można zmienić adresu e-mail na {email}, bo takie konto już istnieje. Użyj innego adresu."
         }
       },
       "alert": {
         "success": {
-          "string": ""
+          "string": "Dane użytkownika zostały zapisane!"
         }
       }
     },
     "UserEditPassword": {
       "title": {
-        "string": "",
+        "string": "Zmiana hasła",
         "developer_comment": "This is a title shown above a section of the page."
       },
       "oidcBody": {
-        "string": ""
+        "string": "Ten serwer Central nie zarządza hasłami logowania."
       },
       "action": {
         "change": {
-          "string": "",
+          "string": "Zmień hasło",
           "developer_comment": "This is the text for an action, for example, the text of a button."
         }
       },
       "cannotChange": {
-        "string": ""
+        "string": "Tylko właściciel konta może bezpośrednio ustawić swoje hasło."
       },
       "alert": {
         "mismatch": {
-          "string": ""
+          "string": "Sprawdź, czy oba nowe hasła są takie same."
         },
         "success": {
-          "string": ""
+          "string": "Gotowe! Hasło zostało zmienione."
         }
       }
     },
     "UserHome": {
       "title": {
-        "string": "",
+        "string": "Ustawienia użytkownika",
         "developer_comment": "This is shown as the title at the top of the page."
       }
     },
     "UserList": {
       "action": {
         "create": {
-          "string": "",
+          "string": "Utwórz użytkownika WWW",
           "developer_comment": "This is the text for an action, for example, the text of a button."
         }
       },
       "heading": {
         "0": {
-          "string": "",
+          "string": "Użytkownicy WWW mają konta w tym serwisie, aby nadzorować projekty na tym serwerze i nimi administrować. Administratorzy mogą zarządzać wszystkim w serwisie. Użytkownikom bez roli w całym serwisie można nadać rolę w dowolnym projekcie, w jego ustawieniach. Administratorzy całego serwisu i niektóre role projektowe mogą wypełniać formularze w przeglądarce. Aby przesyłać dane przez aplikację, taką jak {collect}, utwórz w każdym projekcie użytkowników aplikacji.",
           "developer_comment": "{collect} is a link whose text is \"ODK Collect\"."
         }
       },
       "header": {
         "sitewideRole": {
-          "string": "",
+          "string": "Rola w serwisie",
           "developer_comment": "This is the text of a table column header."
         },
         "lastActive": {
-          "string": "",
+          "string": "Ostatnia aktywność",
           "developer_comment": "Heading for a column that shows last login time of the users"
         }
       },
       "alert": {
         "create": {
-          "string": ""
+          "string": "Utworzono konto dla „{displayName}”."
         },
         "assignRole": {
-          "string": ""
+          "string": "Gotowe! Użytkownik „{displayName}” otrzymał rolę w serwisie „{roleName}”."
         },
         "resetPassword": {
-          "string": ""
+          "string": "Hasło użytkownika „{displayName}” zostało unieważnione. Na adres {email} wysłano wiadomość z dalszymi instrukcjami."
         },
         "retire": {
-          "string": ""
+          "string": "Konto użytkownika „{displayName}” zostało wyłączone."
         }
       }
     },
     "UserNew": {
       "title": {
-        "string": "",
+        "string": "Utwórz użytkownika WWW",
         "developer_comment": "This is the title at the top of a pop-up."
       },
       "introduction": {
         "0": {
-          "string": ""
+          "string": "Po utworzeniu konta na podany adres e-mail zostaną wysłane instrukcje ustawienia hasła."
         }
       },
       "oidcIntroduction": {
         "0": {
-          "string": ""
+          "string": "Aby zalogować się do Central, użytkownicy serwera logowania muszą mieć konto w Central. Po utworzeniu tego konta użytkownik serwera logowania z podanym adresem e-mail będzie mógł zalogować się do Central."
         }
       },
       "problem": {
         "409_3": {
-          "string": ""
+          "string": "Wygląda na to, że {email} ma już konto. Użyj innego adresu e-mail."
         }
       }
     },
     "UserResetPassword": {
       "title": {
-        "string": "",
+        "string": "Resetowanie hasła",
         "developer_comment": "This is the title at the top of a pop-up."
       },
       "introduction": {
         "full": {
-          "string": "",
+          "string": "Po kliknięciu {resetPassword} poniżej hasło użytkownika „{displayName}” <{email}> zostanie natychmiast unieważnione. Na adres {email} zostanie wysłana wiadomość z dalszymi instrukcjami.",
           "developer_comment": "{resetPassword} is a separate string that will be translated below. Its text will be formatted within ODK Central, for example, it might be bold or a link. Its text is:\n\nReset password"
         },
         "resetPassword": {
-          "string": "",
+          "string": "Zresetuj hasło",
           "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {resetPassword} is in the following text:\n\nOnce you click {resetPassword} below, the password for the user “{displayName}” <{email}> will be immediately invalidated. An email will be sent to {email} with instructions on how to proceed."
         }
       }
     },
     "UserRetire": {
       "title": {
-        "string": "",
+        "string": "Wyłączanie konta użytkownika",
         "developer_comment": "This is the title at the top of a pop-up. An Administrator can use the pop-up to retire another Web User."
       },
       "introduction": {
         "0": {
-          "string": ""
+          "string": "Zamierzasz wyłączyć konto użytkownika „{displayName}” <{email}>. Użytkownik zostanie natychmiast wylogowany i nie będzie mógł wykonywać żadnych działań."
         },
         "1": {
           "full": {
-            "string": "",
+            "string": "{noUndo}, ale zawsze można utworzyć dla tej osoby nowe konto z tym samym adresem e-mail.",
             "developer_comment": "{noUndo} is a separate string that will be translated below. Its text will be formatted within ODK Central, for example, it might be bold or a link. Its text is:\n\nThis action cannot be undone"
           },
           "noUndo": {
-            "string": "",
+            "string": "Tej operacji nie można cofnąć",
             "developer_comment": "This text will be formatted within ODK Central, for example, it might be bold or a link. It will be inserted where {noUndo} is in the following text:\n\n{noUndo}, but a new account can always be created for that person with the same email address."
           }
         }
@@ -5830,43 +5830,43 @@
     },
     "UserRow": {
       "cannotAssignRole": {
-        "string": ""
+        "string": "Nie możesz zmienić własnej roli w serwisie."
       },
       "field": {
         "sitewideRole": {
-          "string": "",
+          "string": "Rola w serwisie",
           "developer_comment": "This is the text of a form field."
         }
       },
       "cannotResetPassword": {
-        "string": "",
+        "string": "Na tej stronie nie możesz zresetować własnego hasła. Aby je zmienić, edytuj swój profil.",
         "developer_comment": "An Administrator may reset the password for another Web User, but not for their own account."
       },
       "cannotRetire": {
-        "string": "",
+        "string": "Nie możesz wyłączyć własnego konta.",
         "developer_comment": "An Administrator may retire other Web Users, but not their own account."
       },
       "action": {
         "retire": {
-          "string": "",
+          "string": "Wyłącz konto",
           "developer_comment": "This is the text for an action, for example, the text of a button."
         }
       },
       "invitationPending": {
-        "string": ""
+        "string": "Zaproszenie oczekuje"
       }
     },
     "WhatsNew": {
       "title": {
-        "string": "",
+        "string": "Łatwiejsze przesyłanie encji 📤",
         "developer_comment": "This is the title at the top of a pop-up."
       },
       "body": {
         "0": {
-          "string": ""
+          "string": "Szybciej przenieś swoje encje do ODK dzięki wygodniejszemu przesyłaniu plików CSV. Czytelniejsze błędy i ostrzeżenia, poprawki i ponowna próba w jednym miejscu."
         },
         "1": {
-          "string": ""
+          "string": "Nowe właściwości możesz teraz tworzyć bezpośrednio z pliku CSV."
         }
       }
     }
@@ -5874,7 +5874,7 @@
   "presenter": {
     "Project": {
       "nameWithArchived": {
-        "string": "",
+        "string": "{name} (zarchiwizowany)",
         "developer_comment": "{name} is the name of a Project. We append \"(archived)\" to the name if the Project is archived."
       }
     }

@@ -162,6 +162,16 @@ const archive = () => {
       }
     ]
   },
+  "pl": {
+    "title": "Archiwizacja projektu",
+    "introduction": [
+      "Zamierzasz zarchiwizować projekt „{name}”. Będzie działał tak jak dotąd, ale zostanie przeniesiony na koniec listy projektów na stronie głównej Central.",
+      {
+        "full": "{noUndo}, choć możliwość przywracania projektów z archiwum jest planowana w przyszłej wersji.",
+        "noUndo": "Tej operacji nie można cofnąć"
+      }
+    ]
+  },
   "pt": {
     "title": "Arquivando o projeto",
     "introduction": [

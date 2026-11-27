@@ -96,6 +96,9 @@ onMounted(() => { link.value.click(); });
   "ja": {
     "body": "{filename}はすぐにダウンロードされます。ダウンロードが始めると、このページから移動しても構いません。"
   },
+  "pl": {
+    "body": "Pobieranie pliku {filename} wkrótce się rozpocznie. Gdy się zacznie, możesz opuścić tę stronę."
+  },
   "pt": {
     "body": "O arquivo {filename} será baixado em breve. Assim que o download começar, você poderá sair dessa página."
   },

@@ -136,6 +136,15 @@ defineExpose({
     "tryDifferent": "Prova un nome diverso",
     "placeholder": "Nuovo nome della proprietà"
   },
+  "pl": {
+    "invalidName": "Nieprawidłowa nazwa właściwości",
+    "duplicate": {
+      "title": "Właściwość o tej nazwie już istnieje",
+      "description": "Nazwy właściwości muszą być unikalne, niezależnie od wielkości liter."
+    },
+    "tryDifferent": "Spróbuj innej nazwy.",
+    "placeholder": "Nazwa nowej właściwości"
+  },
   "pt": {
     "placeholder": "Nome da nova propriedade"
   },

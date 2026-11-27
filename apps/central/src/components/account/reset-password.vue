@@ -131,6 +131,13 @@ export default {
       "success": "{email}に詳細の対応についての情報が記されたメールが送信されました。"
     }
   },
+  "pl": {
+    "title": "Resetowanie hasła",
+    "subtitle": "Podaj adres e-mail, aby zresetować hasło",
+    "alert": {
+      "success": "Na adres {email} wysłano wiadomość z dalszymi instrukcjami."
+    }
+  },
   "pt": {
     "title": "Redefinir sua senha",
     "subtitle": "Digite o seu email para redefinir a sua senha",

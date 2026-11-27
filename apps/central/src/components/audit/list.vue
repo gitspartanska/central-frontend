@@ -141,6 +141,12 @@ watch([action, dateRange], fetchData);
     ],
     "emptyTable": "照合できる監査ログの記録がありません。"
   },
+  "pl": {
+    "heading": [
+      "Tu znajdziesz dziennik istotnych działań wykonanych na tym serwerze, w tym zmian w ustawieniach użytkowników, projektów i formularzy."
+    ],
+    "emptyTable": "Brak pasujących wpisów w dzienniku audytu."
+  },
   "pt": {
     "heading": [
       "Aqui você encontrará um registro de auditoria de ações importantes realizadas nesse servidor. Alterações feitas a configurações de usuários, projetos ou formulários podem ser encontradas aqui."

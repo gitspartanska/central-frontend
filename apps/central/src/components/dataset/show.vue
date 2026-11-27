@@ -191,6 +191,12 @@ export default {
       "linkedForms": "Usato da {count} Formulario | Usato da {count} Formulari | Usato da {count} Formulari"
     }
   },
+  "pl": {
+    "infoNav": {
+      "connectedForms": "Aktualizowana przez {count} formularz | Aktualizowana przez {count} formularze | Aktualizowana przez {count} formularzy | Aktualizowana przez {count} formularza",
+      "linkedForms": "Używana w {count} formularzu | Używana w {count} formularzach | Używana w {count} formularzach | Używana w {count} formularza"
+    }
+  },
   "pt": {
     "infoNav": {
       "connectedForms": "Atualizado por {count} Formulário | Atualizado por {count} Formulários | Atualizado por {count} Formulários",

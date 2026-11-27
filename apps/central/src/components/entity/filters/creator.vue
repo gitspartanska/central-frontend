@@ -181,6 +181,18 @@ const placeholder = (counts) => {
     "unknown": "Creatore sconosciuto",
     "emptyTable": "Non ci sono ancora entità"
   },
+  "pl": {
+    "field": {
+      "creator": "Utworzone przez",
+      "search": "Szukaj autorów…"
+    },
+    "action": {
+      "all": "Wszyscy",
+      "none": "Nikt"
+    },
+    "unknown": "Nieznany autor",
+    "emptyTable": "Nie ma jeszcze żadnych encji."
+  },
   "pt": {
     "field": {
       "creator": "Criado por",

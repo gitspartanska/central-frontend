@@ -140,6 +140,12 @@ export default {
     },
     "possibleConflictsCount": "{count} possibile conflitto | {count} possibili conflitti | {count} possibili conflitti"
   },
+  "pl": {
+    "action": {
+      "download": "Pobierz dane (.csv)"
+    },
+    "possibleConflictsCount": "{count} możliwy konflikt | {count} możliwe konflikty | {count} możliwych konfliktów | {count} możliwego konfliktu"
+  },
   "pt": {
     "action": {
       "download": "Baixar dados (.csv)"

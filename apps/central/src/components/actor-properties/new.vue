@@ -109,6 +109,10 @@ const submit = () => {
   "it": {
     "addProperty": "Aggiungi proprietà",
     "addPropertyHint": "Inserisci un nome univoco per la proprietà"
+  },
+  "pl": {
+    "addProperty": "Dodaj właściwość",
+    "addPropertyHint": "Wpisz unikalną nazwę właściwości"
   }
 }
 </i18n>

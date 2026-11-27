@@ -143,6 +143,19 @@ const placeholder = (counts) => {
       "none": "Nessuno/a"
     }
   },
+  "pl": {
+    "conflict": {
+      "true": "Możliwy konflikt",
+      "false": "Brak konfliktu"
+    },
+    "field": {
+      "conflict": "Status konfliktu"
+    },
+    "action": {
+      "all": "Wszystkie",
+      "none": "Żadne"
+    }
+  },
   "pt": {
     "conflict": {
       "true": "Possível conflito",

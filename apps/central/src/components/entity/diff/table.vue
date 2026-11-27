@@ -241,6 +241,16 @@ const showsAccuracyWarning = computed(() =>
     "accuracyWarning": "In questo caso, l'opinione dell'autore potrebbe non essere accurata.",
     "offlineUpdate": "Aggiornamento offline"
   },
+  "pl": {
+    "header": {
+      "oldValue": "Stara wartość",
+      "newValue": "Nowa wartość"
+    },
+    "comparing": "Porównanie",
+    "version": "{version} ({source})",
+    "accuracyWarning": "W tym przypadku widok autora może być niedokładny.",
+    "offlineUpdate": "Aktualizacja offline"
+  },
   "pt": {
     "header": {
       "oldValue": "Valor antigo",

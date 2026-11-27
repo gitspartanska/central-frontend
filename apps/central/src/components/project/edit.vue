@@ -173,6 +173,17 @@ const submit = () => {
       "name": "プロジェクト名"
     }
   },
+  "pl": {
+    "title": "Podstawowe informacje",
+    "field": {
+      "name": "Nazwa projektu",
+      "description": "Opis projektu",
+      "note": "Dodaj tu uwagi, linki, instrukcje i inne materiały."
+    },
+    "alert": {
+      "success": "Ustawienia projektu zostały zapisane."
+    }
+  },
   "pt": {
     "title": "Detalhes básicos",
     "field": {

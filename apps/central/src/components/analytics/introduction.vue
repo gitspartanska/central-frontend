@@ -169,6 +169,19 @@ const hideAndNavigate = (navigate, event) => {
       "improveCentral": "Centralを改善する。"
     }
   },
+  "pl": {
+    "title": "Pomóż ulepszyć Central!",
+    "introduction": [
+      {
+        "full": "W zakładce {usageReporting} w ustawieniach systemu możesz zdecydować o udostępnianiu zespołowi Central zanonimizowanych danych o użyciu lub danych kontaktowych.",
+        "usageReporting": "Raportowanie użycia"
+      },
+      "Tam możesz też wyłączyć ten komunikat na stałe."
+    ],
+    "action": {
+      "improveCentral": "Ulepsz Central"
+    }
+  },
   "pt": {
     "title": "Ajude a melhorar o Central!",
     "introduction": [

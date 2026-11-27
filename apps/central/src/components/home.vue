@@ -101,6 +101,11 @@ const config = inject('config');
       "Benvenuto su Central"
     ]
   },
+  "pl": {
+    "heading": [
+      "Witamy w Central."
+    ]
+  },
   "pt": {
     "heading": [
       "Bem-vindo ao Central."

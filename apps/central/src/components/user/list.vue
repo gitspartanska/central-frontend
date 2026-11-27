@@ -315,6 +315,24 @@ export default {
       "retire": "ユーザー\"{displayName}\"を除外しました。"
     }
   },
+  "pl": {
+    "action": {
+      "create": "Utwórz użytkownika WWW"
+    },
+    "heading": [
+      "Użytkownicy WWW mają konta w tym serwisie, aby nadzorować projekty na tym serwerze i nimi administrować. Administratorzy mogą zarządzać wszystkim w serwisie. Użytkownikom bez roli w całym serwisie można nadać rolę w dowolnym projekcie, w jego ustawieniach. Administratorzy całego serwisu i niektóre role projektowe mogą wypełniać formularze w przeglądarce. Aby przesyłać dane przez aplikację, taką jak {collect}, utwórz w każdym projekcie użytkowników aplikacji."
+    ],
+    "header": {
+      "sitewideRole": "Rola w serwisie",
+      "lastActive": "Ostatnia aktywność"
+    },
+    "alert": {
+      "create": "Utworzono konto dla „{displayName}”.",
+      "assignRole": "Gotowe! Użytkownik „{displayName}” otrzymał rolę w serwisie „{roleName}”.",
+      "resetPassword": "Hasło użytkownika „{displayName}” zostało unieważnione. Na adres {email} wysłano wiadomość z dalszymi instrukcjami.",
+      "retire": "Konto użytkownika „{displayName}” zostało wyłączone."
+    }
+  },
   "pt": {
     "action": {
       "create": "Criar usuário do site"

@@ -133,6 +133,14 @@ const status = computed(() => {
       "processing": "Processando il file..."
     }
   },
+  "pl": {
+    "rowCount": "Znaleziono {count} wiersz danych | Znaleziono {count} wiersze danych | Znaleziono {count} wierszy danych | Znaleziono {count} wiersza danych",
+    "status": {
+      "creatingProperties": "Tworzenie nowych właściwości…",
+      "sending": "Wysyłanie pliku… ({percentUploaded})",
+      "processing": "Przetwarzanie pliku…"
+    }
+  },
   "pt": {
     "rowCount": "{count} linha de dados encontrada | {count} linhas de dados encontradas | {count} linhas de dados encontradas",
     "status": {

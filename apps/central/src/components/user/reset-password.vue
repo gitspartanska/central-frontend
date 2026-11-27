@@ -136,6 +136,13 @@ export default {
       "resetPassword": "パスワードのリセット"
     }
   },
+  "pl": {
+    "title": "Resetowanie hasła",
+    "introduction": {
+      "full": "Po kliknięciu {resetPassword} poniżej hasło użytkownika „{displayName}” \u003c{email}> zostanie natychmiast unieważnione. Na adres {email} zostanie wysłana wiadomość z dalszymi instrukcjami.",
+      "resetPassword": "Zresetuj hasło"
+    }
+  },
   "pt": {
     "title": "Redefinir senha",
     "introduction": {

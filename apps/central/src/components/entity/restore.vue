@@ -141,6 +141,12 @@ const restore = () => {
     }
   },
   "pl": {
+    "title": "Przywróć {label}",
+    "introduction": [
+      "Czy na pewno chcesz przywrócić „{label}”?",
+      "Encja zostanie przywrócona do poprzedniego stanu.",
+      "Jeśli encja zostanie ponownie usunięta, zostanie trwale usunięta dopiero po kolejnych 30 dniach."
+    ],
     "field": {
       "noConfirm": "Przywracaj od razu bez potwierdzenia, dopóki nie opuszczę strony"
     }

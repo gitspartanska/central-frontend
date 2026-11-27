@@ -170,6 +170,17 @@ const handleClick = (event, toggle) => {
       }
     }
   },
+  "pl": {
+    "action": {
+      "download": {
+        "unfiltered": "Pobierz {count} encję | Pobierz wszystkie {count} encje | Pobierz wszystkie {count} encji | Pobierz wszystkie {count} encji",
+        "filtered": {
+          "withCount": "Pobierz {count} pasującą encję | Pobierz {count} pasujące encje | Pobierz {count} pasujących encji | Pobierz {count} pasującej encji",
+          "withoutCount": "Pobierz wszystkie pasujące encje"
+        }
+      }
+    }
+  },
   "pt": {
     "action": {
       "download": {

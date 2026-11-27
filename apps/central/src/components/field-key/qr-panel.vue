@@ -404,6 +404,41 @@ export default {
       "このQRコードをスキャンして、アカウント名\"{displayName}\"の端末を設定する。"
     ]
   },
+  "pl": {
+    "title": {
+      "managed": "Kod konfiguracji klienta",
+      "legacy": "Starszy kod konfiguracji klienta"
+    },
+    "body": [
+      {
+        "managed": {
+          "full": "To jest {managedCode}.",
+          "managedCode": "zarządzany kod QR"
+        },
+        "legacy": {
+          "full": "To jest {legacyCode}.",
+          "legacyCode": "starszy kod QR"
+        }
+      },
+      {
+        "managed": "Collect będzie mieć dokładnie te formularze, które są dostępne dla „{displayName}”, i automatycznie zastosuje ich aktualizacje. Użytkownicy nie muszą ręcznie pobierać pustych formularzy (Get Blank Form). Ukończone formularze będą też wysyłane automatycznie, gdy tylko pojawi się połączenie.",
+        "legacy": "Użytkownicy muszą ręcznie pobierać puste formularze (Get Blank Form) na urządzeniu i sami decydować, które aktualizować. Ukończone formularze też muszą wysyłać ręcznie (Send Finalized Form)."
+      },
+      {
+        "managed": {
+          "full": "Aby przywrócić dawne działanie, {switchToLegacy}.",
+          "switchToLegacy": "przełącz na {legacyCode}",
+          "legacyCode": "starszy kod QR"
+        },
+        "legacy": {
+          "full": "Aby proces był bardziej kontrolowany i odporny na błędy, {switchToManaged}.",
+          "switchToManaged": "przełącz na {managedCode}",
+          "managedCode": "zarządzany kod QR"
+        }
+      },
+      "Zeskanuj ten kod QR, aby skonfigurować urządzenie z kontem „{displayName}”."
+    ]
+  },
   "pt": {
     "title": {
       "managed": "Código de configuração de cliente",

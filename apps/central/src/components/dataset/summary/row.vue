@@ -157,6 +157,10 @@ const propertiesCount = computed(() => tn(
     "new": "nuovo!",
     "addedByThisDraft": "Aggiunto da questa bozza"
   },
+  "pl": {
+    "new": "nowa!",
+    "addedByThisDraft": "Dodana przez tę wersję roboczą"
+  },
   "pt": {
     "new": "Nova!",
     "addedByThisDraft": "Adicionada por este Rascunho"

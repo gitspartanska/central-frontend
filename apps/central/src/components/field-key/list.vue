@@ -450,6 +450,33 @@ export default {
       "create": "アプリユーザー\"{displayName}\"は正常に作成されました。"
     }
   },
+  "pl": {
+    "action": {
+      "create": "Utwórz użytkownika aplikacji"
+    },
+    "heading": [
+      {
+        "full": "Użytkownicy aplikacji służą do zbierania danych w aplikacji, takiej jak {collect}. Zwykle reprezentują wspólną rolę, np. „Ankieter”, ale mogą też oznaczać konkretne osoby. Użytkownicy aplikacji w tym projekcie mogą pobierać i używać tylko formularzy z tego projektu. Nowy użytkownik aplikacji na początku nie ma dostępu do żadnego formularza. Dostęp do formularzy ustawisz w zakładce {formAccess}.",
+        "formAccess": "Dostęp do formularzy"
+      },
+      {
+        "full": "Użytkownicy aplikacji sprawdzają się najlepiej, gdy osoby zbierające dane potrzebują wielu formularzy, pracują offline albo formularz jest złożony. Jeśli respondenci mają wypełniać formularz samodzielnie albo formularz działa tylko online, {clickHere}, aby poznać inne możliwości.",
+        "clickHere": "kliknij tutaj"
+      }
+    ],
+    "header": {
+      "lastUsed": "Ostatnie użycie",
+      "lastUsedAndActions": "{lastUsed} / {actions}",
+      "configureClient": "Konfiguracja klienta"
+    },
+    "emptyTable": "Nie ma jeszcze użytkowników aplikacji. Utwórz ich, aby pobierać formularze i przesyłać dane z urządzenia.",
+    "noFilterResults": "Żaden użytkownik aplikacji nie pasuje do bieżącego filtra.",
+    "alert": {
+      "create": "Użytkownik aplikacji „{displayName}” został utworzony.",
+      "edit": "Użytkownik aplikacji „{displayName}” został zaktualizowany.",
+      "revoke": "Dostęp użytkownika aplikacji {displayName} został cofnięty."
+    }
+  },
   "pt": {
     "action": {
       "create": "Criar usuário de aplicativo"

@@ -196,6 +196,10 @@ watch(() => props.settings, () => {
   "ja": {
     "altText": "クライアントの設定コード"
   },
+  "pl": {
+    "draft": "Tymczasowy kod testowy",
+    "altText": "Kod konfiguracji klienta"
+  },
   "pt": {
     "draft": "Código para teste temporário",
     "altText": "Código de configuração de cliente"

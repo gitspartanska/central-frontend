@@ -211,6 +211,18 @@ export default {
       "success": "成功です！パスワードが更新されました。"
     }
   },
+  "pl": {
+    "title": "Zmiana hasła",
+    "oidcBody": "Ten serwer Central nie zarządza hasłami logowania.",
+    "action": {
+      "change": "Zmień hasło"
+    },
+    "cannotChange": "Tylko właściciel konta może bezpośrednio ustawić swoje hasło.",
+    "alert": {
+      "mismatch": "Sprawdź, czy oba nowe hasła są takie same.",
+      "success": "Gotowe! Hasło zostało zmienione."
+    }
+  },
   "pt": {
     "title": "Mudar senha",
     "oidcBody": "Este servidor Central não gerencia nenhuma senha de login.",

@@ -495,6 +495,39 @@ export default {
       "assignRole": "成功です！\"{displayName}\"には、このプロジェクトで\"{roleName}\"の役割が割当てられました。"
     }
   },
+  "pl": {
+    "heading": [
+      "Administratorzy całego serwisu są automatycznie kierownikami każdego projektu. Pozostali użytkownicy mogą mieć role przypisane do tego projektu:",
+      {
+        "full": "{projectManagers} mogą wykonywać wszystkie czynności administracyjne związane z tym projektem i wypełniać formularze w przeglądarce",
+        "projectManagers": "Kierownicy projektu"
+      },
+      {
+        "full": "{projectViewers} mają dostęp do wszystkich danych formularzy i encji w tym projekcie i mogą je pobierać, ale nie mogą zmieniać ustawień ani danych",
+        "projectViewers": "Przeglądający projekt"
+      },
+      {
+        "full": "{dataCollectors} mogą wypełniać formularze w przeglądarce, ale nie mogą przeglądać ani zmieniać danych i ustawień",
+        "dataCollectors": "Zbierający dane"
+      }
+    ],
+    "field": {
+      "q": {
+        "canList": "Szukaj użytkownika…",
+        "cannotList": "Wpisz dokładny adres e-mail użytkownika…"
+      }
+    },
+    "header": {
+      "user": "Użytkownik",
+      "projectRole": "Rola w projekcie"
+    },
+    "emptyTable": "Do tego projektu nie przypisano jeszcze żadnego użytkownika. Aby kogoś dodać, wyszukaj go powyżej.",
+    "alert": {
+      "unassignWithoutReassign": "Wystąpił błąd. Użytkownik „{displayName}” został usunięty z projektu.",
+      "assignRole": "Gotowe! Użytkownik „{displayName}” otrzymał w tym projekcie rolę „{roleName}”.",
+      "unassignRole": "Użytkownik „{displayName}” został usunięty z tego projektu."
+    }
+  },
   "pt": {
     "heading": [
       "Administradores são automaticamente considerados gerentes de todos os projetos. Outros usuários de site podem ter funções específicas para esse projeto:",

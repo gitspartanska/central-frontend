@@ -254,6 +254,12 @@ const onShow = () => {
       "apply": "Applica"
     }
   },
+  "pl": {
+    "action": {
+      "all": "Wszystkie",
+      "apply": "Zastosuj"
+    }
+  },
   "pt": {
     "action": {
       "apply": "Aplicar"

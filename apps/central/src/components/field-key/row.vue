@@ -173,6 +173,14 @@ export default {
       "revokeAccess": "アクセス権の取消"
     }
   },
+  "pl": {
+    "seeCode": "Pokaż kod",
+    "accessRevoked": "Dostęp cofnięty",
+    "action": {
+      "editAppUser": "Edytuj użytkownika aplikacji",
+      "revokeAccess": "Cofnij dostęp"
+    }
+  },
   "pt": {
     "seeCode": "Ver código",
     "accessRevoked": "Acesso removido",

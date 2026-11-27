@@ -132,6 +132,13 @@ nextTick(() => {
       "assignEntities": "attribuer les bonnes entités"
     },
     "noProperties": "Aucune propriété n'a encore été ajoutée."
+  },
+  "pl": {
+    "description": {
+      "full": "Właściwości pomagają {assignEntities}, kontrolować dostęp i łączyć użytkowników z potrzebnymi im danymi.",
+      "assignEntities": "przypisywać właściwe encje"
+    },
+    "noProperties": "Nie dodano jeszcze żadnych właściwości."
   }
 }
 </i18n>

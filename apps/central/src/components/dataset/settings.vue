@@ -349,6 +349,33 @@ const dependentFormsCount = computed(() => {
       "formsCount": "{count} Formulario | {count} Formulari | {count} Formulari"
     }
   },
+  "pl": {
+    "entityWorkflow": "Przepływ pracy encji",
+    "onReceipt": {
+      "label": "Twórz encje, gdy tylko Central otrzyma zgłoszenia",
+      "description": "Nie będzie możliwości sprawdzenia ani poprawienia danych przed utworzeniem encji.",
+      "successMessage": "Encje będą tworzone, gdy tylko Central otrzyma zgłoszenia."
+    },
+    "onApproval": {
+      "label": "Twórz encje, gdy zgłoszenia zostaną oznaczone jako Zatwierdzone",
+      "description": "Dane encji nie zmienią się, dopóki ktoś nie oceni danych. W razie potrzeby można je poprawić.",
+      "successMessage": "Encje będą tworzone, gdy zgłoszenia zostaną oznaczone jako Zatwierdzone."
+    },
+    "action": {
+      "delete": "Usuń listę encji"
+    },
+    "alert": {
+      "delete": "Lista encji „{name}” została usunięta."
+    },
+    "dependentForms": {
+      "description": [
+        "Lista encji „{name}” jest połączona z: {formsCount}.",
+        "Zanim ją usuniesz, musisz odłączyć ją od powiązanych formularzy.",
+        "Dowiedz się więcej."
+      ],
+      "formsCount": "{count} formularz | {count} formularze | {count} formularzy | {count} formularza"
+    }
+  },
   "pt": {
     "entityWorkflow": "Fluxo de Trabalho da Entidade",
     "onReceipt": {

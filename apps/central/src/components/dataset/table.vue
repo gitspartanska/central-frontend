@@ -85,6 +85,9 @@ const { datasets } = useRequestData();
   "it": {
     "emptyTable": "Non sono ancora stati create Entità per questo progetto."
   },
+  "pl": {
+    "emptyTable": "W tym projekcie nie utworzono jeszcze żadnych encji."
+  },
   "pt": {
     "emptyTable": "Nenhuma Entidade foi criada para este Projeto ainda."
   },

@@ -167,6 +167,20 @@ if (currentUser.can('user.list'))
       "body": "Avete bisogno di aiuto? Visitate il forum per porre domande o consultare le discussioni precedenti."
     }
   },
+  "pl": {
+    "projects": {
+      "body": "Central jest podzielony na projekty. Każdy ma własne formularze i powiązane dane."
+    },
+    "users": {
+      "body": "Użytkowników można przypisywać do projektów, aby nimi zarządzali, zbierali dane lub oceniali zgłoszenia."
+    },
+    "docs": {
+      "body": "Przewodnik dla początkujących i dokumentacja użytkownika są dostępne w serwisie ODK Docs."
+    },
+    "forum": {
+      "body": "Potrzebujesz pomocy? Zadaj pytanie na forum albo przejrzyj wcześniejsze dyskusje."
+    }
+  },
   "pt": {
     "projects": {
       "body": "O Central é organizado em Projetos, cada um contendo seus próprios Formulários e os dados relacionados a eles."

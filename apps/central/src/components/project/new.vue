@@ -146,6 +146,12 @@ export default {
       "プロジェクトでは、フォームやアプリユーザーをグループ化して、このWebサイトとデータ収集デバイスの両方で、整理と管理を簡易化します。"
     ]
   },
+  "pl": {
+    "title": "Utwórz projekt",
+    "introduction": [
+      "Projekty grupują formularze i użytkowników aplikacji, co ułatwia ich porządkowanie i zarządzanie nimi, zarówno w tym serwisie, jak i na urządzeniu do zbierania danych."
+    ]
+  },
   "pt": {
     "title": "Criar projeto",
     "introduction": [

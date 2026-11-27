@@ -159,6 +159,16 @@ export default {
       }
     ]
   },
+  "pl": {
+    "title": "Wyłączanie konta użytkownika",
+    "introduction": [
+      "Zamierzasz wyłączyć konto użytkownika „{displayName}” \u003c{email}>. Użytkownik zostanie natychmiast wylogowany i nie będzie mógł wykonywać żadnych działań.",
+      {
+        "full": "{noUndo}, ale zawsze można utworzyć dla tej osoby nowe konto z tym samym adresem e-mail.",
+        "noUndo": "Tej operacji nie można cofnąć"
+      }
+    ]
+  },
   "pt": {
     "title": "Desativando usuário",
     "introduction": [

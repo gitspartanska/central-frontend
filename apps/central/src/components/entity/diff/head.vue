@@ -223,6 +223,20 @@ const change = (value) => {
       "updating": "(aggiornando {version})"
     }
   },
+  "pl": {
+    "introduction": "Ta aktualizacja ze zgłoszenia została zastosowana do wersji {version} tej encji, ale powstała na podstawie wersji {baseVersion}.",
+    "hardConflict": {
+      "description": "Inne aktualizacje zapisały już te same właściwości."
+    },
+    "softConflict": {
+      "title": "Równoległa aktualizacja"
+    },
+    "tab": {
+      "baseDiff": "Widok autora",
+      "serverDiff": "Widok Central",
+      "updating": "(aktualizuje {version})"
+    }
+  },
   "pt": {
     "introduction": "Esta atualização de Resposta foi aplicada à versão {version} desta Entidade, mas foi criada com base na versão {baseVersion}.",
     "hardConflict": {

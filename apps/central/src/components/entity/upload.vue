@@ -620,6 +620,21 @@ watch(() => props.state, (state) => {
     },
     "noEntities": "Non ci sono entità da mostrare."
   },
+  "pl": {
+    "currentEntities": "Obecne encje",
+    "newEntities": "Nowe encje",
+    "table": {
+      "file": "Dane do importu"
+    },
+    "action": {
+      "append": "Dodaj encje"
+    },
+    "alert": {
+      "blankLabel": "Brak etykiety.",
+      "noData": "Plik nie zawiera żadnych danych."
+    },
+    "noEntities": "Brak encji do wyświetlenia."
+  },
   "pt": {
     "table": {
       "file": "Dados para importar"

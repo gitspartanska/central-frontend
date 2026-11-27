@@ -101,6 +101,9 @@ const surveyLink = computed(() => {
   "it": {
     "feedback": "Riscontro"
   },
+  "pl": {
+    "feedback": "Opinia"
+  },
   "pt": {
     "feedback": "Feedback"
   },

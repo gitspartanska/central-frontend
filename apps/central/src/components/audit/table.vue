@@ -109,6 +109,13 @@ const { audits } = useRequestData();
       "details": "詳細"
     }
   },
+  "pl": {
+    "header": {
+      "initiator": "Wykonawca",
+      "target": "Obiekt",
+      "details": "Szczegóły"
+    }
+  },
   "pt": {
     "header": {
       "initiator": "Initiator",

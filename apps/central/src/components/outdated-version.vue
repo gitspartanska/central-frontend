@@ -143,6 +143,13 @@ const dismiss = () => {
     "dismiss": "Sospendere per 30 giorni",
     "dismissTooltip": "Fate clic qui per disattivare questo avviso per 30 giorni."
   },
+  "pl": {
+    "title": "Nieaktualna wersja",
+    "instructionsToUpgrade": "Instrukcja aktualizacji",
+    "instructionsToUpgradeTooltip": "Kliknij, aby zobaczyć instrukcję aktualizacji Central",
+    "dismiss": "Ukryj na 30 dni",
+    "dismissTooltip": "Kliknij, aby ukryć to ostrzeżenie na 30 dni."
+  },
   "pt": {
     "title": "Versão ultrapassada",
     "instructionsToUpgrade": "Instruções para atualizar",

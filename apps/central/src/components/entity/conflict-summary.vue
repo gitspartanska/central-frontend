@@ -331,6 +331,28 @@ const markAsResolved = () => {
       "409_15": "I dati sono stati modificati da un altro utente. Aggiornare per vedere i dati aggiornati."
     }
   },
+  "pl": {
+    "title": "Równoległe aktualizacje danych",
+    "subtitle": [
+      "Co najmniej jedna aktualizacja została wprowadzona na podstawie danych, które mogły być nieaktualne.",
+      "Przejrzyj to podsumowanie równoległych aktualizacji."
+    ],
+    "footer": [
+      "Jeśli któreś wartości wymagają poprawy, możesz edytować dane encji bezpośrednio.",
+      "Jeśli wszystko wygląda dobrze, kliknij „Oznacz jako rozwiązane”, aby usunąć to ostrzeżenie."
+    ],
+    "confirmation": {
+      "title": "Czy ta encja jest w porządku?",
+      "body": "Po przejrzeniu potencjalnie konfliktowych aktualizacji i wprowadzeniu potrzebnych zmian kliknij Potwierdź poniżej, aby usunąć ostrzeżenie o równoległej aktualizacji.",
+      "confirm": "Potwierdź"
+    },
+    "conflictResolved": "Ostrzeżenie o konflikcie zostało usunięte.",
+    "markAsResolved": "Oznacz jako rozwiązane",
+    "problem": {
+      "400_32": "Inny użytkownik oznaczył już konflikt jako rozwiązany. Odśwież stronę, aby zobaczyć aktualne dane.",
+      "409_15": "Dane zostały zmienione przez innego użytkownika. Odśwież stronę, aby zobaczyć aktualne dane."
+    }
+  },
   "pt": {
     "title": "Atualizações de dados em paralelo",
     "subtitle": [

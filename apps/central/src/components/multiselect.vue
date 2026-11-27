@@ -644,6 +644,11 @@ const emptyMessage = computed(() => (searchValue.value === ''
       "apply": "Applica"
     }
   },
+  "pl": {
+    "action": {
+      "apply": "Zastosuj"
+    }
+  },
   "pt": {
     "action": {
       "apply": "Aplicar"

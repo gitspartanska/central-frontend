@@ -142,6 +142,16 @@ const submit = () => {
       "È possibile aggiungere nuove proprietà anche caricando un formulario che vi fa riferimento; in questo caso, le proprietà vengono create quando il formulario viene pubblicato."
     ]
   },
+  "pl": {
+    "title": "Dodaj właściwość encji",
+    "introduction": [
+      "Aby dodać właściwość encji, wybierz poniżej unikalną nazwę właściwości.",
+      "Nowe właściwości możesz też dodać, przesyłając formularz, który z nich korzysta. Wtedy zostaną utworzone przy publikacji formularza."
+    ],
+    "problem": {
+      "409_3": "Właściwość o tej nazwie już istnieje"
+    }
+  },
   "pt": {
     "title": "Adicionar Propriedade da Entidade",
     "introduction": [

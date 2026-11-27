@@ -738,6 +738,29 @@ export default {
     },
     "bulkOpInProgress": "Elaborazione di massa in corso"
   },
+  "pl": {
+    "noEntities": "Brak encji do wyświetlenia.",
+    "noMatching": "Brak pasujących encji.",
+    "emptyMap": "Na mapie widoczne są tylko encje z danymi we właściwości geometrii.",
+    "allDeletedOnPage": "Wszystkie encje na tej stronie zostały usunięte.",
+    "alert": {
+      "delete": "Encja „{label}” została usunięta.",
+      "bulkDelete": "Usunięto {count} encję. | Usunięto {count} encje. | Usunięto {count} encji. | Usunięto {count} encji.",
+      "restored": "Przywrócono {count} encję. | Przywrócono {count} encje. | Przywrócono {count} encji. | Przywrócono {count} encji."
+    },
+    "filterDisabledMessage": "Filtrowanie jest niedostępne dla usuniętych encji",
+    "searchDisabledMessage": "Wyszukiwanie jest niedostępne dla usuniętych encji",
+    "mapDisabled": "Mapa jest niedostępna dla usuniętych encji",
+    "downloadDisabled": "Pobieranie jest niedostępne dla usuniętych encji",
+    "deletedEntity": {
+      "emptyTable": "Brak usuniętych encji.",
+      "allRestoredOnPage": "Wszystkie encje na tej stronie zostały przywrócone."
+    },
+    "actionBar": {
+      "message": "Zaznaczono {count} encję | Zaznaczono {count} encje | Zaznaczono {count} encji | Zaznaczono {count} encji"
+    },
+    "bulkOpInProgress": "Trwa operacja zbiorcza"
+  },
   "pt": {
     "noEntities": "Não há Entidades para mostrar.",
     "noMatching": "Não há Entidades correspondentes.",

@@ -355,6 +355,23 @@ watch(() => props.state, (state) => {
       "createAnother": "別のものを作成"
     }
   },
+  "pl": {
+    "title": "Utwórz użytkownika aplikacji",
+    "introduction": [
+      "Ten użytkownik na początku nie będzie miał dostępu do żadnego formularza. Formularze przypiszesz po jego utworzeniu."
+    ],
+    "success": [
+      "Użytkownik aplikacji „{displayName}” został utworzony.",
+      "Możesz od razu skonfigurować urządzenie mobilne dla „{displayName}” albo zrobić to później w tabeli użytkowników aplikacji, klikając „Pokaż kod”.",
+      {
+        "full": "Aby dać temu użytkownikowi dostęp do formularzy, przejdź do {formAccessSettings} tego projektu.",
+        "formAccessSettings": "ustawień dostępu do formularzy"
+      }
+    ],
+    "action": {
+      "createAnother": "Utwórz kolejnego"
+    }
+  },
   "pt": {
     "title": "Criar usuário de aplicativo",
     "introduction": [

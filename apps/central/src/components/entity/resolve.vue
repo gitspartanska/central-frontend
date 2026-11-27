@@ -342,6 +342,27 @@ watch(() => props.entity?.__system?.version, (version) => {
       "409_15": "I dati sono stati modificati da un altro utente. Aggiornare per vedere i dati aggiornati."
     }
   },
+  "pl": {
+    "title": "Równoległe aktualizacje „{label}”",
+    "instructions": [
+      "Encja „{label}” była aktualizowana równolegle. Zmiany mogą być ze sobą sprzeczne, bo powstały na podstawie starszych danych niż te, do których Central je ostatecznie zastosował.",
+      "Przejrzyj aktualizacje, wprowadź potrzebne poprawki, a jeśli masz pewność, że dane encji są prawidłowe, kliknij „Oznacz jako rozwiązane”, aby usunąć to ostrzeżenie."
+    ],
+    "action": {
+      "table": {
+        "show": "Pokaż tabelę podsumowania",
+        "hide": "Ukryj tabelę podsumowania"
+      },
+      "seeMoreDetails": "Pokaż więcej szczegółów",
+      "editEntity": "Edytuj encję",
+      "markAsResolved": "Oznacz jako rozwiązane"
+    },
+    "successMessage": "Ostrzeżenie o konflikcie zostało usunięte z encji.",
+    "problem": {
+      "400_32": "Inny użytkownik oznaczył już konflikt jako rozwiązany. Odśwież stronę, aby zobaczyć aktualne dane.",
+      "409_15": "Dane zostały zmienione przez innego użytkownika. Odśwież stronę, aby zobaczyć aktualne dane."
+    }
+  },
   "pt": {
     "title": "Atualizações paralelas para \"{label}\"",
     "instructions": [

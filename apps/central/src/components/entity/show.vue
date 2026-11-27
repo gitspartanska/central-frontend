@@ -219,6 +219,12 @@ const breadcrumbLinks = computed(() => [
       "back": "Indietro alla Tabella {datasetName}"
     }
   },
+  "pl": {
+    "back": {
+      "title": "Szczegóły encji",
+      "back": "Powrót do tabeli {datasetName}"
+    }
+  },
   "pt": {
     "back": {
       "title": "Detalhes da Entidade",

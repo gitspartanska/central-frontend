@@ -148,6 +148,13 @@ function hideModal() {
       "Intégrez plus rapidement vos entités dans ODK grâce à un processus de téléchargement CSV plus fluide. Bénéficiez de messages d'erreur et d'avertissements plus clairs, corrigez les problèmes et réessayez, le tout au même endroit.",
       "Vous pouvez également créer de nouvelles propriétés directement à partir de votre fichier CSV."
     ]
+  },
+  "pl": {
+    "title": "Łatwiejsze przesyłanie encji 📤",
+    "body": [
+      "Szybciej przenieś swoje encje do ODK dzięki wygodniejszemu przesyłaniu plików CSV. Czytelniejsze błędy i ostrzeżenia, poprawki i ponowna próba w jednym miejscu.",
+      "Nowe właściwości możesz teraz tworzyć bezpośrednio z pliku CSV."
+    ]
   }
 }
 </i18n>

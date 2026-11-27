@@ -251,9 +251,14 @@ const deleteProperty = () => {
     "deleted": "La proprietà “{name}” è stata eliminata."
   },
   "pl": {
+    "emptyTable": "Encje na tej liście nie mają właściwości zdefiniowanych przez użytkownika.",
+    "none": "(Brak)",
     "confirmation": {
+      "title": "Usuń właściwość",
+      "body": "Czy na pewno chcesz usunąć właściwość „{propertyName}”? Tej operacji nie można cofnąć.",
       "confirm": "@:action.delete"
-    }
+    },
+    "deleted": "Właściwość „{name}” została usunięta."
   },
   "pt": {
     "emptyTable": "As Entidades nesta Lista de Entidades não têm nenhuma propriedade definida pelo usuário.",

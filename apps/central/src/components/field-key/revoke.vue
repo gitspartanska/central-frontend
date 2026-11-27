@@ -138,6 +138,13 @@ export default {
       "このユーザーからこれまでに提出されたフォームは残りますが、このユーザーに依存している人は、フォームのダウンロードや提出フォームのアップロードを継続するために、新しいユーザーを作成する必要があります。"
     ]
   },
+  "pl": {
+    "title": "Cofnij dostęp użytkownika",
+    "introduction": [
+      "Czy na pewno chcesz cofnąć dostęp użytkownikowi aplikacji {displayName}?",
+      "Dotychczasowe zgłoszenia tego użytkownika pozostaną, ale osoby korzystające z tego konta będą potrzebować nowego, aby dalej pobierać formularze i przesyłać zgłoszenia."
+    ]
+  },
   "pt": {
     "title": "Remover acesso do usuário",
     "introduction": [

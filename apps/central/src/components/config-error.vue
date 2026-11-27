@@ -81,6 +81,10 @@ const errorMessage = computed(() => requestAlertMessage(i18n, props.error));
     "title": "Errore nel caricamento di Central",
     "body": "C'è stato un errore nel caricamento di Central."
   },
+  "pl": {
+    "title": "Błąd wczytywania Central",
+    "body": "Wystąpił błąd podczas wczytywania Central."
+  },
   "pt": {
     "title": "Erro ao carregar o Central",
     "body": "Ocorreu um erro ao carregar o Central."

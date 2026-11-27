@@ -360,6 +360,15 @@ export default {
     "showFewerDatasets": "Mostra meno del {count} totale Lista Entità | Mostra meno del {count} totale Lista Entità | Mostra meno del {count} totale Lista Entità",
     "hidden": "nascosto"
   },
+  "pl": {
+    "encrypted": "Zaszyfrowany",
+    "encryptionTip": "Ten projekt korzysta z zarządzanego szyfrowania.",
+    "showMore": "Pokaż wszystkie formularze ({count}) | Pokaż wszystkie formularze ({count}) | Pokaż wszystkie formularze ({count}) | Pokaż wszystkie formularze ({count})",
+    "showMoreDatasets": "Pokaż wszystkie listy encji ({count}) | Pokaż wszystkie listy encji ({count}) | Pokaż wszystkie listy encji ({count}) | Pokaż wszystkie listy encji ({count})",
+    "showFewer": "Pokaż mniej z {count} formularza | Pokaż mniej z {count} formularzy | Pokaż mniej z {count} formularzy | Pokaż mniej z {count} formularza",
+    "showFewerDatasets": "Pokaż mniej z {count} listy encji | Pokaż mniej z {count} list encji | Pokaż mniej z {count} list encji | Pokaż mniej z {count} listy encji",
+    "hidden": "ukryte"
+  },
   "pt": {
     "encrypted": "Encriptado",
     "encryptionTip": "Este Projeto usa encriptação gerenciada.",

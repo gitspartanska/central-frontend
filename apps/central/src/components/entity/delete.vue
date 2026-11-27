@@ -91,6 +91,12 @@ const del = () => {
       "Sei sicuro di voler eliminare \"{label}\"?"
     ]
   },
+  "pl": {
+    "title": "Usuń {label}",
+    "introduction": [
+      "Czy na pewno chcesz usunąć „{label}”?"
+    ]
+  },
   "pt": {
     "title": "Excluir {label}",
     "introduction": [

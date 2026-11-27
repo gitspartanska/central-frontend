@@ -119,6 +119,13 @@ const toggle = (event) => {
     "action": {
       "selectAll": "Seleziona tutto"
     }
+  },
+  "pl": {
+    "action": {
+      "selectAll": "Zaznacz wszystkie"
+    },
+    "created": "Ta właściwość została utworzona przy poprzedniej próbie przesłania.",
+    "createdAll": "Wszystkie właściwości zostały utworzone przy poprzedniej próbie przesłania."
   }
 }
 </i18n>

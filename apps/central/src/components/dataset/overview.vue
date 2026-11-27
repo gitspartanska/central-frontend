@@ -119,6 +119,10 @@ const afterCreateProperty = () => {
     "entityProperties": "Proprietà della Entità",
     "new": "Nuova"
   },
+  "pl": {
+    "entityProperties": "Właściwości encji",
+    "new": "Nowa"
+  },
   "pt": {
     "entityProperties": "Propriedades da Entidade",
     "new": "Nova"

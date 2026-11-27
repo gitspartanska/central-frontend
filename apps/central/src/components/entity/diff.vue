@@ -115,6 +115,9 @@ $tabs-indent: 3px;
   "it": {
     "noChange": "Non ci sono cambiamenti da mostrare."
   },
+  "pl": {
+    "noChange": "Brak zmian do wyświetlenia."
+  },
   "pt": {
     "noChange": "Não há alterações para mostrar."
   },

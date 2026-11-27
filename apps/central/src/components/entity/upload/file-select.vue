@@ -142,6 +142,15 @@ const changeInput = (event) => {
   "it": {
     "parsing": "Lettura dei dati…"
   },
+  "pl": {
+    "upload": "Prześlij plik .csv",
+    "errors": "Przed dodaniem encji trzeba poprawić {count} błąd | Przed dodaniem encji trzeba poprawić {count} błędy | Przed dodaniem encji trzeba poprawić {count} błędów | Przed dodaniem encji trzeba poprawić {count} błędu",
+    "text": {
+      "full": "Przeciągnij i upuść tutaj plik .csv albo {chooseFile}",
+      "chooseFile": "wybierz plik"
+    },
+    "parsing": "Odczytywanie danych…"
+  },
   "pt": {
     "parsing": "Lendo dados…"
   },

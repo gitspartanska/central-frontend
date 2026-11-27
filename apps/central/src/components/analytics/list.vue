@@ -134,6 +134,12 @@ export default {
     ],
     "auditsTitle": "最新の利用情報"
   },
+  "pl": {
+    "heading": [
+      "Poniżej możesz zdecydować, czy ten serwer Central będzie udostępniać zespołowi Central anonimowe informacje o użyciu. To ustawienie dotyczy całego serwera."
+    ],
+    "auditsTitle": "Ostatnie raporty użycia"
+  },
   "pt": {
     "heading": [
       "Abaixo, você pode escolher se esse servidor Central irá compartilhar informações de uso anônimas com a equipe do Central. Essa configuração afeta o servidor como um todo."

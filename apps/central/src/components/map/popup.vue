@@ -130,6 +130,11 @@ defineExpose({ el, resetScroll });
       "back": "Torna all'elenco"
     }
   },
+  "pl": {
+    "action": {
+      "back": "Powrót do listy"
+    }
+  },
   "zh": {
     "action": {
       "back": "返回列表"

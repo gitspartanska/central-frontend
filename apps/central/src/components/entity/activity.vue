@@ -182,6 +182,11 @@ watchEffect(() => {
       "delete": "Elimina Entità"
     }
   },
+  "pl": {
+    "action": {
+      "delete": "Usuń encję"
+    }
+  },
   "pt": {
     "action": {
       "delete": "Excluir Entidade"

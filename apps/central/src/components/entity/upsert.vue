@@ -277,6 +277,17 @@ const submit = () => {
       "409_15": "I dati sono stati modificati da un altro utente. Aggiornare per vedere i dati aggiornati."
     }
   },
+  "pl": {
+    "titleCreate": "Utwórz nową encję",
+    "header": {
+      "value": "Wartość"
+    },
+    "title": "Aktualizuj {label}",
+    "geometryDisabled": "Geometrii nie można zmieniać z poziomu mapy.",
+    "problem": {
+      "409_15": "Dane zostały zmienione przez innego użytkownika. Odśwież stronę, aby zobaczyć aktualne dane."
+    }
+  },
   "pt": {
     "title": "Atualizar {label}",
     "geometryDisabled": "A geometria não pode ser atualizada a partir do mapa.",

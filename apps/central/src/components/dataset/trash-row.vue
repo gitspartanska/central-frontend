@@ -101,6 +101,11 @@ export default {
       "download": "Scarica dati (.csv)"
     }
   },
+  "pl": {
+    "action": {
+      "download": "Pobierz dane (.csv)"
+    }
+  },
   "zh": {
     "action": {
       "download": "下载数据 (.csv)"

@@ -258,6 +258,12 @@ export default {
       "state": "状態"
     }
   },
+  "pl": {
+    "header": {
+      "form": "Formularz",
+      "state": "Stan"
+    }
+  },
   "pt": {
     "header": {
       "form": "Formulário",

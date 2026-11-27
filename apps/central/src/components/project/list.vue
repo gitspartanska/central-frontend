@@ -294,6 +294,19 @@ export default {
       "create": "新規プロジェクトは正しく作成されました。"
     }
   },
+  "pl": {
+    "archived": "Zarchiwizowane projekty",
+    "action": {
+      "create": "Nowy"
+    },
+    "emptyTable": {
+      "canCreate": "Na początek utwórz projekt. Projekty porządkują dane, grupując powiązane formularze i użytkowników.",
+      "cannotCreate": "Brak projektów do wyświetlenia. Jeśli powinny tu być, skontaktuj się z osobą, która utworzyła Twoje konto. Może musieć przypisać Ci rolę w odpowiednich projektach."
+    },
+    "alert": {
+      "create": "Nowy projekt został utworzony."
+    }
+  },
   "pt": {
     "archived": "Projetos arquivados",
     "action": {

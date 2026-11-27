@@ -62,6 +62,9 @@ defineOptions({
   "ja": {
     "body": "リクエストされたページは見つかりません。"
   },
+  "pl": {
+    "body": "Nie znaleziono żądanej strony."
+  },
   "pt": {
     "body": "A página que você solicitou não pode ser encontrada."
   },

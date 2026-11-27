@@ -276,6 +276,41 @@ defineEmits(['rows']);
       "largeCell": "Alcune celle sono eccessivamente grandi, il che può indicare difficoltà nella lettura del file:"
     }
   },
+  "pl": {
+    "introduction": "Niektóre wiersze zawierają ostrzeżenia, które mogą wpłynąć na wynik przesyłania.",
+    "systemProperties": "Właściwości systemowych nie można ustawiać przez przesłanie pliku .csv",
+    "caseMismatch": {
+      "title": "Kolumna przypomina istniejącą właściwość, ale się z nią nie zgadza",
+      "description": "Wielkość liter w nazwach kolumn ma znaczenie. Sprawdź pisownię i wielkość liter.",
+      "existingProperty": "Istniejąca właściwość"
+    },
+    "invalidProperties": "Ta kolumna nie jest prawidłową nazwą właściwości | Te kolumny nie są prawidłowymi nazwami właściwości | Te kolumny nie są prawidłowymi nazwami właściwości | Te kolumny nie są prawidłowymi nazwami właściwości",
+    "missingProperties": {
+      "title": "Nie znaleziono właściwości w pliku | Nie znaleziono właściwości w pliku | Nie znaleziono właściwości w pliku | Nie znaleziono właściwości w pliku",
+      "description": "Ta właściwość pozostanie pusta. | Te właściwości pozostaną puste. | Te właściwości pozostaną puste. | Te właściwości pozostaną puste."
+    },
+    "extraProperties": {
+      "title": {
+        "one": "Kolumna nie pasuje do istniejących właściwości",
+        "multiple": "Te kolumny nie pasują do istniejących właściwości"
+      },
+      "description": {
+        "one": "Zaznacz kolumnę, aby utworzyć nową właściwość. W przeciwnym razie zostanie pominięta.",
+        "multiple": "Zaznacz, które utworzyć. Pozostałe zostaną pominięte."
+      },
+      "error": {
+        "one": "Po poprawieniu wszystkich błędów będzie można zaznaczyć kolumnę.",
+        "multiple": "Po poprawieniu wszystkich błędów będzie można zaznaczyć, które utworzyć."
+      }
+    },
+    "propertiesIgnored": "Ta właściwość zostanie pominięta. | Te właściwości zostaną pominięte. | Te właściwości zostaną pominięte. | Te właściwości zostaną pominięte.",
+    "columnsIgnored": "Ta kolumna zostanie pominięta. | Te kolumny zostaną pominięte. | Te kolumny zostaną pominięte. | Te kolumny zostaną pominięte.",
+    "row": {
+      "raggedRows": "W niektórych wierszach znaleziono mniej kolumn niż oczekiwano:",
+      "largeCell": "Niektóre komórki są nietypowo duże, co może oznaczać problem z odczytem pliku:"
+    },
+    "title": "Sprawdź {count} ostrzeżenie | Sprawdź {count} ostrzeżenia | Sprawdź {count} ostrzeżeń | Sprawdź {count} ostrzeżenia"
+  },
   "pt": {
     "row": {
       "raggedRows": "Menos colunas foram encontradas do que o esperado em algumas linhas:",

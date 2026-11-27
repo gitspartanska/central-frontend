@@ -188,6 +188,10 @@ export default {
     "markdownSupported": "マークダウンがサポートされています。",
     "preview": "プレビュー"
   },
+  "pl": {
+    "markdownSupported": "Obsługiwany Markdown",
+    "preview": "Podgląd"
+  },
   "pt": {
     "markdownSupported": "Formatação em estilo Markdown suportada",
     "preview": "Visualização"

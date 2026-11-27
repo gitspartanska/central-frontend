@@ -534,6 +534,13 @@ const showBranchData = () => {
   "pl": {
     "title": {
       "submission": {
+        "create": {
+          "notDeleted": "Zgłoszenie {instanceName} przesłane przez: {submitter}",
+          "deleted": {
+            "full": "{deletedSubmission} przesłane przez: {name}",
+            "deletedSubmission": "(usunięte zgłoszenie {id})"
+          }
+        },
         "approval": {
           "full": "{reviewState} przez: {name}",
           "reviewState": "Zatwierdzone"
@@ -541,10 +548,26 @@ const showBranchData = () => {
       },
       "entity": {
         "create": {
+          "api": "Encja {label} utworzona przez: {name}",
+          "bulkSource": "Plik {name} przesłany przez: {actor}",
           "submission": "Utworzono encję {label} na liście encji {dataset}"
-        }
+        },
+        "update_version": {
+          "submission": {
+            "notDeleted": "Dane zaktualizowane przez zgłoszenie {instanceName}",
+            "deleted": {
+              "full": "Dane zaktualizowane przez {deletedSubmission}",
+              "deletedSubmission": "(usunięte zgłoszenie {id})"
+            }
+          },
+          "api": "Dane zaktualizowane przez: {name}"
+        },
+        "update_resolve": "Ostrzeżenie o konflikcie rozwiązane przez: {name}",
+        "delete": "Encja {label} usunięta przez: {name}",
+        "restore": "Encja {label} przywrócona przez: {name}"
       }
-    }
+    },
+    "offlineUpdate": "Aktualizacja offline"
   },
   "pt": {
     "title": {

@@ -77,6 +77,9 @@ const { tabPath, tabClass } = useTabs('/users');
   "ja": {
     "title": "ユーザー管理"
   },
+  "pl": {
+    "title": "Ustawienia użytkownika"
+  },
   "pt": {
     "title": "Configurações de usuário"
   },

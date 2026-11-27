@@ -86,6 +86,9 @@ const { userPath } = useRoutes();
   "ja": {
     "text": "{displayName}が{dateTime}の時点で実施"
   },
+  "pl": {
+    "text": "{dateTime}, {displayName}"
+  },
   "pt": {
     "text": "{dateTime} feito por {displayName}"
   },

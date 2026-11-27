@@ -91,6 +91,10 @@ useEventListener(window, 'resize', rescale);
   "ja": {
     "title": "プレビュー"
   },
+  "pl": {
+    "introduction": "Tak wygląda teraz strona logowania:",
+    "title": "Podgląd"
+  },
   "pt": {
     "title": "Visualização"
   },

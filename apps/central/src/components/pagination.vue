@@ -257,6 +257,19 @@ const sizeModel = computed({
       "size": "per pagina"
     }
   },
+  "pl": {
+    "action": {
+      "first": "Pierwsza strona",
+      "previous": "Poprzednia strona",
+      "next": "Następna strona",
+      "last": "Ostatnia strona"
+    },
+    "rows": "Wiersz {range} z {count} | Wiersze {range} z {count} | Wiersze {range} z {count} | Wiersze {range} z {count}",
+    "zeroRow": "Wiersz 0 z {count}",
+    "field": {
+      "size": "na stronę"
+    }
+  },
   "pt": {
     "action": {
       "first": "Primeira página",

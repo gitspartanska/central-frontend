@@ -127,6 +127,9 @@ const newValue = name === 'label' ? entityVersion.label : entityVersion.data[nam
   "it": {
     "conflictingProp": "Un altro aggiornamento è già stato scritto su questa proprietà."
   },
+  "pl": {
+    "conflictingProp": "Inna aktualizacja zapisała już tę właściwość."
+  },
   "pt": {
     "conflictingProp": "Outra atualização já foi gravada nesta propriedade."
   },

@@ -61,6 +61,9 @@ serverConfig.request({ url: '/v1/config/public' }).catch(noop);
   "it": {
     "title": "Pagina di Login"
   },
+  "pl": {
+    "title": "Strona logowania"
+  },
   "zh": {
     "title": "登录页面"
   }

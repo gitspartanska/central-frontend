@@ -252,6 +252,25 @@ const { projectPath, formPath } = useRoutes();
       }
     ]
   },
+  "pl": {
+    "title": "Sposoby przesyłania zgłoszeń",
+    "introduction": [
+      "Dane do ODK Central można przesyłać na kilka sposobów:",
+      {
+        "full": "Utwórz {appUsers} i korzystaj z aplikacji {collect} na Androida. To najlepsze rozwiązanie, gdy osoby zbierające dane potrzebują wielu formularzy, pracują offline albo formularz jest złożony.",
+        "appUsers": "użytkowników aplikacji"
+      },
+      {
+        "full": "Utwórz jeden lub więcej {publicLinks}, aby udostępnić je respondentom wypełniającym formularz samodzielnie.",
+        "publicLinks": "linków dostępu publicznego"
+      },
+      {
+        "full": "Utwórz {webUser} z rolą {dataCollector} dla każdej osoby, która będzie zbierać dane. Ci użytkownicy logują się do Central i wypełniają formularz w przeglądarce. Kierownicy projektu też mogą tworzyć zgłoszenia w przeglądarce.",
+        "webUser": "użytkownika WWW",
+        "dataCollector": "Zbierający dane"
+      }
+    ]
+  },
   "pt": {
     "title": "Opções de resposta",
     "introduction": [

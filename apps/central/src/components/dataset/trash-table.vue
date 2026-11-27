@@ -171,6 +171,8 @@ const onToggleTrashExpansion = (evt) => {
     "trashCount": "({count})"
   },
   "pl": {
+    "message": "Listy encji są usuwane po 30 dniach w koszu",
+    "deletedAt": "Data usunięcia",
     "trashCount": "({count})"
   },
   "pt": {

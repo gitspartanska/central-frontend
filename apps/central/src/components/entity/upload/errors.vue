@@ -169,6 +169,29 @@ const formattedDelimiter = computed(() => formatCSVDelimiter(props.delimiter));
   "it": {
     "dataError": "Errore dati"
   },
+  "pl": {
+    "title": "Sprawdź {count} błąd | Sprawdź {count} błędy | Sprawdź {count} błędów | Sprawdź {count} błędu",
+    "introduction": "Przed przesłaniem encji trzeba poprawić błędy.",
+    "delimiterNotComma": "Te błędy mogą wynikać z błędnie rozpoznanego separatora komórek. Użyto: {delimiter}.",
+    "invalidQuotes": {
+      "title": "Nieprawidłowe pole w cudzysłowie w wierszu nagłówka",
+      "description": "Sprawdź, czy wiersz nagłówka pliku nie zawiera nietypowych wartości."
+    },
+    "missingLabel": {
+      "title": "Wymagana jest właściwość {label}",
+      "description": "Etykieta to nazwa, pod którą każda encja jest widoczna w Central i w innych miejscach."
+    },
+    "duplicateColumn": {
+      "title": "Zduplikowane nagłówki kolumn",
+      "description": "Każda kolumna musi mieć unikalny nagłówek.",
+      "headersReused": "Ten nagłówek występuje więcej niż raz: | Te nagłówki występują więcej niż raz: | Te nagłówki występują więcej niż raz: | Te nagłówki występują więcej niż raz:"
+    },
+    "emptyColumn": {
+      "title": "Pusta komórka w wierszu nagłówka",
+      "description": "Usuń puste kolumny z pliku."
+    },
+    "dataError": "Błąd danych"
+  },
   "pt": {
     "dataError": "Erro de dados"
   },

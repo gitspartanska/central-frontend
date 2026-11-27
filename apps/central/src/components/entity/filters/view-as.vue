@@ -72,6 +72,12 @@ const placeholder = ({ selectedText }) => selectedText ?? t('noUserSelected');
   },
   "it": {
     "viewAs": "Vedi come"
+  },
+  "pl": {
+    "noUserSelected": "Ja",
+    "viewAs": "Wyświetl jako",
+    "resetToMe": "Wróć do mojego widoku",
+    "search": "Szukaj użytkowników aplikacji…"
   }
 }
 </i18n>

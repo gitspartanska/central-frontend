@@ -258,6 +258,13 @@ const toggle = () => {
     },
     "note": "Solo i Project Manager possono vedere questo suggerimento."
   },
+  "pl": {
+    "instructions": {
+      "full": "Uwagi, linki, instrukcje i inne materiały dla projektu dodasz w {projectSettings}.",
+      "projectSettings": "ustawieniach projektu"
+    },
+    "note": "Tę wskazówkę widzą tylko kierownicy projektu."
+  },
   "pt": {
     "instructions": {
       "full": "Adicione notas de Projeto, links, instruções e outros recursos neste espaço em {projectSettings}.",

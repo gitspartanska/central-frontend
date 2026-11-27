@@ -64,6 +64,12 @@ const setFilename = (event) => {
       "full": "Besoin d'un point de départ? {downloadTemplate}",
       "downloadTemplate": "Télécharger un modèle CSV"
     }
+  },
+  "pl": {
+    "text": {
+      "full": "Potrzebujesz punktu wyjścia? {downloadTemplate}.",
+      "downloadTemplate": "Pobierz szablon CSV"
+    }
   }
 }
 </i18n>

@@ -117,6 +117,12 @@ const del = () => {
       "Sei sicuro di voler eliminare la Lista Entità? “{name}”? Questo è irreversibile."
     ]
   },
+  "pl": {
+    "title": "Usuń listę encji",
+    "introduction": [
+      "Czy na pewno chcesz usunąć listę encji „{name}”? Tej operacji nie można cofnąć."
+    ]
+  },
   "pt": {
     "title": "Excluir a lista de entidades"
   },

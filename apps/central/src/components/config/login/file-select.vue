@@ -187,6 +187,20 @@ const del = () => {
       "del": "L'immagine è stata rimossa correttamente."
     }
   },
+  "pl": {
+    "select": {
+      "full": "Przeciągnij obraz tutaj albo {upload}",
+      "upload": "prześlij plik"
+    },
+    "action": {
+      "remove": "Usuń obraz"
+    },
+    "alert": {
+      "invalidType": "Nieobsługiwany typ pliku.",
+      "post": "Obraz został zapisany.",
+      "del": "Obraz został usunięty."
+    }
+  },
   "pt": {
     "alert": {
       "invalidType": "Tipo de arquivo não permitido."

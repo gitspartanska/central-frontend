@@ -184,6 +184,19 @@ const submit = () => {
       "success": "ユーザー詳細の保存完了！"
     }
   },
+  "pl": {
+    "title": "Podstawowe informacje",
+    "emailDisabled": "Nie można zmienić adresu e-mail. Służy on Central i serwerowi logowania do potwierdzania Twojej tożsamości.",
+    "action": {
+      "update": "Zaktualizuj dane"
+    },
+    "problem": {
+      "409_3": "Nie można zmienić adresu e-mail na {email}, bo takie konto już istnieje. Użyj innego adresu."
+    },
+    "alert": {
+      "success": "Dane użytkownika zostały zapisane!"
+    }
+  },
   "pt": {
     "title": "Detalhes básicos",
     "emailDisabled": "Seu endereço de e-mail não pode ser alterado. Ele é usado entre o Central e seu servidor de login para garantir sua identidade.",

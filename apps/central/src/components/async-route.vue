@@ -184,6 +184,11 @@ export default {
       "loadError": "リクエストされたページを読み込むことができませんでした。ページを更新して、もう一度試みて下さい。"
     }
   },
+  "pl": {
+    "alert": {
+      "loadError": "Nie udało się wczytać strony. Odśwież stronę i spróbuj ponownie."
+    }
+  },
   "pt": {
     "alert": {
       "loadError": "A página que você solicitou não pode ser carregada. Por favor, atualize a página e tente novamente."

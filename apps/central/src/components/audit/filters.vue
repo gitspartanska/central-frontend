@@ -65,6 +65,9 @@ export default {
   "it": {
     "noLogDateSelected": "(nessuno)"
   },
+  "pl": {
+    "noLogDateSelected": "(brak)"
+  },
   "pt": {
     "noLogDateSelected": "(nenhum)"
   },

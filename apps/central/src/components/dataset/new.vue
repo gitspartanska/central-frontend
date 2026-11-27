@@ -256,6 +256,21 @@ const hideOrComplete = () => {
       "Le entità consentono di condividere le informazioni tra i formulari per raccogliere dati longitudinali, gestire i casi nel tempo e rappresentare altri flussi di lavoro con più passaggi."
     ]
   },
+  "pl": {
+    "title": "Utwórz listę encji",
+    "encrypted": "Ten projekt jest zaszyfrowany. Formularze i zgłoszenia nie będą mogły zmieniać encji na tej liście. Encjami trzeba zarządzać w Central lub przez API.",
+    "entityListName": "Nazwa listy encji",
+    "success": [
+      "Lista encji „{name}” została utworzona.",
+      "Możesz zacząć od dodania jej właściwości bezpośrednio na tej stronie albo przesłać formularze, które z niej korzystają. W tym drugim przypadku właściwości używane w formularzu zostaną utworzone automatycznie przy jego publikacji."
+    ],
+    "problem": {
+      "409_3": "W tym projekcie istnieje już lista encji o nazwie „{datasetName}”."
+    },
+    "introduction": [
+      "Encje pozwalają przekazywać informacje między formularzami, dzięki czemu możesz zbierać dane podłużne, prowadzić przypadki w czasie i obsługiwać inne wieloetapowe procesy."
+    ]
+  },
   "pt": {
     "title": "Criar lista de Entidades",
     "encrypted": "Este Projeto está encriptado. Formulários e Respostas não poderão modificar nenhuma Entidade nesta Lista. As Entidades devem ser gerenciadas por meio do Central ou da API.",

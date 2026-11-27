@@ -206,6 +206,27 @@ const convert = ref(null);
       "description": "Modificare l'impostazione e creare entità da qualsiasi invio che indichi la creazione di un'entità e che non sia stato approvato o rifiutato."
     }
   },
+  "pl": {
+    "title": "Zgłoszenia oczekujące",
+    "action": {
+      "changeSetting": "Zmień ustawienie"
+    },
+    "explanation": {
+      "userAction": "Ustawiasz tworzenie encji w momencie otrzymania zgłoszenia przez Central.",
+      "implication": {
+        "full": "Masz obecnie {records}, które nie są oznaczone jako Zatwierdzone ani Odrzucone. | Masz obecnie {records}, które nie są oznaczone jako Zatwierdzone ani Odrzucone. | Masz obecnie {records}, które nie są oznaczone jako Zatwierdzone ani Odrzucone. | Masz obecnie {records}, które nie są oznaczone jako Zatwierdzone ani Odrzucone.",
+        "records": "{count} oczekujący rekord | {count} oczekujące rekordy | {count} oczekujących rekordów | {count} oczekującego rekordu"
+      }
+    },
+    "dontConvert": {
+      "label": "Rozumiem i nie stanowi to dla mnie problemu.",
+      "description": "Zmień ustawienie i nic nie rób z oczekującymi zgłoszeniami."
+    },
+    "convert": {
+      "label": "Przetwórz wszystkie oczekujące zgłoszenia, które tworzą encje.",
+      "description": "Zmień ustawienie i utwórz encje ze wszystkich zgłoszeń, które wskazują na utworzenie encji i nie zostały zatwierdzone ani odrzucone."
+    }
+  },
   "pt": {
     "title": "Respostas Pendentes",
     "action": {

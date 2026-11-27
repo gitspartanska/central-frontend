@@ -136,7 +136,10 @@ const del = () => {
     "introduction": [
       "Czy na pewno chcesz usunąć to zgłoszenie?",
       "Zgłoszenie zostanie przeniesione do kosza. Po 30 dniach zostanie trwale usunięte, ale do tego czasu można je przywrócić."
-    ]
+    ],
+    "field": {
+      "noConfirm": "Usuwaj od razu bez potwierdzenia, dopóki nie opuszczę strony"
+    }
   },
   "pt": {
     "title": "Deletar Resposta",

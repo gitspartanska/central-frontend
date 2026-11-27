@@ -146,6 +146,13 @@ const afterCreateDataset = async (dataset) => {
     ],
     "new": "Nuova"
   },
+  "pl": {
+    "heading": [
+      "Encje pozwalają przekazywać informacje między formularzami, dzięki czemu możesz zbierać dane podłużne, prowadzić przypadki w czasie i obsługiwać inne wieloetapowe procesy.",
+      "Encje są tworzone na etapie projektowania formularza i można je dołączyć do dowolnego formularza."
+    ],
+    "new": "Nowa"
+  },
   "pt": {
     "heading": [
       "As Entidades permitem que você compartilhe informações entre Formulários para que você possa coletar dados longitudinais, gerenciar casos ao longo do tempo e representar outros fluxos de trabalho com várias etapas.",

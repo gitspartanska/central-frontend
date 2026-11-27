@@ -190,6 +190,18 @@ export default {
       "このアカウントを作成すると、登録したメールアドレスにパスワード設定方法と今後の手順を記載したメールが送信されます。"
     ]
   },
+  "pl": {
+    "title": "Utwórz użytkownika WWW",
+    "introduction": [
+      "Po utworzeniu konta na podany adres e-mail zostaną wysłane instrukcje ustawienia hasła."
+    ],
+    "oidcIntroduction": [
+      "Aby zalogować się do Central, użytkownicy serwera logowania muszą mieć konto w Central. Po utworzeniu tego konta użytkownik serwera logowania z podanym adresem e-mail będzie mógł zalogować się do Central."
+    ],
+    "problem": {
+      "409_3": "Wygląda na to, że {email} ma już konto. Użyj innego adresu e-mail."
+    }
+  },
   "pt": {
     "title": "Criar usuário do site",
     "introduction": [

@@ -108,6 +108,10 @@ defineExpose({
     "loading": "Preparazione della mappa. L'operazione potrebbe richiedere alcuni minuti.",
     "overlapTitle": "{count} Entità in quest'area | {count} Entità in quest'area | {count} Entità in quest'area"
   },
+  "pl": {
+    "loading": "Przygotowywanie mapy. Może to chwilę potrwać.",
+    "overlapTitle": "{count} encja w tym obszarze | {count} encje w tym obszarze | {count} encji w tym obszarze | {count} encji w tym obszarze"
+  },
   "pt": {
     "loading": "Preparando o mapa. Isso pode demorar um pouco.",
     "overlapTitle": "{count} entidade nessa área. | {count} entidades nessa área. | {count} entidades nessa área."

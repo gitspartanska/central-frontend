@@ -407,6 +407,38 @@ export default {
       "organization": "組織名"
     }
   },
+  "pl": {
+    "enabled": {
+      "null": [
+        "Przypomnij nam później.",
+        "Administratorzy nadal będą widzieć komunikat u góry ekranu."
+      ],
+      "true": [
+        {
+          "full": "{weWillShare} i akceptujemy {termsOfService} oraz {privacyPolicy}.",
+          "weWillShare": "Chcemy co miesiąc udostępniać zespołowi Central anonimowe dane o użyciu",
+          "termsOfService": "Warunki korzystania z usługi",
+          "privacyPolicy": "Politykę prywatności"
+        },
+        "Jakie dane są wysyłane?"
+      ],
+      "false": [
+        "Nie chcemy udostępniać żadnych informacji.",
+        "To przypomnienie nie pojawi się ponownie."
+      ]
+    },
+    "contact": [
+      "Zgadzam się dołączyć do raportu moje dane kontaktowe.",
+      "Możemy się z Tobą skontaktować, aby dowiedzieć się więcej o tym, jak korzystasz z Central."
+    ],
+    "field": {
+      "workEmail": "Służbowy adres e-mail",
+      "organization": "Nazwa organizacji"
+    },
+    "alert": {
+      "success": "Ustawienia zostały zapisane."
+    }
+  },
   "pt": {
     "enabled": {
       "null": [

@@ -385,6 +385,38 @@ export default {
       ]
     }
   },
+  "pl": {
+    "encryption": {
+      "title": "Szyfrowanie",
+      "body": {
+        "unencrypted": [
+          "Szyfrowanie danych zgłoszeń nie jest włączone w tym projekcie."
+        ],
+        "encrypted": [
+          {
+            "full": "Szyfrowanie danych zgłoszeń jest {enabled} w tym projekcie.",
+            "enabled": "włączone"
+          },
+          "W tej wersji ODK Central nie można wyłączyć szyfrowania po jego włączeniu."
+        ]
+      },
+      "action": {
+        "enableEncryption": "Włącz szyfrowanie"
+      }
+    },
+    "dangerZone": {
+      "action": {
+        "archive": "Zarchiwizuj ten projekt"
+      },
+      "archived": [
+        "Ten projekt został zarchiwizowany.",
+        "W tej wersji ODK Central nie można przywrócić projektu z archiwum. Ta możliwość jest planowana w przyszłej wersji."
+      ]
+    },
+    "alert": {
+      "archive": "Projekt „{name}” został zarchiwizowany."
+    }
+  },
   "pt": {
     "encryption": {
       "title": "Encriptação",

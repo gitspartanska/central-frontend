@@ -186,6 +186,22 @@ const update = (prop) => {
       "help": "Carica un'immagine verticale; ti consigliamo un formato 4:5. Scegli un'immagine accattivante che rappresenti il tuo brand o il tuo messaggio. L'immagine verrà ritagliata in base alle diverse dimensioni dello schermo, quindi mantieni i contenuti importanti al centro."
     }
   },
+  "pl": {
+    "logo": {
+      "label": "Logo",
+      "help": "Zalecamy logo w formacie PNG z przezroczystym tłem, o wymiarach co najmniej 150×150 pikseli."
+    },
+    "title": {
+      "help": "Tytuł strony logowania serwera."
+    },
+    "description": {
+      "label": "Podtytuł",
+      "help": "Instrukcje dla użytkowników, powitanie albo opis tego serwera."
+    },
+    "hero": {
+      "help": "Prześlij pionowy obraz, najlepiej w proporcjach 4:5. Wybierz atrakcyjny obraz, który oddaje charakter Twojej marki lub przekazu. Obraz będzie przycinany na różnych ekranach, więc najważniejsze elementy umieść na środku."
+    }
+  },
   "pt": {
     "logo": {
       "label": "Logotipo"

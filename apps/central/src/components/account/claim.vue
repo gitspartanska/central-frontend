@@ -172,6 +172,18 @@ export default {
       "401_2": "{message} メールに記載されているリンクの有効期限が切れている可能性があり、新たにメールを送信する必要があるようです。"
     }
   },
+  "pl": {
+    "title": "Ustaw nowe hasło",
+    "action": {
+      "set": "Ustaw hasło"
+    },
+    "problem": {
+      "401_2": "{message} Link z wiadomości e-mail mógł wygasnąć i może być potrzebna nowa wiadomość."
+    },
+    "alert": {
+      "success": "Hasło zostało zresetowane."
+    }
+  },
   "pt": {
     "title": "Definir sua nova senha",
     "action": {

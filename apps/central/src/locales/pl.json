@@ -49,9 +49,99 @@
     "null": "@:reviewState.received"
   },
   "audit": {
+    "category": {
+      "nonverbose": "Wszystkie działania",
+      "user": "Działania użytkowników WWW",
+      "project": "Działania w projektach",
+      "form": "Działania na formularzach",
+      "field_key": "Działania użytkowników aplikacji",
+      "public_link": "Działania na linkach dostępu publicznego",
+      "dataset": "Działania na listach encji",
+      "config": "Działania w konfiguracji serwera",
+      "upgrade": "Aktualizacja serwera",
+      "task": "Operacja systemowa"
+    },
     "action": {
+      "default": {
+        "create": "Utworzenie",
+        "update": "Zmiana danych",
+        "session_end": "Unieważnienie",
+        "delete": "Usunięcie",
+        "property_set": "Ustawienie właściwości"
+      },
+      "analytics": "Raport użycia",
+      "blobs": {
+        "s3_upload": "Przesłanie plików do magazynu",
+        "s3_failed_to_pending": "Oznaczenie plików do ponownego przesłania do magazynu"
+      },
+      "config": {
+        "set": "Ustawienie"
+      },
+      "dataset": {
+        "update": "Aktualizacja",
+        "update_publish": "Publikacja",
+        "update_property_delete": "Usunięcie właściwości",
+        "create": "@:audit.action.default.create",
+        "delete": "@:audit.action.default.delete"
+      },
+      "entity": {
+        "bulk_delete": "Usunięcie zbiorcze",
+        "bulk_restore": "Przywrócenie zbiorcze"
+      },
+      "actor_property": {
+        "create": "Utworzenie właściwości niestandardowej"
+      },
+      "field_key": {
+        "assignment_create": "Nadanie dostępu",
+        "assignment_delete": "Odebranie dostępu",
+        "create": "@:audit.action.default.create",
+        "session_end": "@:audit.action.default.session_end",
+        "delete": "@:audit.action.default.delete",
+        "property_set": "@:audit.action.default.property_set"
+      },
+      "form": {
+        "update_draft_set": "Utworzenie lub aktualizacja wersji roboczej",
+        "update_draft_replace": "Zastąpienie wersji roboczej",
+        "update_draft_update": "Zmiana ustawień wersji roboczej",
+        "update_publish": "Publikacja wersji roboczej",
+        "update_draft_delete": "Porzucenie wersji roboczej",
+        "attachment_update": "Aktualizacja załączników",
+        "submission_export": "Pobranie zgłoszeń",
+        "restore": "Przywrócenie",
+        "purge": "Trwałe usunięcie",
+        "create": "@:audit.action.default.create",
+        "update": "@:audit.action.default.update",
+        "delete": "@:audit.action.default.delete"
+      },
+      "public_link": {
+        "assignment_create": "Nadanie dostępu",
+        "assignment_delete": "Odebranie dostępu",
+        "create": "@:audit.action.default.create",
+        "session_end": "@:audit.action.default.session_end",
+        "delete": "@:audit.action.default.delete",
+        "property_set": "@:audit.action.default.property_set"
+      },
+      "submission": {
+        "purge": "Trwałe usunięcie zgłoszeń"
+      },
+      "upgrade": {
+        "process_form": "Przetworzenie formularza",
+        "process_form_draft": "Przetworzenie wersji roboczej formularza",
+        "process_form_entities_version": "Oznaczenie formularza do aktualizacji",
+        "server": "Nowa wersja"
+      },
       "user": {
+        "assignment_create": "Przypisanie roli",
+        "assignment_delete": "Odebranie roli",
+        "delete": "Wyłączenie konta",
+        "create": "@:audit.action.default.create",
+        "update": "@:audit.action.default.update",
         "session_create": "@:action.logIn"
+      },
+      "project": {
+        "create": "@:audit.action.default.create",
+        "update": "@:audit.action.default.update",
+        "delete": "@:audit.action.default.delete"
       }
     }
   },
@@ -96,6 +186,7 @@
     "selectRow": "Zaznacz wiersz",
     "reset": "Resetuj",
     "change": "Zmień",
+    "reviewParallelUpdates": "Przejrzyj równoległe aktualizacje",
     "upload": "Prześlij",
     "restore": "Przywróć"
   },
@@ -178,11 +269,41 @@
     "formPreview": "Podgląd formularza",
     "draft": "Wersja robocza"
   },
+  "alert": {
+    "passwordTooShort": "Hasło musi mieć co najmniej 10 znaków.",
+    "updateEntity": "Encja została zaktualizowana.",
+    "updateReviewState": "Ocena została zapisana.",
+    "versionChange": "Serwer został zaktualizowany.",
+    "submissionDeleted": "Zgłoszenie zostało usunięte.",
+    "submissionRestored": "Zgłoszenie zostało przywrócone.",
+    "entityRestored": "Encja „{label}” została przywrócona.",
+    "entityDeleted": "Encja „{label}” została usunięta."
+  },
+  "moreInfo": {
+    "clickHere": {
+      "full": "Aby dowiedzieć się więcej, {clickHere}.",
+      "clickHere": "kliknij tutaj"
+    },
+    "helpArticle": {
+      "full": "Więcej informacji znajdziesz w {helpArticle}.",
+      "helpArticle": "tym artykule pomocy"
+    },
+    "learnMore": "Dowiedz się więcej."
+  },
   "login": {
     "odkLogo": "Logo ODK",
     "defaultTitle": "Witamy w ODK Central",
     "defaultDescription": "Zaloguj się na swoje konto, aby rozpocząć",
-    "heroImage": "Obraz strony logowania"
+    "heroImage": "Obraz strony logowania",
+    "customLogoAlt": "Logo organizacji"
+  },
+  "analytics": {
+    "alwaysImprove": "Stale pracujemy nad ulepszaniem ODK Central.",
+    "needFeedback": {
+      "full": "Potrzebujemy do tego {your} opinii, aby zrozumieć, jak korzystasz z Central i co możemy dla Ciebie poprawić.",
+      "your": "Twojej"
+    },
+    "mailingListOptIn": "Wysyłaj mi od czasu do czasu wiadomości o nowych funkcjach i dobrych praktykach."
   },
   "submission": {
     "missingAttachment": "Brak załącznika",
@@ -195,6 +316,14 @@
     "noSubmission": "(brak)",
     "emptyTable": "Nie ma jeszcze żadnych zgłoszeń.",
     "fileDownloadUnavailable": "Pobieranie plików jest niedostępne dla usuniętych zgłoszeń."
+  },
+  "entity": {
+    "label": "Etykieta",
+    "entityLabel": "Etykieta encji",
+    "entityId": "Identyfikator encji",
+    "noProperties": "Ten formularz ustawia tylko „label”.",
+    "noEntity": "(brak)",
+    "conflictsCount": "{count} konflikt | {count} konflikty | {count} konfliktów | {count} konfliktu"
   },
   "common": {
     "activity": "Aktywność",
@@ -242,9 +371,57 @@
     "version": "Wersja",
     "trash": "Kosz"
   },
+  "mixin": {
+    "request": {
+      "alert": {
+        "fileSize": "Plik „{name}”, który próbujesz przesłać, przekracza limit 100 MB.",
+        "entityTooLarge": "Dane, które próbujesz przesłać, są zbyt duże."
+      }
+    }
+  },
+  "util": {
+    "csv": {
+      "readError": "Wystąpił problem z odczytem pliku: {message}",
+      "invalidCSV": "Plik „{name}” nie jest prawidłowym plikiem .csv i nie można go odczytać.",
+      "rowError": "Problem w wierszu {row} pliku: {message}",
+      "invalidQuotes": "Pole w cudzysłowie jest nieprawidłowe. Sprawdź, czy wiersz nie zawiera nietypowych wartości.",
+      "emptyRow": "Wiersz jest pusty.",
+      "dataWithoutHeader": "Oczekiwano {expected} kolumny, a znaleziono {actual}. | Oczekiwano {expected} kolumn, a znaleziono {actual}. | Oczekiwano {expected} kolumn, a znaleziono {actual}. | Oczekiwano {expected} kolumny, a znaleziono {actual}."
+    },
+    "request": {
+      "noRequest": "Wystąpił błąd: nie wysłano żądania.",
+      "noResponse": "Wystąpił błąd: brak odpowiedzi na żądanie.",
+      "errorNotProblem": "Wystąpił błąd: kod {status}.",
+      "problem": {
+        "404_1": "Nie znaleziono szukanego zasobu. Mógł zostać usunięty.",
+        "409_17": {
+          "message": "Ten formularz próbuje utworzyć nową właściwość encji, która różni się od istniejącej tylko wielkością liter: | Ten formularz próbuje utworzyć nowe właściwości encji, które różnią się od istniejących tylko wielkością liter: | Ten formularz próbuje utworzyć nowe właściwości encji, które różnią się od istniejących tylko wielkością liter: | Ten formularz próbuje utworzyć nowe właściwości encji, które różnią się od istniejących tylko wielkością liter:",
+          "duplicateProperty": "{provided} (istniejąca: {current})"
+        }
+      }
+    },
+    "session": {
+      "alert": {
+        "expiresSoon": "Sesja wkrótce wygaśnie! Zostaniesz wylogowany za 2 minuty.",
+        "expired": "Sesja wygasła. Zaloguj się ponownie, aby kontynuować.",
+        "logoutError": {
+          "thereWasProblem": "Wystąpił problem z wylogowaniem.",
+          "pleaseRefresh": "Odśwież stronę i spróbuj ponownie."
+        }
+      }
+    }
+  },
+  "router": {
+    "unsavedChanges": "Czy na pewno chcesz opuścić tę stronę? Zmiany mogą nie zostać zapisane."
+  },
   "formStateDescription": {
     "open": "Ten formularz można pobrać i przyjmuje zgłoszenia.",
     "closing": "Tego formularza nie można pobrać, ale nadal przyjmuje zgłoszenia.",
     "closed": "Tego formularza nie można pobrać i nie przyjmuje zgłoszeń."
+  },
+  "requestData": {
+    "project": {
+      "nameWithArchived": "{name} (zarchiwizowany)"
+    }
   }
 }

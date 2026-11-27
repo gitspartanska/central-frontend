@@ -192,6 +192,12 @@ th.col-deleted-at { color: $color-danger; }
       "deletedAt": "Eliminato il"
     }
   },
+  "pl": {
+    "header": {
+      "updatedAtAndActions": "Ostatnia aktualizacja / akcje",
+      "deletedAt": "Data usunięcia"
+    }
+  },
   "pt": {
     "header": {
       "updatedAtAndActions": "Última Atualização / Ações",

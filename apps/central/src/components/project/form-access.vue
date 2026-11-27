@@ -310,6 +310,15 @@ export default {
     ],
     "emptyTable": "表示できるフォームはありません。"
   },
+  "pl": {
+    "heading": [
+      "Użytkownicy aplikacji widzą i mogą wypełniać tylko te formularze, do których dostęp nadano im w tabeli poniżej. Kierownicy projektu i zbierający dane mogą w przeglądarce wypełnić każdy formularz projektu, który jest w stanie Otwarty."
+    ],
+    "emptyTable": "Brak formularzy do wyświetlenia.",
+    "alert": {
+      "success": "Zmiany zostały zapisane."
+    }
+  },
   "pt": {
     "heading": [
       "Usuários de aplicativo somente podem ver e preencher os formulários para os quais receberem autorização explícita na tabela abaixo. Gerentes de projeto e coletores de dados podem usar um navegador de internet para preencher qualquer formulário no projeto que esteja com status Aberto."

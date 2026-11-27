@@ -250,6 +250,10 @@ export default {
     "deletedMessage": "これは削除されました。",
     "purgedMessage": "これは完全に削除されました。"
   },
+  "pl": {
+    "deletedMessage": "Ten zasób został usunięty.",
+    "purgedMessage": "Ten zasób został trwale usunięty."
+  },
   "pt": {
     "deletedMessage": "Esse recurso foi deletado.",
     "purgedMessage": "Esse recurso foi limpo."

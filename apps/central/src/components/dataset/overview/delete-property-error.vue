@@ -182,6 +182,15 @@ defineEmits(['hide']);
     "moreEntities": "e {count} Entità in più | e {count} Entità in più | e {count} Entità in più",
     "relatedToForms": "Impostato da {count} Formulario | Impostato da {count} Formulari | Impostato da {count} Formulari"
   },
+  "pl": {
+    "title": "Usuń właściwość",
+    "intro": "Zanim usuniesz właściwość „{propertyName}”, musisz:",
+    "clearEntities": "Wyczyścić jej wartość w {count} encji | Wyczyścić jej wartość w {count} encjach | Wyczyścić jej wartość w {count} encjach | Wyczyścić jej wartość w {count} encji",
+    "unlinkForms": "Odłączyć {count} formularz, który ją ustawia | Odłączyć {count} formularze, które ją ustawiają | Odłączyć {count} formularzy, które ją ustawiają | Odłączyć {count} formularza, które ją ustawiają",
+    "relatedToEntities": "Ustawiona w {count} encji | Ustawiona w {count} encjach | Ustawiona w {count} encjach | Ustawiona w {count} encji",
+    "moreEntities": "i jeszcze {count} encja | i jeszcze {count} encje | i jeszcze {count} encji | i jeszcze {count} encji",
+    "relatedToForms": "Ustawiana przez {count} formularz | Ustawiana przez {count} formularze | Ustawiana przez {count} formularzy | Ustawiana przez {count} formularza"
+  },
   "pt": {
     "title": "Excluir Propriedade"
   },

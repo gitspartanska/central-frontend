@@ -239,6 +239,27 @@ export default {
       }
     ]
   },
+  "pl": {
+    "title": "Stany formularzy",
+    "introduction": [
+      "Stan formularza określa etap jego cyklu życia. Zwykle, choć nie zawsze, formularz zaczyna jako Otwarty, a gdy przestaje być potrzebny, przechodzi przez stan Zamykany do Zamkniętego.",
+      {
+        "full": "Formularze w stanie {open} można pobierać i przyjmują nowe zgłoszenia.",
+        "open": "Otwarty"
+      },
+      {
+        "full": "Formularze w stanie {closing} przyjmują nowe zgłoszenia, ale {not} można ich pobrać.",
+        "closing": "Zamykany",
+        "not": "nie"
+      },
+      {
+        "full": "Formularzy w stanie {closed} {not1} można pobrać i {not2} przyjmują nowych zgłoszeń.",
+        "closed": "Zamknięty",
+        "not1": "nie",
+        "not2": "nie"
+      }
+    ]
+  },
   "pt": {
     "title": "Status de formulário",
     "introduction": [

@@ -79,6 +79,9 @@ const dataRefreshedAt = computed(() => DateTime.fromJSDate(props.odata.setAt));
   "it": {
     "dataRefreshTime": "Ultimo aggiornamento dei dati il {date} alle {time}"
   },
+  "pl": {
+    "dataRefreshTime": "Dane odświeżono {date} o {time}"
+  },
   "pt": {
     "dataRefreshTime": "Última atualização dos dados em {date} às {time}"
   },

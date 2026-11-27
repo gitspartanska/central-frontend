@@ -144,6 +144,11 @@ watch(() => props.modelValue, (value) => {
       "clearSearch": "検索条件の解除"
     }
   },
+  "pl": {
+    "action": {
+      "clearSearch": "Wyczyść wyszukiwanie"
+    }
+  },
   "pt": {
     "action": {
       "clearSearch": "Limpar a busca"

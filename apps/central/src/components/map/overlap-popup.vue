@@ -163,6 +163,9 @@ const preview = (feature) => {
   "ja": {
     "deletedMessage": "これは削除されました。"
   },
+  "pl": {
+    "deletedMessage": "Ten zasób został usunięty."
+  },
   "pt": {
     "deletedMessage": "Esse recurso foi deletado."
   },

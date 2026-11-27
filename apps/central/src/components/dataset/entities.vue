@@ -302,6 +302,19 @@ export default {
     },
     "analyzeDisabledDeletedData": "L'accesso OData non è disponibile per gli Entità cancellate"
   },
+  "pl": {
+    "upload": "Prześlij encje",
+    "newEntity": "Nowa encja",
+    "alert": {
+      "upload": "Encje zostały przesłane.",
+      "create": "Encja została utworzona."
+    },
+    "purgeDescription": "Encje są usuwane po 30 dniach w koszu",
+    "action": {
+      "toggleDeletedEntities": "{count} usunięta encja | {count} usunięte encje | {count} usuniętych encji | {count} usuniętej encji"
+    },
+    "analyzeDisabledDeletedData": "Dostęp przez OData jest niedostępny dla usuniętych encji"
+  },
   "pt": {
     "upload": "Carregar Entidades",
     "newEntity": "Nova Entidade",

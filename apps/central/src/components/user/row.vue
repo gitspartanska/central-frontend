@@ -254,6 +254,18 @@ export default {
       "retire": "ユーザーの除外"
     }
   },
+  "pl": {
+    "cannotAssignRole": "Nie możesz zmienić własnej roli w serwisie.",
+    "field": {
+      "sitewideRole": "Rola w serwisie"
+    },
+    "cannotResetPassword": "Na tej stronie nie możesz zresetować własnego hasła. Aby je zmienić, edytuj swój profil.",
+    "cannotRetire": "Nie możesz wyłączyć własnego konta.",
+    "action": {
+      "retire": "Wyłącz konto"
+    },
+    "invitationPending": "Zaproszenie oczekuje"
+  },
   "pt": {
     "cannotAssignRole": "Você não pode alterar a sua própria função do site.",
     "field": {

@@ -197,6 +197,13 @@ export default {
       "appUserAccess": "アプリユーザーのアクセス"
     }
   },
+  "pl": {
+    "draftTitle": "Ten formularz nie ma jeszcze opublikowanej wersji. Nie pojawi się na urządzeniach, dopóki wersja robocza nie zostanie opublikowana. Po publikacji zostaną użyte widoczne tu ustawienia.",
+    "field": {
+      "state": "Stan",
+      "appUserAccess": "Dostęp użytkownika aplikacji"
+    }
+  },
   "pt": {
     "draftTitle": "Este formulário ainda não possui uma versão publicada. Ele não aparecerá nos dispositivos até que um rascunho seja publicado. Depois de publicar o formulário, as configurações exibidas aqui serão usadas.",
     "field": {

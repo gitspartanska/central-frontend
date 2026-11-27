@@ -441,6 +441,24 @@ defineExpose({ resize });
     },
     "branch": "Catena di aggiornamento offline"
   },
+  "pl": {
+    "noConflicts": "Brak konfliktów do wyświetlenia.",
+    "basedOn": {
+      "label": "Na podstawie",
+      "description": "Wersja tej encji, którą autor widział, wprowadzając zmiany"
+    },
+    "source": {
+      "label": "Źródło",
+      "description": "Aktualizacja, która utworzyła tę wersję"
+    },
+    "status": {
+      "historical": "Ta historyczna wersja jest pokazana, bo niedawna równoległa aktualizacja została wprowadzona na jej podstawie.",
+      "lastGoodVersion": "To najnowsza zgodna wersja. Po tej aktualizacji równolegle wprowadzono potencjalnie konfliktowe zmiany.",
+      "softConflict": "Ta wersja mogła powstać na podstawie starych danych.",
+      "hardConflict": "Ta wersja powstała równolegle z innymi aktualizacjami, z których część zapisuje te same właściwości."
+    },
+    "branch": "Łańcuch aktualizacji offline"
+  },
   "pt": {
     "noConflicts": "Não há conflitos para mostrar.",
     "basedOn": {

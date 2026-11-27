@@ -911,6 +911,14 @@ $muted-background-color: #F1F5F9;
       "message": "Il tuo browser non è in grado di visualizzare la mappa al momento. Abilita le impostazioni di accelerazione grafica."
     }
   },
+  "pl": {
+    "showing": "Wyświetlono {count} z {total}",
+    "zoomToFit": "Dopasuj widok do wszystkich danych",
+    "noWebGL": {
+      "title": "Wykryto problem z grafiką.",
+      "message": "Przeglądarka nie może teraz wyświetlić mapy. Włącz przyspieszanie sprzętowe grafiki."
+    }
+  },
   "pt": {
     "zoomToFit": "Ajustar para mostrar todos os dados"
   },

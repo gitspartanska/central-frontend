@@ -479,6 +479,53 @@ const confirm = () => {
       "changeToTrue": "Gli utenti delle app e i raccoglitori di dati avranno ora accesso solo alle entità da loro create."
     }
   },
+  "pl": {
+    "panel": {
+      "title": "Dostęp do listy encji"
+    },
+    "accessAll": "Dostęp do wszystkich encji",
+    "accessAllDefault": "Dostęp do wszystkich encji (domyślnie)",
+    "ownerOnly": "Dostęp tylko do własnych encji",
+    "radio": {
+      "false": "Użytkownicy aplikacji i zbierający dane w tym projekcie będą mieć dostęp do wszystkich encji w przypisanych im formularzach.",
+      "true": "Użytkownicy aplikacji i zbierający dane w tym projekcie będą mieć dostęp tylko do utworzonych przez siebie encji. Chroni to prywatność i ogranicza przesyłanie danych."
+    },
+    "filterByProperty": {
+      "label": "Filtruj według właściwości",
+      "description": "Określ, które encje widzą użytkownicy aplikacji i linki publiczne, porównując ich właściwości.",
+      "entityPropertyLabel": "Pokazuj tylko encje, w których",
+      "entityPropertyPlaceholder": "Właściwość encji",
+      "userPropertyLabel": "jest równe właściwości użytkownika",
+      "userPropertyPlaceholder": "Właściwość użytkownika",
+      "disabled": {
+        "datasetProperties": "Nie zdefiniowano żadnych właściwości encji.",
+        "userProperties": "Nie zdefiniowano żadnych właściwości niestandardowych.",
+        "both": "Nie zdefiniowano żadnych właściwości encji ani użytkowników."
+      },
+      "currentRule": "Reguła: {entityProperty} (właściwość encji) = {userProperty} (właściwość użytkownika)"
+    },
+    "falseModal": {
+      "introduction": "Użytkownicy aplikacji i zbierający dane będą mieć dostęp do wszystkich encji, także tych, których nie utworzyli."
+    },
+    "trueModal": {
+      "introduction": "Użytkownicy aplikacji i zbierający dane stracą dostęp do encji, których nie utworzyli. Pozostali użytkownicy zachowają dostęp do wszystkich encji.",
+      "action": {
+        "confirm": "Dostęp do własnych encji"
+      }
+    },
+    "alert": {
+      "changeToFalse": "Użytkownicy aplikacji i zbierający dane mają teraz dostęp do wszystkich encji.",
+      "changeToTrue": "Użytkownicy aplikacji i zbierający dane mają teraz dostęp tylko do utworzonych przez siebie encji.",
+      "changeToProperty": "Użytkownicy aplikacji i linki publiczne mają teraz dostęp tylko do encji spełniających regułę filtra."
+    },
+    "accessByFilterRule": {
+      "title": "Filtruj według właściwości",
+      "introduction": "Użytkownicy aplikacji i linki publiczne będą mieć dostęp tylko do encji, w których wybrana właściwość zgadza się z ich właściwością użytkownika.",
+      "action": {
+        "save": "Zapisz regułę filtra"
+      }
+    }
+  },
   "pt": {
     "accessAll": "Acessa todas as Entidades",
     "accessAllDefault": "Acessa todas as Entidades (padrão)",

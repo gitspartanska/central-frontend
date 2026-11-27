@@ -314,6 +314,24 @@ export default {
     },
     "submissionStates": "提出済フォームの状態"
   },
+  "pl": {
+    "title": "Zanonimizowany raport użycia",
+    "introduction": [
+      "Dziękujemy, że rozważasz przesłanie informacji o użyciu. Te dane pomogą nam ustalić priorytety zgodnie z Twoimi potrzebami!",
+      "Poniżej widać raport, który obecnie zbieramy. W odpowiedzi na nowe funkcje i potrzeby zakres raportu może się czasem zmieniać, ale zawsze będą to wyłącznie zbiorcze wartości, takie jak tutaj.",
+      "W każdej chwili możesz tu wrócić i sprawdzić, jakie dane są zbierane."
+    ],
+    "projects": {
+      "title": "Podsumowania projektów",
+      "subtitle": "(Najbardziej aktywny projekt z {count} projektu) | (Najbardziej aktywny projekt z {count} projektów) | (Najbardziej aktywny projekt z {count} projektów) | (Najbardziej aktywny projekt z {count} projektu)"
+    },
+    "submissionStates": "Statusy zgłoszeń",
+    "entities": {
+      "title": "Podsumowania encji",
+      "subtitle": "(Najbardziej aktywna lista encji z {count} listy) | (Najbardziej aktywna lista encji z {count} list) | (Najbardziej aktywna lista encji z {count} list) | (Najbardziej aktywna lista encji z {count} listy)"
+    },
+    "other": "Inne"
+  },
   "pt": {
     "title": "Relatório de uso com dados anônimos",
     "introduction": [

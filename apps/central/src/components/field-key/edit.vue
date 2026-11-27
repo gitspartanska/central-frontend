@@ -93,6 +93,9 @@ watch(() => props.state, (state) => {
 {
   "fr": {
     "title": "Modifier l'utilisateur mobile «{displayName}»"
+  },
+  "pl": {
+    "title": "Edycja użytkownika aplikacji „{displayName}”"
   }
 }
 </i18n>
